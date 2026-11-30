@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Ranking methodology · Idea navigator</title>
+  <style>
+    :root{color-scheme:light;--paper:#fff;--ink:#212529;--muted:#666;--line:#ddd;--accent:#52769a;--focus:#005fcc;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-size:16px;line-height:1.65}
+    *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink)}main{max-width:980px;margin:auto;padding:42px 38px 64px}a{color:var(--accent);text-underline-offset:3px}a:focus-visible,summary:focus-visible{outline:2px solid var(--focus);outline-offset:4px}nav{display:flex;flex-wrap:wrap;gap:12px 24px;margin-bottom:28px;font-size:.85rem}h1{font-size:32px;line-height:1.25;font-weight:500;margin:0 0 12px}h2{font-size:1.3rem;font-weight:550;margin:36px 0 12px}h3{font-size:1rem;font-weight:600;margin:24px 0 8px}p{margin:10px 0 16px}.meta,.note{font-size:.83rem;color:var(--muted)}.lead{font-size:1.05rem;max-width:800px}.formula{background:#f4f6f8;border-left:3px solid var(--accent);padding:14px 18px;font-size:.96rem;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}.table-wrap{max-width:100%;overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:.85rem;margin:14px 0 20px}th,td{padding:10px 10px 10px 0;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}th{font-weight:600}td:first-child,th:first-child{padding-left:2px}.number{font-variant-numeric:tabular-nums;white-space:nowrap}.section{border-top:1px solid var(--line);margin-top:30px;padding-top:1px}ul,ol{padding-left:22px}li{margin:7px 0}details{border-top:1px solid var(--line);margin:18px 0;padding-top:8px}summary{cursor:pointer;color:var(--accent);padding:8px 0;font-size:.9rem}blockquote{margin:16px 0;padding:0 0 0 18px;border-left:2px solid var(--line);color:#454b50}code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:.86em;overflow-wrap:anywhere}pre{background:#f4f6f8;padding:15px 18px;overflow-x:auto;font-size:.88rem}footer{margin-top:42px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.8rem}.files{display:flex;flex-wrap:wrap;gap:9px 20px}.skip{position:absolute;left:12px;top:-60px;padding:8px;background:#fff}.skip:focus{top:12px}
+    @media(max-width:640px){main{padding:25px 18px 42px}h1{font-size:28px}h2{font-size:1.18rem}table{font-size:.78rem}th,td{padding:9px 8px 9px 0}.formula{padding:12px;font-size:.88rem}nav{margin-bottom:22px}}
+    @media print{main{max-width:none;padding:0}nav,.skip{display:none}details{display:block}h2,h3{break-after:avoid}tr,.formula,blockquote{break-inside:avoid}a{color:inherit}}
+  </style>
+</head>
+<body>
+<a class="skip" href="#method">Skip to methodology</a>
+<main id="method">
+  <nav aria-label="Page links"><a href="./">← Idea navigator</a><a href="#inputs">Inputs and evidence</a><a href="#formulas">Scoring rules</a><a href="#reproduce">Reproduce the rankings</a></nav>
+  <h1>How the rankings are computed</h1>
+  <p class="meta">Rubric 2026-11-30-v2 · Assessed November 30, 2026</p>
+  <p class="lead">The rankings combine <strong>recorded AI judgments with fixed formulas</strong>. Each component has a scoring anchor, a reason, and an evidence record. The calculation is reproducible; the judgments remain open to disagreement.</p>
+  <p>Scores are planning aids, not measured novelty or probabilities of scientific or commercial success. The weights express declared priorities, not coefficients estimated from outcomes. A precise formula does not make its inputs objective.</p>
+
+  <section class="section" id="inputs" aria-labelledby="inputs-title">
+    <h2 id="inputs-title">What went into this version</h2>
+    <table>
+      <thead><tr><th scope="col">Input</th><th scope="col">How it was used</th><th scope="col">Limit</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Written ideas</th><td>Full notes, stated scope, and the proposed first check informed the component judgments. Each assessment preserves an exact source excerpt, source location, and fingerprint.</td><td>The excerpt is an audit aid; the full written formulation supplies the context.</td></tr>
+        <tr><th scope="row">Assessor comparisons</th><td>Named general baselines and alternative products make the comparison explicit.</td><td>Background comparisons are unverified unless a record identifies a targeted external check.</td></tr>
+        <tr><th scope="row">Earlier citations</th><td>References already attached to entries remain available as context.</td><td>They were carried forward and were not rechecked in this pass. A citation alone does not establish the current score.</td></tr>
+        <tr><th scope="row">N17 external checks</th><td>Targeted reading of work on simulated human responses informs N17’s baseline and validation limitations.</td><td>This is not a comprehensive literature review or evidence that the proposed future-world forecast works.</td></tr>
+        <tr><th scope="row">Observed outcomes</th><td>No new surveys, customer interviews, purchases, experiments, or deployment results were collected for this review.</td><td>Buyer value, pilot readiness, and potential advantage are hypotheses, not observed market performance.</td></tr>
+      </tbody>
+    </table>
+    <p>The source notes are pinned to <a href="https://github.com/sunayjoshi/sunayjoshi.github.io/blob/eef13ac74b7d11f70289a099b08df8b98b6bd39e/ideas/ideas.json">repository snapshot <code>eef13ac74b7d11f70289a099b08df8b98b6bd39e</code></a>. Scoring records identify the evaluated formulation; a proposed commercial application is labelled as an interpretation of the idea.</p>
+    <p>Assessment was performed by AI using the fixed rubric, with a separate consistency check. There was no independent human validation. Under <strong>Score inputs &amp; evidence</strong>, each ranked entry shows its component values and reasons, source excerpt, missing evidence, review date, prior score where applicable, and the reason for a change.</p>
+    <p class="note">Coverage: 321 visible canonical ideas. Each of the originality and startup pools contains 311 assessments: one for each of 310 canonical ideas and one for the separate N06-E exposition subquestion within N06. Eleven canonical ideas remain unscored in those pools. The research feasibility/impact view contains 253 scored ideas.</p>
+  </section>
+
+  <section class="section" id="formulas" aria-labelledby="formulas-title">
+    <h2 id="formulas-title">Originality: conceptual surprise</h2>
+    <p>This ranking evaluates the surprise of the <em>current written formulation</em>. It uses two facets of the same concept: departure from a named baseline, <strong>D</strong>, and unexpected consequence or reframing, <strong>U</strong>.</p>
+    <p class="formula"><strong>S = round-half-up(1 + 9 × (D + U) / 8, 1)</strong><br>D and U are integers from 0 to 4. They receive equal weight; S ranges from 1 to 10.</p>
+    <p>Equal weights treat the two facets symmetrically; neither is assumed more important without an explicit preference. The anchored categories are treated as equally spaced for this sorting rule, and a larger departure can compensate for a less surprising consequence. Those are modeling conventions, not measured facts.</p>
+    <div class="table-wrap"><table>
+      <thead><tr><th scope="col">Input</th><th scope="col">Departure from baseline, D</th><th scope="col">Unexpected consequence, U</th></tr></thead>
+      <tbody>
+        <tr><th scope="row" class="number">0</th><td>Standard application or restatement.</td><td>No implication beyond broad ambition.</td></tr>
+        <tr><th scope="row" class="number">1</th><td>Familiar mechanism in a new setting.</td><td>Intuitive benefit or familiar prediction.</td></tr>
+        <tr><th scope="row" class="number">2</th><td>Substantive twist or combination.</td><td>Distinct nontrivial prediction, test, or reframing.</td></tr>
+        <tr><th scope="row" class="number">3</th><td>Non-obvious connection changes the formulation.</td><td>Surprising reversal or discriminating implication.</td></tr>
+        <tr><th scope="row" class="number">4</th><td>Fundamentally different representation or organizing principle.</td><td>Explicit unifying implication across substantially different settings.</td></tr>
+      </tbody>
+    </table></div>
+    <p>An implication can count before it is proved if it is explicit and coherent. Whether the claim is valid or feasible is a separate question. An unfamiliar topic does not automatically receive a high score, and a high score does not establish scholarly novelty.</p>
+    <p class="note">There are only nine attainable base scores: 1, 2.1, 3.3, 4.4, 5.5, 6.6, 7.8, 8.9, and 10. Many ties are therefore expected. Decimal normalization does not imply measurement precision, and a one-point difference is not a calibrated unit of originality.</p>
+
+    <h2>Startup potential</h2>
+    <p>The evaluated object is a stated first product for a hypothetical buyer, not an imagined mature company. The internal data fields remain <code>demand</code>, <code>product</code>, and <code>edge</code>; their displayed meanings are <strong>hypothesized buyer value</strong>, <strong>pilot readiness</strong>, and <strong>potential advantage</strong>.</p>
+    <p class="formula"><strong>T = 4 × buyer value + 3.5 × pilot readiness + 2.5 × potential advantage</strong><br>Inputs are integers from 1 to 10. Weights are 40%, 35%, and 25%; T ranges from 10 to 100.</p>
+    <p>The weights prioritize a worthwhile buyer problem, then a useful first pilot, then a potential advantage over alternatives. This ordering is a declared planning preference, not an empirical fit. Treating the anchored inputs as equally spaced and adding them permits tradeoffs: strength on one component can compensate for weakness on another. A high total is not a claim that every prerequisite is satisfied.</p>
+    <div class="table-wrap"><table>
+      <thead><tr><th scope="col">Input</th><th scope="col">Hypothesized buyer value</th><th scope="col">Pilot readiness</th><th scope="col">Potential advantage</th></tr></thead>
+      <tbody>
+        <tr><th scope="row" class="number">1</th><td>No buyer or use specified.</td><td>No product or test.</td><td>No difference from alternatives.</td></tr>
+        <tr><th scope="row" class="number">3</th><td>Broad audience; unclear recurring problem.</td><td>A method or major inaccessible data prerequisite must first be found.</td><td>Easy-to-copy feature or crowded standard implementation.</td></tr>
+        <tr><th scope="row" class="number">5</th><td>Identifiable buyer and plausible benefit; decision value untested.</td><td>Bounded pilot plausible; central data, validation, or engineering dependency unresolved.</td><td>Plausible distinct method, data, or workflow; durability unproven.</td></tr>
+        <tr><th scope="row" class="number">7</th><td>Concrete recurring costly workflow and plausible substantial benefit.</td><td>Pilot with accessible tools and a direct test of utility.</td><td>Specific hard-to-reproduce asset or mechanism with a credible acquisition route.</td></tr>
+        <tr><th scope="row" class="number">9</th><td>Exceptionally consequential repeated decision with a specified route to benefit.</td><td>Demonstrated reproducible prototype and evaluation path.</td><td>Demonstrated scarce asset and durable advantage.</td></tr>
+        <tr><th scope="row" class="number">10</th><td>Strongest anchor with unusually clear support; still not observed customer demand.</td><td>Demonstrated deployment readiness.</td><td>Exceptionally strong documented support.</td></tr>
+      </tbody>
+    </table></div>
+    <p>Intermediate integers interpolate between the anchors. Running a simulation is not sufficient to establish readiness of a useful predictive product. Proprietary data, customers, distribution, and network effects are not assumed to exist.</p>
+
+    <h2>Research feasibility and impact</h2>
+    <p>These retain the existing research rubric: one scoped contribution receiving twelve weeks of sustained attention, ordinary advisor or coauthor feedback, accessible data and models, and a bounded academic compute plan. Impact is conditional on success of that same scoped contribution.</p>
+    <p class="formula"><strong>F = round-half-up(min(0.25C + 0.30T + 0.25R + 0.20V, min(C, T, R, V) + 1), 1)</strong><br><strong>I = round-half-up(0.45A + 0.30B + 0.25N, 1)</strong><br>Components use the 1–5 scale in half-point steps. The feasibility cap prevents strength elsewhere from hiding a severe bottleneck.</p>
+    <table>
+      <thead><tr><th scope="col">Score</th><th scope="col">Component</th><th scope="col">Question</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Feasibility</th><td>C: claim, 25%</td><td>How specific, distinct, and paper-sized is the remaining contribution?</td></tr>
+        <tr><th scope="row">Feasibility</th><td>T: technical, 30%</td><td>How tractable is the main mathematical or algorithmic work within twelve weeks?</td></tr>
+        <tr><th scope="row">Feasibility</th><td>R: resources, 25%</td><td>How ready are the required data, models, participants, compute, and expertise?</td></tr>
+        <tr><th scope="row">Feasibility</th><td>V: validation, 20%</td><td>How achievable is convincing evaluation or proof with strong comparisons and writing?</td></tr>
+        <tr><th scope="row">Impact</th><td>A: value, 45%</td><td>How consequential would this exact result be if it succeeded?</td></tr>
+        <tr><th scope="row">Impact</th><td>B: reach, 30%</td><td>How broadly could the result transfer within its relevant community?</td></tr>
+        <tr><th scope="row">Impact</th><td>N: distinctiveness, 25%</td><td>How much new understanding or capability would it add beyond the work already checked?</td></tr>
+      </tbody>
+    </table>
+    <p class="note">Shared anchors: 1 = absent, blocked, or negligible; 2 = weak, with unresolved dependencies or a narrow increment; 3 = plausible and substantive but bounded; 4 = strong and well-supported; 5 = exceptional readiness or potentially field-changing value with concrete support. Half-points interpolate. The existing 252 assessments were retained and checked against exact decimal arithmetic; N17 adds one scoped assessment. Sorting by F × I is a planning convention, not a probability or expected utility.</p>
+  </section>
+
+  <section class="section" id="n17" aria-labelledby="n17-title">
+    <h2 id="n17-title">Worked example: N17</h2>
+    <p><a href="./#N17">Simulating human responses to a post-economic world</a> begins with this question:</p>
+    <blockquote>If we believe that current LLMs have passed the Turing test, then we should believe that they can serve as reliable simulators of human behavior, right? So can we simulate the way humans will emotionally respond to a post-economic world by running a simulation of many such LLMs?</blockquote>
+    <div id="n17-ranking-example">
+      <h3>Originality: 3.3 / 10</h3>
+      <p>The comparison baseline is synthetic populations of LLM agents and human-surrogate behavioral prediction. Departure is <strong>1 / 4</strong>: a familiar simulation approach applied to a new social setting. Consequence is <strong>1 / 4</strong>: forecasting responses is an intuitive benefit, while the note has not yet stated a discriminating prediction.</p>
+      <p class="formula">S = round-half-up(1 + 9 × (1 + 1) / 8, 1)<br>= round-half-up(3.25, 1) = <strong>3.3</strong>.</p>
+      <h3>Startup potential: 27.5 / 100</h3>
+      <p>The hypothesized first product is a scenario explorer for policy or social-science teams. Buyer value is <strong>3 / 10</strong>: a broad research audience is plausible, but a recurring purchasing decision is unspecified. Pilot readiness is <strong>3 / 10</strong>: running agents is accessible, but validating the emotional predictions is a major prerequisite. Potential advantage is <strong>2 / 10</strong>: adjacent synthetic-respondent tools exist and the note supplies no distinct method or data asset.</p>
+      <p class="formula">T = 4 × 3 + 3.5 × 3 + 2.5 × 2<br>= 12 + 10.5 + 5 = <strong>27.5</strong>.</p>
+      <p>These assess the current formulation. They do not estimate the eventual importance of a post-economic society or rule out a stronger, more specific project.</p>
+    </div>
+    <h3>Research assessment: 2.6 feasibility, 2.6 impact</h3>
+    <p>The rated deliverable is a first comparison between a fixed LLM population and held-out human responses to <strong>one defined vignette and one prespecified emotional outcome</strong>. It evaluates reactions to a description; it does not validate behavior after living in that future.</p>
+    <p class="formula">F: (C, T, R, V) = (2.5, 3.5, 2, 2)<br>Weighted mean = 0.625 + 1.05 + 0.50 + 0.40 = 2.575.<br>The bottleneck cap is 3, so <strong>F = 2.6</strong>.<br><br>I: (A, B, N) = (3, 2.5, 2)<br>Weighted mean = 1.35 + 0.75 + 0.50 = 2.60, so <strong>I = 2.6</strong>.</p>
+    <p>Model comparisons are technically tractable, but participant access, measurement design, and a distinct contribution remain unresolved. A successful result could improve one behavioral-simulation use case; generalization to other populations, scenarios, and actual future experience requires separate evidence.</p>
+    <p class="note">N17’s targeted source checks and their limits appear in its score disclosure. They do not turn the Turing-test premise into an established implication or provide exhaustive novelty clearance.</p>
+  </section>
+
+  <section class="section" id="ranks" aria-labelledby="ranks-title">
+    <h2 id="ranks-title">Ranks, missing evidence, and sensitivity</h2>
+    <p class="formula"><strong>rank(i) = 1 + number of published scores strictly higher than score(i)</strong></p>
+    <p>Ranks use the full numerical pool. Equal rounded scores share a competition rank: for example, 1, 2, 2, 4. Idea IDs only order tied rows on screen; they do not break the tie. Topic and search filters preserve the global rank. N06-E is a separate assessment of the exposition claim inside N06, not a new canonical idea.</p>
+    <p><strong>Missing is not zero.</strong> An entry without a complete assessment is outside the numerical pool. It may need a more specific formulation or further assessment. A low readiness judgment describes the current proposal; missing evidence is not proof that its eventual scientific or commercial value is low.</p>
+    <p>Scores use exact decimal arithmetic and <strong>round-half-up</strong> to one decimal: 2.65 becomes 2.7. Startup scores retain their half-point increments. Competition ranks are calculated after rounding, so displayed ties are genuine ties under the rule.</p>
+    <p><strong>Weight sensitivity</strong> holds component judgments fixed and recomputes the whole ranking. For originality, the departure weight is 40%, 50%, or 60%, with the remaining weight on consequence. For startup potential, each weight varies by at most ten percentage points in five-point steps, constrained to sum to 100%; this gives nineteen scenarios.</p>
+    <p>Each disclosure reports the smallest and largest rank across those scenarios. This range is <strong>not a confidence interval</strong>. It describes sensitivity to these weight choices only; it does not include uncertainty in the component judgments, missing research, or future outcomes.</p>
+  </section>
+
+  <section class="section" id="reproduce" aria-labelledby="reproduce-title">
+    <h2 id="reproduce-title">What stays fixed, and how to reproduce it</h2>
+    <p>Each record fingerprints the idea’s <code>id</code>, <code>title</code>, <code>scope</code>, <code>gate</code>, and <code>original_text</code>, plus the supplemental description where applicable. The fingerprint is SHA-256 over a defined, sorted JSON representation. The calculator refuses to reuse an assessment when those source fields change without review.</p>
+    <p>With the same source fingerprint and rubric, <strong>component values stay frozen</strong>. Adding an idea can change other ranks without changing their inputs. New source content, new evidence, or an explicitly requested reassessment can change a judgment; the record then includes the date, reason, and prior score. A rubric change requires a versioned review of the affected entries.</p>
+    <p>This v2 review explicitly replaces the earlier holistic originality ratings with component-based assessments and reviews the startup inputs under the stated anchors. Originality scores across these two rubric versions are not directly comparable. It is a recorded methodology change, not a silent rerating each time the page loads.</p>
+    <p class="files"><a href="./ranking-inputs.json">Frozen assessment inputs</a><a href="./ranking-method.json">Rubric and weights</a><a href="./ideas.json">Canonical source and research scores</a><a href="./rankings.json">Computed rankings</a><a href="./rebuild-rankings.py">Python calculator</a></p>
+    <p>Save the three input JSON files, <code>rankings.json</code>, and the calculator in one directory, then run:</p>
+    <pre><code>python rebuild-rankings.py --check</code></pre>
+    <p>The check recomputes scores, global ranks, coverage, and weight-sensitive rank ranges, and verifies the published output byte for byte. It also checks all scored research entries against their component formulas. Without <code>--check</code>, the script writes the derived <code>rankings.json</code>.</p>
+    <p>The calculator uses no model, network, or random numbers. Reproduction means obtaining the same result from the same recorded judgments; it does not mean another assessor would independently choose the same judgments.</p>
+  </section>
+  <footer><a href="./">Return to the idea navigator</a> · Rubric 2026-11-30-v2</footer>
+</main>
+</body>
+</html>
