@@ -1,5 +1,13 @@
 # Idea navigator maintenance
 
+## Reproducible rankings
+
+Before modifying rankings, read `ranking-method.json` and `ranking-inputs.json`. The component inputs are frozen judgments, not model-generated outputs to reroll on every update. For unchanged source fingerprints and rubric, preserve the component scores and reasons. New content, new evidence, or an explicit reassessment may justify a dated change with its reason and prior score retained. Changes to the rubric require a versioned review of all affected entries.
+
+Run `python ideas/rebuild-rankings.py` from the repository root to compute scores, competition ranks and weight sensitivity. Run the same command with `--check` before publishing. Never edit totals or ranks directly. Review source-fingerprint failures rather than bypassing them. Keep missing entries unscored; distinguish assessor judgments, carried citations and newly checked external evidence. No source count or invented customer data may substitute for a component rationale.
+
+Publish the method, frozen inputs, calculator and resulting rankings together. Keep the explanation in `methodology.html` and the component/evidence disclosures consistent. Preserve saved visibility preferences below; exclude hidden canonical IDs and supplemental assessments from public inputs and ranks.
+
 The public navigator is https://sunayjoshi.github.io/ideas/.
 
 ## Visibility preferences
