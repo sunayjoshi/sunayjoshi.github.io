@@ -1816,9 +1816,15 @@
                 "ideaId": "R12",
                 "name": "Quantitative AI-powered social science",
                 "label": "Quantitative AI-powered social science"
+              },
+              {
+                "id": "idea-N17",
+                "ideaId": "N17",
+                "name": "Simulating human responses to a post-economic world",
+                "label": "Simulating human responses to a post-economic world"
               }
             ],
-            "count": 14
+            "count": 15
           },
           {
             "id": "human/learning",
@@ -2025,7 +2031,7 @@
             "count": 6
           }
         ],
-        "count": 44
+        "count": 45
       },
       {
         "id": "research",
@@ -2246,7 +2252,7 @@
         "count": 31
       }
     ],
-    "count": 320
+    "count": 321
   },
   "byId": {
     "B001": {
@@ -8123,6 +8129,35 @@
         "acceptance criteria",
         "writing style",
         "style transfer"
+      ]
+    },
+    "N17": {
+      "domain": "human",
+      "topic": "human/cognition",
+      "tags": [
+        "Behavioral simulation",
+        "Emotional responses",
+        "Post-economic society"
+      ],
+      "concepts": [
+        "agents",
+        "economics"
+      ],
+      "keywords": [
+        "Turing test",
+        "human behavior",
+        "behavioral simulation",
+        "LLM agents",
+        "multi-agent simulation",
+        "synthetic populations",
+        "emotional responses",
+        "emotions",
+        "psychology",
+        "post-economic world",
+        "post-economic society",
+        "post-scarcity",
+        "human validation",
+        "predictive validity"
       ]
     }
   },
