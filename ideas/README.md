@@ -16,7 +16,7 @@ Startup potential combines buyer demand, first-product feasibility, and competit
 
 The total runs from 10 to 100, retaining half points. These are judgments before customer validation. All rankings are provisional AI assessments, not objective measures of an idea's value.
 
-Each ranking has 310 scored assessments covering 309 canonical ideas. `N06-E` assesses the exposition claim within `N06` separately; its `idea_id` points to `N06`, and it does not create a new canonical entry. Eleven other canonical entries remain unscored in these two rankings. Equal scores share a global competition rank; topic and search filters preserve those ranks.
+Each ranking has 310 scored assessments covering 309 canonical ideas. `N06-E` assesses the exposition claim within `N06` separately; its `idea_id` points to `N06`, and it does not create a new canonical entry. Twelve other canonical entries remain unscored in these two rankings. Equal scores share a global competition rank; topic and search filters preserve those ranks.
 
 ## Direct views
 
