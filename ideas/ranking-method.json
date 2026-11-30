@@ -1,0 +1,206 @@
+{
+  "version": "2026-11-30-v2",
+  "assessment_date": "2026-11-30",
+  "evaluator": "AI rubric review, with a separate consistency check; no independent human validation",
+  "interpretation": "Transparent planning judgments, not measured novelty or probabilities of scientific or commercial success. Weights are declared preferences, not estimated coefficients. Missing evidence is recorded separately; small score gaps are weak evidence. Equal rounded scores share a global competition rank.",
+  "excluded_ids": [
+    "B024"
+  ],
+  "originality": {
+    "construct": "Conceptual surprise of the current formulation",
+    "formula": "round_half_up(1 + 9*(departure + consequence)/8, 1)",
+    "input_scale": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "weights": {
+      "departure": 0.5,
+      "consequence": 0.5
+    },
+    "anchors": {
+      "departure": [
+        "Standard application or restatement",
+        "Familiar mechanism in a new setting",
+        "Substantive twist or combination",
+        "Non-obvious connection changes the formulation",
+        "Fundamentally different representation or organizing principle"
+      ],
+      "consequence": [
+        "No implication beyond broad ambition",
+        "Intuitive benefit or familiar prediction",
+        "Distinct nontrivial prediction, test or reframing",
+        "Surprising reversal or discriminating implication",
+        "Explicit unifying implication across substantially different settings"
+      ]
+    },
+    "sensitivity_weights": [
+      {
+        "departure": 0.4,
+        "consequence": 0.6
+      },
+      {
+        "departure": 0.5,
+        "consequence": 0.5
+      },
+      {
+        "departure": 0.6,
+        "consequence": 0.4
+      }
+    ]
+  },
+  "startup": {
+    "construct": "Hypothesized potential of the specified first product",
+    "formula": "4*demand + 3.5*product + 2.5*edge",
+    "input_scale": "Integers 1–10; intermediate integers interpolate between anchors",
+    "weights": {
+      "demand": 0.4,
+      "product": 0.35,
+      "edge": 0.25
+    },
+    "labels": {
+      "demand": "Hypothesized buyer value",
+      "product": "Pilot readiness",
+      "edge": "Potential advantage"
+    },
+    "anchors": {
+      "demand": {
+        "1": "No buyer or use specified",
+        "3": "Broad audience; unclear recurring problem",
+        "5": "Identifiable buyer and plausible benefit; decision value untested",
+        "7": "Concrete recurring costly workflow and plausible substantial benefit",
+        "9": "Exceptionally consequential repeated decision with a specified route to benefit",
+        "10": "Strongest anchor with unusually clear support; still not observed customer demand"
+      },
+      "product": {
+        "1": "No product or test",
+        "3": "A method or major inaccessible data prerequisite must first be found",
+        "5": "Bounded pilot plausible; central data, validation or engineering dependency unresolved",
+        "7": "Pilot with accessible tools and direct test of utility",
+        "9": "Demonstrated reproducible prototype and evaluation path",
+        "10": "Demonstrated deployment readiness"
+      },
+      "edge": {
+        "1": "No difference from alternatives",
+        "3": "Easy-to-copy feature or crowded standard implementation",
+        "5": "Plausible distinct method, data or workflow; durability unproven",
+        "7": "Specific hard-to-reproduce asset or mechanism with credible acquisition route",
+        "9": "Demonstrated scarce asset and durable advantage",
+        "10": "Exceptionally strong documented support"
+      }
+    },
+    "sensitivity_weights": [
+      {
+        "demand": 0.3,
+        "product": 0.35,
+        "edge": 0.35
+      },
+      {
+        "demand": 0.3,
+        "product": 0.4,
+        "edge": 0.3
+      },
+      {
+        "demand": 0.3,
+        "product": 0.45,
+        "edge": 0.25
+      },
+      {
+        "demand": 0.35,
+        "product": 0.3,
+        "edge": 0.35
+      },
+      {
+        "demand": 0.35,
+        "product": 0.35,
+        "edge": 0.3
+      },
+      {
+        "demand": 0.35,
+        "product": 0.4,
+        "edge": 0.25
+      },
+      {
+        "demand": 0.35,
+        "product": 0.45,
+        "edge": 0.2
+      },
+      {
+        "demand": 0.4,
+        "product": 0.25,
+        "edge": 0.35
+      },
+      {
+        "demand": 0.4,
+        "product": 0.3,
+        "edge": 0.3
+      },
+      {
+        "demand": 0.4,
+        "product": 0.35,
+        "edge": 0.25
+      },
+      {
+        "demand": 0.4,
+        "product": 0.4,
+        "edge": 0.2
+      },
+      {
+        "demand": 0.4,
+        "product": 0.45,
+        "edge": 0.15
+      },
+      {
+        "demand": 0.45,
+        "product": 0.25,
+        "edge": 0.3
+      },
+      {
+        "demand": 0.45,
+        "product": 0.3,
+        "edge": 0.25
+      },
+      {
+        "demand": 0.45,
+        "product": 0.35,
+        "edge": 0.2
+      },
+      {
+        "demand": 0.45,
+        "product": 0.4,
+        "edge": 0.15
+      },
+      {
+        "demand": 0.5,
+        "product": 0.25,
+        "edge": 0.25
+      },
+      {
+        "demand": 0.5,
+        "product": 0.3,
+        "edge": 0.2
+      },
+      {
+        "demand": 0.5,
+        "product": 0.35,
+        "edge": 0.15
+      }
+    ]
+  },
+  "weight_sensitivity": "Ranks recomputed with fixed inputs. Originality departure weight 40%, 50%, 60%. Startup each weight varies by at most 10 percentage points in 5-point increments, constrained to sum to 100%. These ranges are not confidence intervals and do not include component-judgment uncertainty.",
+  "rank_rule": "rank_i = 1 + count(scores strictly greater than score_i); use published rounded scores; equal scores tie; IDs order tied display rows only; filters retain global ranks.",
+  "missingness": "Unscored entries remain absent from the numerical pool. Their omission reflects insufficient formulation, not a zero score. Absence of evidence is not evidence of absence.",
+  "update_rule": "Keep frozen component inputs for unchanged source fingerprints and rubric. New content/evidence or an explicitly requested reassessment can change inputs, with a dated reason and prior score. A rubric change requires a versioned review of all affected entries. Adding an idea changes ranks but does not rerate old inputs.",
+  "evidence_policy": "Every record has an exact excerpt from the user note, source location and fingerprint. Literature/product citations carried from earlier work are marked not rechecked this pass. Only explicitly read references receive a checked date and supported/unsupported claim description. No customer interviews, purchase observations, or new experiments were conducted for this review.",
+  "research": {
+    "version": "2026-11-10 fine-grained; N17 added 2026-11-30",
+    "feasibility": "round_half_up(min(0.25*claim+0.30*technical+0.25*resources+0.20*validation, min(components)+1),1)",
+    "impact": "round_half_up(0.45*value+0.30*reach+0.25*distinctiveness,1)",
+    "input_scale": "1–5, half-point component steps",
+    "status": "Existing 252 assessments retained and checked against exact decimal arithmetic. N17 is a new scoped assessment. Research score product is a planning sort key, not a probability or expected utility."
+  },
+  "weight_rationale": "Originality weights treat its two facets symmetrically. Startup weights prioritize the hypothesized buyer problem (40%), then a useful pilot (35%), then potential advantage (25%). These are declared planning preferences, not empirical findings.",
+  "scale_assumptions": "The anchored ordinal judgments are treated as equally spaced for this sorting rule. Weighted sums permit compensation across components. Originality has nine attainable base scores, so ties are expected; decimal normalization is not measurement precision."
+}
