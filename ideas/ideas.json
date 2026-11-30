@@ -10,7 +10,7 @@
     "impact": "Impact is conditional on success of the SAME rated version, within its relevant scientific or practical community. Venue fit affects feasibility; impact is not penalized a second time for lying outside ML. Broad topic importance does not automatically transfer to a small diagnostic.",
     "scope": "Research ideas selected for the website from the current Sunay Storage notebook. Separate companion agendas and manuscript revision notes are outside this collection.",
     "caveats": "Scores are judgmental planning indices on a 1–5 scale, shown to one decimal. Both assess the same stated scope. Component weights and the bottleneck cap are judgment calls. Small decimal gaps are weak evidence, not measured differences or acceptance probabilities. Genuine ties are retained.",
-    "coverage": "320 visible entries: 252 rated, 50 not applicable, and 18 research questions not yet assessed.",
+    "coverage": "321 visible entries: 252 rated, 50 not applicable, and 19 research questions not yet assessed.",
     "evidence": "Each entry assessed in the November 10 scoring pass and its first-pass assessment received a second review for source fidelity and score consistency. Targeted primary literature checks focused on close overlaps and consequential ratings, with full methods inspected for selected cases. Abstract-only and failed-access checks are distinguished in the review records. No entry has exhaustive novelty clearance.",
     "existing": "Established manuscript components are not converted into invented follow-on papers. Genuine open continuations and finishing working papers are scored on their stated remaining work; B055, B068, and B263 remain manuscript-completion candidates. An unanswered broad question can still receive a low score; it need not already be a complete proposal.",
     "schedule": "Use weeks 1-2 to settle the claim, closest baseline, resources, and first discriminating result. Weeks 3-6 develop the core result; weeks 7-9 test robustness and comparisons; weeks 10-12 write and revise. Reassess if the initial gate fails.",
@@ -8101,7 +8101,8 @@
         "B141",
         "R12",
         "N01",
-        "N12"
+        "N12",
+        "N17"
       ],
       "evidence": [],
       "section_number": 6,
@@ -17166,7 +17167,8 @@
         "B182",
         "B179",
         "N11",
-        "N13"
+        "N13",
+        "N17"
       ],
       "evidence": [],
       "section_number": null,
@@ -17405,7 +17407,8 @@
         "N01",
         "R12",
         "B140",
-        "N06-L"
+        "N06-L",
+        "N17"
       ],
       "evidence": [],
       "section_number": null,
@@ -17840,6 +17843,44 @@
         "novelty_cleared": false
       },
       "audit_uncertainty": "Not yet assessed.",
+      "score_revision": null
+    },
+    {
+      "id": "N17",
+      "title": "Simulating human responses to a post-economic world",
+      "scope": "Can populations of LLM agents simulate how humans would emotionally respond to a post-economic world? Investigate whether humanlike conversational behavior supports reliable behavioral predictions under unfamiliar social conditions.",
+      "gate": "Specify a post-economic scenario and an emotional response to measure. Can a simulation of many LLM agents predict human responses in a held-out comparison, and what would justify extrapolating beyond it?",
+      "related_ids": [
+        "R12",
+        "B140",
+        "N06"
+      ],
+      "original_text": "If we believe that current LLMs have passed the Turing test, then we should believe that they can serve as reliable simulators of human behavior, right? So can we simulate the way humans will emotionally respond to a post-economic world by running a simulation of many such LLMs?",
+      "original_title": "N17. Simulating human responses to a post-economic world",
+      "F": null,
+      "I": null,
+      "status": "unassessed_proposal",
+      "rated_version": "Not yet assessed.",
+      "feasibility_reason": "Not yet assessed.",
+      "impact_reason": "Not yet assessed.",
+      "confidence": "unassessed",
+      "evidence": [],
+      "section_number": null,
+      "section": "Recent directions: November 30, 2026",
+      "group": "",
+      "source_location": "Personal message screenshot · November 30, 2026",
+      "source_file": "",
+      "source_url": "",
+      "aliases": [],
+      "original_html": "<p>If we believe that current LLMs have passed the Turing test, then we should believe that they can serve as reliable simulators of human behavior, right? So can we simulate the way humans will emotionally respond to a post-economic world by running a simulation of many such LLMs?</p>",
+      "original_note": "Original wording transcribed from the screenshot.",
+      "content_updated": "2026-11-30",
+      "audit_checks": {
+        "source_checked": true,
+        "literature_checked": false,
+        "novelty_cleared": false
+      },
+      "audit_uncertainty": "Not yet assessed. The connection between Turing-test performance and valid behavioral simulation is a hypothesis to investigate.",
       "score_revision": null
     }
   ],
