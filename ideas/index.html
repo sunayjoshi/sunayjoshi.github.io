@@ -5,13 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow, noarchive">
   <meta name="referrer" content="no-referrer">
-  <meta name="description" content="Explore Sunay Storage by topic, search research questions, and compare feasibility and impact.">
+  <meta name="description" content="Explore Sunay Storage by topic and compare feasibility, impact, originality, and startup potential.">
   <meta name="theme-color" content="#ffffff">
   <title>Idea navigator · Sunay Joshi</title>
   <link rel="icon" href="/images/favicon.ico?v=upenn">
-  <link rel="stylesheet" href="styles.css?v=20261111e">
+  <link rel="stylesheet" href="styles.css?v=20261130rankings">
   <link rel="stylesheet" href="pareto.css?v=20261111e">
-  <script type="module" src="app.js?v=20261130n16"></script>
+  <script type="module" src="app.js?v=20261130rankings"></script>
 </head>
 <body>
   <a class="skip-link" href="#explore">Skip to ideas</a>
@@ -36,6 +36,8 @@
           <button id="tab-bubbles" type="button" role="tab" data-view="bubbles" aria-controls="bubbles-panel" aria-selected="true">Topic bubbles</button>
           <button id="tab-list" type="button" role="tab" data-view="list" aria-controls="list-panel" aria-selected="false" tabindex="-1">List</button>
           <button id="tab-pareto" type="button" role="tab" data-view="pareto" aria-controls="pareto-panel" aria-selected="false" tabindex="-1">Feasibility × impact</button>
+          <button id="tab-originality" type="button" role="tab" data-view="originality" aria-controls="originality-panel" aria-selected="false" tabindex="-1">Originality</button>
+          <button id="tab-startup" type="button" role="tab" data-view="startup" aria-controls="startup-panel" aria-selected="false" tabindex="-1">Startup potential</button>
         </div>
         <label class="pareto-filter"><input type="checkbox" id="pareto-only"> Pareto only</label>
       </div>
@@ -47,6 +49,8 @@
         <div class="column-labels" aria-hidden="true"><span>IDEA</span><span>FEASIBILITY</span><span>IMPACT</span></div>
         <section id="ideas" aria-label="Research ideas"></section>
       </section>
+      <section id="originality-panel" class="ranking-panel" role="tabpanel" aria-labelledby="tab-originality" hidden></section>
+      <section id="startup-panel" class="ranking-panel" role="tabpanel" aria-labelledby="tab-startup" hidden></section>
       <div id="empty" hidden><h2>No matching ideas</h2><p>Try a broader question or clear the topic filter.</p><button id="reset" type="button">Reset search and filters</button></div>
     </section>
     <details class="rubric"><summary>About the scores</summary><div id="rubric-body"></div></details>
