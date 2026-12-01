@@ -35,7 +35,7 @@ def recompute(method, inputs, ideas):
     assert len(records) == len({x['id'] for x in records}), 'Duplicate assessment ID'
     assert not (set(method['excluded_ids']) & set(canonical)), 'Hidden idea in public data'
     output = {
-        'updated': method['assessment_date'],
+        'updated': inputs['assessment_date'],
         'method_version': method['version'],
         'caveat': method['interpretation'],
         'provenance': {'inputs': 'ranking-inputs.json', 'method': 'ranking-method.json',
