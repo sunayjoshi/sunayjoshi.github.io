@@ -1,9 +1,9 @@
 {
   "method_version": "2026-11-30-v2",
-  "source_commit": "eef13ac74b7d11f70289a099b08df8b98b6bd39e",
-  "assessment_date": "2026-11-30",
+  "source_commit": "1d95d2df48c6466d96b546d0a024f3db84cee0aa",
+  "assessment_date": "2026-12-01",
   "data_basis": "Current full source notes, scoped questions and first checks; explicit AI rubric judgments, with retained prior startup inputs considered during review. General comparison baselines are unverified assessor background unless marked otherwise. No new experiments, human-response observations, customer interviews or revenue data.",
-  "review_process": "Five disjoint batches used the same anchored rubric; a separate pass checked completeness, formulas, provenance and cross-batch consistency. This is not independent human validation or an inter-rater reliability estimate. Prior originality totals were withheld from batch review; prior startup components were visible to avoid unexplained changes.",
+  "review_process": "Five disjoint batches used the same anchored rubric; a separate pass checked completeness, formulas, provenance and cross-batch consistency. This is not independent human validation or an inter-rater reliability estimate. Prior originality totals were withheld from batch review; prior startup components were visible to avoid unexplained changes. The December 1 addition uses the same anchors and checks the two comparators named in its assessment.",
   "update_rule": "Keep frozen component inputs for unchanged source fingerprints and rubric. New content/evidence or an explicitly requested reassessment can change inputs, with a dated reason and prior score. A rubric change requires a versioned review of all affected entries. Adding an idea changes ranks but does not rerate old inputs.",
   "supplemental": {
     "N06-E": {
@@ -15367,6 +15367,90 @@
         ],
         "component_changes": [
           "Initial assessment; no previous startup inputs."
+        ]
+      }
+    },
+    {
+      "id": "N18",
+      "idea_id": "N18",
+      "title": "Who will build the Chess.com of math?",
+      "source_fingerprint": "8d7827d96e04c7d1c15d89ece3cf50b750c787c6e712493f879d516c0c0e1cdb",
+      "assessed_at": "2026-12-01",
+      "evaluator": "AI rubric assessment",
+      "source_excerpt": "If we believe in mathematical AGI, then math will go the way of chess, i.e., it will become something of a sport, for our and others' entertainment. If so, who will build the math version of 'chess.com'? And what will that look like?",
+      "source_location": "Personal message screenshot · December 1, 2026",
+      "source_url": "https://github.com/sunayjoshi/sunayjoshi.github.io/blob/1d95d2df48c6466d96b546d0a024f3db84cee0aa/ideas/ideas.json",
+      "source_fields_reviewed": [
+        "title",
+        "scope",
+        "gate",
+        "original_text"
+      ],
+      "prior_scores": {
+        "originality": null,
+        "startup": null
+      },
+      "prior_startup_components": null,
+      "originality": {
+        "departure": 2,
+        "consequence": 2,
+        "baseline": "MathDash offers competitive math duels. The Caltech Mathathon brought people together to explore mathematics with AI.",
+        "departure_reason": "The proposed league puts human–AI teams in head-to-head proof matches and gives spectators a live view of the work.",
+        "consequence_reason": "Even if an AI can solve a problem alone, people might return to watch how different teams find a proof. A second match tests that prediction.",
+        "missing_evidence": "Whether spectators can follow a live proof and whether teams or viewers return for another match.",
+        "comparison_source": "targeted_external_check",
+        "evidence_status": "targeted_external_check",
+        "sources": [
+          {
+            "label": "MathDash",
+            "url": "https://mathdash.com/",
+            "checked_level": "Product homepage, indexed description of the contest-training plan",
+            "checked_at": "2026-12-01",
+            "supports": "MathDash offers duels and ratings for contest training.",
+            "does_not_establish": "Demand for watching human–AI teams solve proofs live."
+          },
+          {
+            "label": "Caltech Mathathon Challenge",
+            "url": "https://www.caltech.edu/campus-life-events/calendar/caltech-mathathon-challenge-1",
+            "checked_level": "Caltech event listing, dates and organizer description",
+            "checked_at": "2026-12-01",
+            "supports": "Caltech students organized a weekend event about using AI to deepen mathematical understanding.",
+            "does_not_establish": "Repeat participation, paying spectators, or a recurring league."
+          }
+        ],
+        "change_reason": "Initial assessment of the December 1 note under the existing rubric."
+      },
+      "startup": {
+        "demand": 4,
+        "product": 7,
+        "edge": 4,
+        "buyer_product": "A math club could host two streamed proof matches for contestants and spectators.",
+        "demand_reason": "Clubs and contest players are plausible early users. Who would pay for a recurring event, and why, remains open.",
+        "product_reason": "An organizer can give two teams the same problem, stream their work, and count returning players and viewers at the next match.",
+        "edge_reason": "Teams that publish Lean-checked proofs give viewers something to revisit. Another organizer could copy the format.",
+        "missing_evidence": "Proofs that an audience can follow live, repeat attendance, willingness to pay, and any advantage in attracting teams or spectators.",
+        "change_reason": "Initial assessment of a two-match pilot under the existing rubric.",
+        "evidence_status": "targeted_external_check",
+        "sources": [
+          {
+            "label": "MathDash",
+            "url": "https://mathdash.com/",
+            "checked_level": "Product homepage, indexed description of the contest-training plan",
+            "checked_at": "2026-12-01",
+            "supports": "MathDash offers duels and ratings for contest training.",
+            "does_not_establish": "Demand for watching human–AI teams solve proofs live."
+          },
+          {
+            "label": "Caltech Mathathon Challenge",
+            "url": "https://www.caltech.edu/campus-life-events/calendar/caltech-mathathon-challenge-1",
+            "checked_level": "Caltech event listing, dates and organizer description",
+            "checked_at": "2026-12-01",
+            "supports": "Caltech students organized a weekend event about using AI to deepen mathematical understanding.",
+            "does_not_establish": "Repeat participation, paying spectators, or a recurring league."
+          }
+        ],
+        "component_changes": [
+          "Initial assessment."
         ]
       }
     },

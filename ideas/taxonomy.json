@@ -1982,9 +1982,15 @@
                 "ideaId": "N08",
                 "name": "A personal assistant that learns how I work",
                 "label": "A personal assistant that learns how I work"
+              },
+              {
+                "id": "idea-N18",
+                "ideaId": "N18",
+                "name": "Who will build the Chess.com of math?",
+                "label": "Who will build the Chess.com of math?"
               }
             ],
-            "count": 18
+            "count": 19
           },
           {
             "id": "human/creativity",
@@ -2031,7 +2037,7 @@
             "count": 6
           }
         ],
-        "count": 45
+        "count": 46
       },
       {
         "id": "research",
@@ -2252,7 +2258,7 @@
         "count": 31
       }
     ],
-    "count": 321
+    "count": 322
   },
   "byId": {
     "B001": {
@@ -8158,6 +8164,37 @@
         "post-scarcity",
         "human validation",
         "predictive validity"
+      ]
+    },
+    "N18": {
+      "domain": "human",
+      "topic": "human/tools",
+      "tags": [
+        "Math as a sport",
+        "Human–AI teams",
+        "Math hackathons"
+      ],
+      "concepts": [
+        "curiosity",
+        "agents",
+        "proofs"
+      ],
+      "keywords": [
+        "Chess.com",
+        "mathematical AGI",
+        "recreational mathematics",
+        "math competition",
+        "head-to-head matches",
+        "human–AI teams",
+        "collaborative problem solving",
+        "math hackathon",
+        "Caltech",
+        "Lean",
+        "formal proof",
+        "Hexagon",
+        "Twitch",
+        "spectator sport",
+        "livestreaming"
       ]
     }
   },

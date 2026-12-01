@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "snapshot": "2026-11-30 updated; N17 research assessment added; previous research ratings retained",
+  "snapshot": "2026-12-01 updated; N18 product idea added",
   "source_url": "https://www.overleaf.com/project/679049496c769f29fefd3f44",
   "method": {
-    "date": "Content updated November 30, 2026; 252 research scores reviewed November 10; N17 assessed November 30, 2026",
+    "date": "Content updated December 1, 2026; 252 research scores reviewed November 10; N17 assessed November 30, 2026",
     "source_url": "https://www.overleaf.com/project/679049496c769f29fefd3f44",
     "baseline": "One primary project receiving sustained attention for twelve weeks, with ordinary advisor/coauthor feedback, public or already accessible data and checkpoints, and a bounded academic compute plan. Named contacts are not assumed to have committed labor, specialist labels, hardware, or new grants.",
     "feasibility": "Feasibility assesses a credible ML conference-paper contribution, including a distinct result, proof or evaluation, comparisons, and writing. It assesses the actual stated or explicitly narrowed source question. Easy implementation and an uninformative null pilot do not by themselves make a paper feasible.",
     "impact": "Impact is conditional on success of the SAME rated version, within its relevant scientific or practical community. Venue fit affects feasibility; impact is not penalized a second time for lying outside ML. Broad topic importance does not automatically transfer to a small diagnostic.",
     "scope": "Research ideas selected for the website from the current Sunay Storage notebook. Separate companion agendas and manuscript revision notes are outside this collection.",
     "caveats": "Scores are judgmental planning indices on a 1–5 scale, shown to one decimal. Both assess the same stated scope. Component weights and the bottleneck cap are judgment calls. Small decimal gaps are weak evidence, not measured differences or acceptance probabilities. Genuine ties are retained.",
-    "coverage": "321 visible entries: 253 rated, 50 not applicable, and 18 research questions not yet assessed.",
+    "coverage": "322 visible entries: 253 rated, 51 not applicable, and 18 research questions not yet assessed.",
     "evidence": "Each entry assessed in the November 10 scoring pass and its first-pass assessment received a second review for source fidelity and score consistency. Targeted primary literature checks focused on close overlaps and consequential ratings, with full methods inspected for selected cases. Abstract-only and failed-access checks are distinguished in the review records. No entry has exhaustive novelty clearance.",
     "existing": "Established manuscript components are not converted into invented follow-on papers. Genuine open continuations and finishing working papers are scored on their stated remaining work; B055, B068, and B263 remain manuscript-completion candidates. An unanswered broad question can still receive a low score; it need not already be a complete proposal.",
     "schedule": "Use weeks 1-2 to settle the claim, closest baseline, resources, and first discriminating result. Weeks 3-6 develop the core result; weeks 7-9 test robustness and comparisons; weeks 10-12 write and revise. Reassess if the initial gate fails.",
@@ -1125,6 +1125,12 @@
           "checked_level": "primary abstract",
           "establishes": "MEMENTO distinguishes summary text from information retained in summary KV states and measures the latter channel.",
           "does_not_establish": "It does not isolate persistence of matched reasoning mistakes after erasure versus summarization."
+        },
+        {
+          "url": "https://arxiv.org/abs/2611.11725",
+          "checked_level": "D’Ambrosio, Albalak, Lehman and Stanley (2026), “The Value of Not Knowing: How Fresh Eyes through Naive LLMs Fuel Creativity.” Preprint, §§3–5.",
+          "establishes": "Filtering one topic from 1B pretraining, or inducing forgetting in a 7B model, sometimes produced ideas an LLM judge rated more novel. This gives a comparison for the intuition that forgetting can loosen fixation.",
+          "does_not_establish": "Does masking a failed attempt at inference help a model find a correct solution sooner at the same compute budget? The study changed training and scored invention proposals."
         }
       ],
       "audit_uncertainty": [
@@ -1152,7 +1158,8 @@
       "source_file": "october31/notebook-a.tex",
       "source_url": "https://www.overleaf.com/project/679049496c769f29fefd3f44",
       "aliases": [],
-      "original_note": "Original citation markers link to Storage; checked references are listed above when available."
+      "original_note": "Original citation markers link to Storage; checked references are listed above when available.",
+      "content_updated": "2026-12-01"
     },
     {
       "id": "B016",
@@ -1181,7 +1188,14 @@
         "primary_literature": false,
         "underlying_project_manuscripts": false
       },
-      "audit_evidence": [],
+      "audit_evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.11725",
+          "checked_level": "D’Ambrosio, Albalak, Lehman and Stanley (2026), “The Value of Not Knowing: How Fresh Eyes through Naive LLMs Fuel Creativity.” Preprint, §§3–5.",
+          "establishes": "In three of four 7B domains, inducing topic-specific forgetting produced seeds an LLM judge rated more novel than seeds from the same-size baseline, even when the baseline was prompted to act unfamiliar with the topic.",
+          "does_not_establish": "Would withholding only a math problem’s reputation change persistence or accuracy while preserving the model’s knowledge of the mathematics?"
+        }
+      ],
       "audit_uncertainty": [
         "Exhaustive novelty clearance is not established.",
         "Relevant primary literature was not independently opened in this audit; source related-work statements are not treated as novelty clearance."
@@ -1208,7 +1222,8 @@
       "source_file": "october31/notebook-a.tex",
       "source_url": "https://www.overleaf.com/project/679049496c769f29fefd3f44",
       "aliases": [],
-      "original_note": "Original citation markers link to Storage; checked references are listed above when available."
+      "original_note": "Original citation markers link to Storage; checked references are listed above when available.",
+      "content_updated": "2026-12-01"
     },
     {
       "id": "B017",
@@ -7476,7 +7491,14 @@
         "same_scoped_result_for_both_scores": true,
         "inherited_related_work_independently_verified": false
       },
-      "audit_evidence": [],
+      "audit_evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.13750",
+          "checked_level": "Emily Xia Meng et al. (2026), “Studying the Effects of Task Diversity Using Small Mathematical Worlds.” Held-out-property probing experiments.",
+          "establishes": "A linear probe recovered some permutation properties that the Transformer had never been trained to predict. One could take a property with a strong probe and ask what mathematical relation the model uses to encode it.",
+          "does_not_establish": "Whether the mechanism can be explained to a mathematician or suggests a new conjecture."
+        }
+      ],
       "audit_uncertainty": "Primary checks are targeted, not an exhaustive novelty review; project access and completed groundwork were not assumed.",
       "score_revision": "2026-11-10 fine-grained",
       "coarse_F": 1,
@@ -7534,7 +7556,14 @@
         "same_scoped_result_for_both_scores": true,
         "inherited_related_work_independently_verified": false
       },
-      "audit_evidence": [],
+      "audit_evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.13750",
+          "checked_level": "Emily Xia Meng et al. (2026), “Studying the Effects of Task Diversity Using Small Mathematical Worlds.” Few-shot transfer experiments in IntWorld.",
+          "establishes": "A model that had learned successor needed few examples to learn predecessor. Removing successor from pretraining reduced that advantage. This suggests a test for a proposed definition: does it help on a new family of proofs?",
+          "does_not_establish": "Whether a model can discover and name a useful abstraction from proof texts. The training tasks here were specified in advance."
+        }
+      ],
       "audit_uncertainty": "Primary checks are targeted, not an exhaustive novelty review; project access and completed groundwork were not assumed.",
       "score_revision": "2026-11-10 fine-grained",
       "coarse_F": 2,
@@ -9501,7 +9530,8 @@
       "gate": "Retain as motivation; use B248 for a possible model of human contribution.",
       "confidence": "low",
       "related_ids": [
-        "B248"
+        "B248",
+        "N18"
       ],
       "evidence": [],
       "status": "not_proposal",
@@ -12611,7 +12641,8 @@
       "gate": "Define a falsifiable error event and compare against existing online testing and verification scheduling.",
       "related_ids": [
         "B204",
-        "B269"
+        "B269",
+        "N18"
       ],
       "evidence": [],
       "section_number": 10,
@@ -12740,7 +12771,14 @@
         "novelty_status": "not_freshly_verified",
         "access_or_compute_confirmed": false
       },
-      "audit_evidence": [],
+      "audit_evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.11725",
+          "checked_level": "D’Ambrosio, Albalak, Lehman and Stanley (2026), “The Value of Not Knowing: How Fresh Eyes through Naive LLMs Fuel Creativity.” Preprint, §§3–5.",
+          "establishes": "A model with limited knowledge of the target field proposed an idea, then a stronger mentor developed it. In three of four 7B domains, an LLM judge rated the resulting proposals more novel than refinements of baseline ideas.",
+          "does_not_establish": "Would a human newcomer with the right introduction solve an unfamiliar problem? The experiment evaluated written proposals from models, without testing inventions or recruiting human solvers."
+        }
+      ],
       "audit_uncertainty": [],
       "score_revision": "2026-11-10 fine-grained",
       "coarse_F": 2,
@@ -12766,7 +12804,8 @@
       "aliases": [
         "B247"
       ],
-      "original_note": "Original citation markers link to Storage; checked references are listed above when available."
+      "original_note": "Original citation markers link to Storage; checked references are listed above when available.",
+      "content_updated": "2026-12-01"
     },
     {
       "id": "B207",
@@ -13931,7 +13970,8 @@
         "B225",
         "B227",
         "B228",
-        "B248"
+        "B248",
+        "N18"
       ],
       "evidence": [],
       "section_number": 11,
@@ -13964,7 +14004,9 @@
       "impact_reason": "A short study could inform collaboration design; it would not establish an academic-transition policy.",
       "confidence": "low",
       "gate": "Measure actual participation or work quality rather than only stated attitudes.",
-      "related_ids": [],
+      "related_ids": [
+        "N18"
+      ],
       "evidence": [],
       "section_number": 11,
       "source_location": "Section 11; B228",
@@ -17692,7 +17734,15 @@
         "novelty_cleared": false
       },
       "audit_uncertainty": "Not yet assessed.",
-      "score_revision": null
+      "score_revision": null,
+      "audit_evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.13750",
+          "checked_level": "Emily Xia Meng et al. (2026), “Studying the Effects of Task Diversity Using Small Mathematical Worlds.” IntWorld and PermWorld probing and transfer experiments.",
+          "establishes": "The authors tested the same hypothesis in two toy worlds: does training on more tasks make other properties easier to recover? Probes generally improved in both worlds, while performance on new tasks depended on which tasks the model had seen.",
+          "does_not_establish": "How to choose new worlds or combine their results into a general theory."
+        }
+      ]
     },
     {
       "id": "N13",
@@ -17760,14 +17810,28 @@
       "aliases": [],
       "original_html": "<p>Can we view mathematics as a dynamic graph of theorems and proof dependencies, and inspect that graph to identify a useful new concept or definition? I am interested in when recurring structure can be isolated into a concept like “group,” and how introducing it changes the mathematics that develops afterward.</p>\n<p>One experiment is to let an AI keep solving problems, intervening whenever it tries to invoke groups or associated results and requiring it to work from elementary objects and operations. Compare this with the same problems and computational budget when it may use the concept. How do the resulting theorem and proof graphs differ—in repeated arguments, proof length, reuse of lemmas, connections between problems, and further discoveries?</p>\n<p>This is a proposed causal intervention on explicit concept use. A pretrained model may still draw on internal knowledge of groups, so the comparison does not isolate the full effect of possessing that knowledge. The broader discovery loop is to find recurring structure in elementary proofs, propose a definition that captures it, and test whether the new concept organizes reasoning and enables progress on further problems.</p>",
       "original_note": "",
-      "content_updated": "2026-11-29",
+      "content_updated": "2026-12-01",
       "audit_checks": {
         "source_checked": true,
         "literature_checked": false,
         "novelty_cleared": false
       },
       "audit_uncertainty": "Not yet assessed.",
-      "score_revision": null
+      "score_revision": null,
+      "audit_evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.11725",
+          "checked_level": "D’Ambrosio, Albalak, Lehman and Stanley (2026), “The Value of Not Knowing: How Fresh Eyes through Naive LLMs Fuel Creativity.” Preprint, §§3–5.",
+          "establishes": "The authors compared withholding a topic during training or inducing forgetting with simply prompting a trained model to act unfamiliar. A mentor then refined the seed ideas. The comparison suggests a control for N14: a model told to avoid groups may still draw on its training in group theory.",
+          "does_not_establish": "Whether withholding a mathematical concept changes a proof graph or helps a model discover a reusable definition. The paper measured LLM-rated invention proposals."
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.13750",
+          "checked_level": "Emily Xia Meng et al. (2026), “Studying the Effects of Task Diversity Using Small Mathematical Worlds.” IntWorld successor ablation and predecessor transfer experiment.",
+          "establishes": "Removing successor from the training mix made predecessor harder to learn from a few examples. One could similarly hold a target theorem fixed and vary which elementary facts a model encounters before it attempts the proof.",
+          "does_not_establish": "What changes when a model may explicitly invoke a definition during a proof. The paper varied training tasks and evaluated answers."
+        }
+      ]
     },
     {
       "id": "N15",
@@ -17923,7 +17987,45 @@
           "does_not_establish": "That every simulation fails, or any forecast for the proposed future scenario."
         }
       ]
+    },
+    {
+      "id": "N18",
+      "title": "Who will build the Chess.com of math?",
+      "scope": "If AI can do the mathematics, what will people still play or watch? A platform could host one-on-one matches, matches between human–AI teams, and timed math hackathons whose proofs teams could check in Lean and share. Mahdi suggested streaming matches on Twitch.",
+      "gate": "Stream one timed match between two human–AI teams on the same problem. Can viewers follow the proof as it develops, and do players and viewers come back for a second match?",
+      "related_ids": [
+        "B227",
+        "B228",
+        "R10",
+        "B268"
+      ],
+      "original_text": "Random entrepreneurial thought:\nIf we believe in mathematical AGI, then math will go the way of chess, i.e., it will become something of a sport, for our and others' entertainment. If so, who will build the math version of 'chess.com'? And what will that look like?\nMath is a bit richer than chess, so I think it should allow for\n(1) competitive 1-v-1 matches, as on chess.com;\n(2) competitive {human-AI team}-v-{human-AI team} matches;\n(3) collaborative projects, where a group of people work together to solve some obscure problem (open or not, doesn't really matter) in a fixed time window--something like a 'math hackathon' of the kind that Caltech hosted a while back.\nThe resulting manuscripts would be lean-verified and could be uploaded to an unvetted repository, like 'hexagon.com', which is growing in popularity among math academics, I hear.\n\nAnd, as Mahdi suggested, we could integrate this math-version of 'chess.com' with Twitch, for even more entertainment-value. We can make miracles like {GPT-7 + iShowSpeed} giving Terry Tao a run for his money live, with thousands of viewers donating dozens (!) of dollars.",
+      "original_title": "Random entrepreneurial thought:",
+      "F": null,
+      "I": null,
+      "status": "not_proposal",
+      "rated_version": "A platform for playing and watching mathematics.",
+      "feasibility_reason": "The note proposes a product. Its first test is whether people will play and watch a second match.",
+      "impact_reason": "The proposed benefit is recreational. A conference-paper contribution would require a separate research question.",
+      "confidence": "not_applicable",
+      "evidence": [],
+      "section_number": null,
+      "section": "Recent directions: December 1, 2026",
+      "group": "",
+      "source_location": "Personal message screenshot · December 1, 2026",
+      "source_file": "",
+      "source_url": "",
+      "aliases": [],
+      "original_html": "<p>Random entrepreneurial thought:<br>If we believe in mathematical AGI, then math will go the way of chess, i.e., it will become something of a sport, for our and others' entertainment. If so, who will build the math version of 'chess.com'? And what will that look like?</p>\n<p>Math is a bit richer than chess, so I think it should allow for<br>(1) competitive 1-v-1 matches, as on chess.com;<br>(2) competitive {human-AI team}-v-{human-AI team} matches;<br>(3) collaborative projects, where a group of people work together to solve some obscure problem (open or not, doesn't really matter) in a fixed time window--something like a 'math hackathon' of the kind that Caltech hosted a while back.</p>\n<p>The resulting manuscripts would be lean-verified and could be uploaded to an unvetted repository, like 'hexagon.com', which is growing in popularity among math academics, I hear.</p>\n<p>And, as Mahdi suggested, we could integrate this math-version of 'chess.com' with Twitch, for even more entertainment-value. We can make miracles like {GPT-7 + iShowSpeed} giving Terry Tao a run for his money live, with thousands of viewers donating dozens (!) of dollars.</p>",
+      "original_note": "Original wording transcribed from the screenshot.",
+      "content_updated": "2026-12-01",
+      "audit_checks": {
+        "source_checked": true,
+        "literature_checked": false,
+        "novelty_cleared": false
+      },
+      "score_revision": null
     }
   ],
-  "content_updated": "2026-11-30"
+  "content_updated": "2026-12-01"
 }
