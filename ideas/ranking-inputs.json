@@ -704,8 +704,8 @@
       "idea_id": "B015",
       "title": "Selective amnesia and efficient test-time search",
       "source_fingerprint": "a50221041f4734d4b05fdada3df7c59733ba988f70661d0a325608e67192dd25",
-      "assessed_at": "2026-11-30",
-      "evaluator": "AI rubric review, with a separate consistency check; no independent human validation",
+      "assessed_at": "2026-12-01",
+      "evaluator": "AI rubric reassessment",
       "source_excerpt": "Once an autoregressive model has tried the same approach five times, every attempt is still in its context. Sometimes when I’m stuck I wish I could forget how I approached a problem and look at it as a beginner. Could a model learn to mask off selected blocks of old tokens? I discussed the idea with Surbhi. The goal wo",
       "source_location": "Section 2; B015 within M003",
       "source_url": "https://github.com/sunayjoshi/sunayjoshi.github.io/blob/eef13ac74b7d11f70289a099b08df8b98b6bd39e/ideas/ideas.json",
@@ -716,8 +716,8 @@
         "original_text"
       ],
       "prior_scores": {
-        "originality": 7,
-        "startup": 65
+        "originality": 6.6,
+        "startup": 65.0
       },
       "prior_startup_components": {
         "demand": 7,
@@ -731,10 +731,19 @@
         "departure_reason": "Separating text removal from retained internal states makes selective forgetting a state-level intervention.",
         "consequence_reason": "A summary can omit a wrong turn while its cached states continue carrying the error, reversing the apparent benefit of deletion.",
         "missing_evidence": "Whether retained states causally preserve mistakes rather than useful lemmas is unknown.",
-        "comparison_source": "assessor_background_unverified",
-        "evidence_status": "source_and_assessor_judgment",
-        "sources": [],
-        "change_reason": "Versioned reassessment: replaces the earlier holistic originality score with explicit departure and consequence judgments. The old total was not decomposed or fitted to recover its ordering."
+        "comparison_source": "targeted_external_check",
+        "evidence_status": "targeted_external_check",
+        "sources": [
+          {
+            "label": "D’Ambrosio et al., The Value of Not Knowing: How Fresh Eyes through Naive LLMs Fuel Creativity",
+            "url": "https://arxiv.org/abs/2611.11725",
+            "checked_at": "2026-12-01",
+            "checked_level": "Experimental setup, results and limitations",
+            "supports": "Filtering one topic from 1B pretraining, or inducing forgetting in a 7B model, sometimes produced ideas an LLM judge rated more novel. This gives a comparison for the intuition that forgetting can loosen fixation.",
+            "does_not_establish": "Does masking a failed attempt at inference help a model find a correct solution sooner at the same compute budget? The study changed training and scored invention proposals."
+          }
+        ],
+        "change_reason": "The new comparison concerns topic-level forgetting before generation. The distinguishing prediction here is that a retained state can carry a verified wrong turn into the next attempt."
       },
       "startup": {
         "demand": 7,
@@ -745,19 +754,74 @@
         "product_reason": "Controlled wrong turns and fixed-budget continuations provide a direct test using accessible model tooling.",
         "edge_reason": "State-sensitive forgetting offers a distinctive control beyond text-only summarization, with durability unproven.",
         "missing_evidence": "Measured gains across models, access to required states and operational savings are unknown.",
-        "change_reason": "Unchanged components; reviewed against the fixed rubric.",
-        "evidence_status": "source_and_assessor_judgment",
-        "sources": [],
+        "change_reason": "The paper supplies a comparison for selective forgetting. Testing recovery after a verified wrong turn still requires an equal-budget continuation experiment.",
+        "evidence_status": "targeted_external_check",
+        "sources": [
+          {
+            "label": "D’Ambrosio et al., The Value of Not Knowing: How Fresh Eyes through Naive LLMs Fuel Creativity",
+            "url": "https://arxiv.org/abs/2611.11725",
+            "checked_at": "2026-12-01",
+            "checked_level": "Experimental setup, results and limitations",
+            "supports": "Filtering one topic from 1B pretraining, or inducing forgetting in a 7B model, sometimes produced ideas an LLM judge rated more novel. This gives a comparison for the intuition that forgetting can loosen fixation.",
+            "does_not_establish": "Does masking a failed attempt at inference help a model find a correct solution sooner at the same compute budget? The study changed training and scored invention proposals."
+          }
+        ],
         "component_changes": []
-      }
+      },
+      "assessment_history": [
+        {
+          "source_fingerprint": "a50221041f4734d4b05fdada3df7c59733ba988f70661d0a325608e67192dd25",
+          "assessed_at": "2026-11-30",
+          "evaluator": "AI rubric review, with a separate consistency check; no independent human validation",
+          "prior_scores": {
+            "originality": 7,
+            "startup": 65
+          },
+          "prior_startup_components": {
+            "demand": 7,
+            "product": 7,
+            "edge": 5
+          },
+          "originality": {
+            "departure": 2,
+            "consequence": 3,
+            "baseline": "Context truncation, textual summarization and cached-state reuse in reasoning.",
+            "departure_reason": "Separating text removal from retained internal states makes selective forgetting a state-level intervention.",
+            "consequence_reason": "A summary can omit a wrong turn while its cached states continue carrying the error, reversing the apparent benefit of deletion.",
+            "missing_evidence": "Whether retained states causally preserve mistakes rather than useful lemmas is unknown.",
+            "comparison_source": "assessor_background_unverified",
+            "evidence_status": "source_and_assessor_judgment",
+            "sources": [],
+            "change_reason": "Versioned reassessment: replaces the earlier holistic originality score with explicit departure and consequence judgments. The old total was not decomposed or fitted to recover its ordering."
+          },
+          "startup": {
+            "demand": 7,
+            "product": 7,
+            "edge": 5,
+            "buyer_product": "Hypothesis: reasoning-system teams compare restart, masking and summary policies under an equal compute budget.",
+            "demand_reason": "Repeated failed reasoning consumes compute and can contaminate subsequent attempts.",
+            "product_reason": "Controlled wrong turns and fixed-budget continuations provide a direct test using accessible model tooling.",
+            "edge_reason": "State-sensitive forgetting offers a distinctive control beyond text-only summarization, with durability unproven.",
+            "missing_evidence": "Measured gains across models, access to required states and operational savings are unknown.",
+            "change_reason": "Unchanged components; reviewed against the fixed rubric.",
+            "evidence_status": "source_and_assessor_judgment",
+            "sources": [],
+            "component_changes": []
+          },
+          "scores": {
+            "originality": 6.6,
+            "startup": 65.0
+          }
+        }
+      ]
     },
     {
       "id": "B016",
       "idea_id": "B016",
       "title": "Does the reputation of a hard problem inhibit a model?",
       "source_fingerprint": "6abc36a94119dee74ff454512d3a0edd2fa78f1d3677abcb619826759b45dd91",
-      "assessed_at": "2026-11-30",
-      "evaluator": "AI rubric review, with a separate consistency check; no independent human validation",
+      "assessed_at": "2026-12-01",
+      "evaluator": "AI rubric reassessment",
       "source_excerpt": "Does knowing that a problem is famous and hard change how hard a model tries? The story of Dantzig mistaking unsolved problems for homework made me wonder whether telling a model less about a problem’s reputation might give it a similar advantage. Could we hide that information, or selectively unlearn it, without remov",
       "source_location": "Section 2; B016",
       "source_url": "https://github.com/sunayjoshi/sunayjoshi.github.io/blob/eef13ac74b7d11f70289a099b08df8b98b6bd39e/ideas/ideas.json",
@@ -768,8 +832,8 @@
         "original_text"
       ],
       "prior_scores": {
-        "originality": 7,
-        "startup": 27
+        "originality": 5.5,
+        "startup": 27.0
       },
       "prior_startup_components": {
         "demand": 2,
@@ -777,16 +841,25 @@
         "edge": 2
       },
       "originality": {
-        "departure": 2,
+        "departure": 1,
         "consequence": 2,
         "baseline": "Prompt framing and difficulty-label effects on model performance.",
-        "departure_reason": "The proposal isolates a problem's reputation from its mathematical content and links that framing to persistence.",
+        "departure_reason": "Varying a reputation label applies a familiar framing experiment to mathematical problem solving. Holding the problem and token budget fixed isolates that label.",
         "consequence_reason": "Identical problems may become less solvable when a model is told they are historically difficult.",
         "missing_evidence": "Randomized framing effects, contamination controls, and a measure separating persistence from competence are missing.",
-        "comparison_source": "assessor_background_unverified",
-        "evidence_status": "source_and_assessor_judgment",
-        "sources": [],
-        "change_reason": "Versioned reassessment: replaces the earlier holistic originality score with explicit departure and consequence judgments. The old total was not decomposed or fitted to recover its ordering."
+        "comparison_source": "targeted_external_check",
+        "evidence_status": "targeted_external_check",
+        "sources": [
+          {
+            "label": "D’Ambrosio et al., The Value of Not Knowing: How Fresh Eyes through Naive LLMs Fuel Creativity",
+            "url": "https://arxiv.org/abs/2611.11725",
+            "checked_at": "2026-12-01",
+            "checked_level": "Experimental setup, results and limitations",
+            "supports": "In three of four 7B domains, inducing topic-specific forgetting produced seeds an LLM judge rated more novel than seeds from the same-size baseline, even when the baseline was prompted to act unfamiliar with the topic.",
+            "does_not_establish": "Would withholding only a math problem’s reputation change persistence or accuracy while preserving the model’s knowledge of the mathematics?"
+          }
+        ],
+        "change_reason": "Departure fell from 2 to 1. Randomizing a problem’s reputation uses a familiar framing intervention in a specific setting. The prediction about persistence on identical problems still merits 2 for consequence."
       },
       "startup": {
         "demand": 2,
@@ -797,11 +870,66 @@
         "product_reason": "Randomized task framing is feasible, but a useful diagnostic needs contamination and behavioral controls.",
         "edge_reason": "A framing benchmark is easily copied and has no stated scarce asset.",
         "missing_evidence": "It is unknown whether the effect is reproducible or predicts failures that a customer would pay to prevent.",
-        "change_reason": "Unchanged components; reviewed against the fixed rubric.",
-        "evidence_status": "source_and_assessor_judgment",
-        "sources": [],
+        "change_reason": "The paper helps distinguish a prompt from a change in training. The same matched-prompt pilot, uncertain buyer and easily copied protocol still apply.",
+        "evidence_status": "targeted_external_check",
+        "sources": [
+          {
+            "label": "D’Ambrosio et al., The Value of Not Knowing: How Fresh Eyes through Naive LLMs Fuel Creativity",
+            "url": "https://arxiv.org/abs/2611.11725",
+            "checked_at": "2026-12-01",
+            "checked_level": "Experimental setup, results and limitations",
+            "supports": "In three of four 7B domains, inducing topic-specific forgetting produced seeds an LLM judge rated more novel than seeds from the same-size baseline, even when the baseline was prompted to act unfamiliar with the topic.",
+            "does_not_establish": "Would withholding only a math problem’s reputation change persistence or accuracy while preserving the model’s knowledge of the mathematics?"
+          }
+        ],
         "component_changes": []
-      }
+      },
+      "assessment_history": [
+        {
+          "source_fingerprint": "6abc36a94119dee74ff454512d3a0edd2fa78f1d3677abcb619826759b45dd91",
+          "assessed_at": "2026-11-30",
+          "evaluator": "AI rubric review, with a separate consistency check; no independent human validation",
+          "prior_scores": {
+            "originality": 7,
+            "startup": 27
+          },
+          "prior_startup_components": {
+            "demand": 2,
+            "product": 4,
+            "edge": 2
+          },
+          "originality": {
+            "departure": 2,
+            "consequence": 2,
+            "baseline": "Prompt framing and difficulty-label effects on model performance.",
+            "departure_reason": "The proposal isolates a problem's reputation from its mathematical content and links that framing to persistence.",
+            "consequence_reason": "Identical problems may become less solvable when a model is told they are historically difficult.",
+            "missing_evidence": "Randomized framing effects, contamination controls, and a measure separating persistence from competence are missing.",
+            "comparison_source": "assessor_background_unverified",
+            "evidence_status": "source_and_assessor_judgment",
+            "sources": [],
+            "change_reason": "Versioned reassessment: replaces the earlier holistic originality score with explicit departure and consequence judgments. The old total was not decomposed or fitted to recover its ordering."
+          },
+          "startup": {
+            "demand": 2,
+            "product": 4,
+            "edge": 2,
+            "buyer_product": "Hypothesis: a reasoning lab commissions a benchmark of difficulty-framing effects.",
+            "demand_reason": "The purchaser and downstream workflow value are unclear beyond research interest.",
+            "product_reason": "Randomized task framing is feasible, but a useful diagnostic needs contamination and behavioral controls.",
+            "edge_reason": "A framing benchmark is easily copied and has no stated scarce asset.",
+            "missing_evidence": "It is unknown whether the effect is reproducible or predicts failures that a customer would pay to prevent.",
+            "change_reason": "Unchanged components; reviewed against the fixed rubric.",
+            "evidence_status": "source_and_assessor_judgment",
+            "sources": [],
+            "component_changes": []
+          },
+          "scores": {
+            "originality": 5.5,
+            "startup": 27.0
+          }
+        }
+      ]
     },
     {
       "id": "B017",
@@ -5668,8 +5796,8 @@
       "idea_id": "B133",
       "title": "Interpreting new mathematical intuitions",
       "source_fingerprint": "e34c7ab52cc9eaf0df300c7b4bbc83c6846cc658c85238970634d8dc7d468e59",
-      "assessed_at": "2026-11-30",
-      "evaluator": "AI rubric review, with a separate consistency check; no independent human validation",
+      "assessed_at": "2026-12-01",
+      "evaluator": "AI rubric reassessment",
       "source_excerpt": "If a model develops a kind of mathematical intuition that humans don’t have, could mechanistic interpretability help us recognize it? I wonder whether some intuitions might be as hard to translate as trying to show someone what four dimensions look like.\n\nRelated work. Davies et al. used learned patterns to help mathem",
       "source_location": "Section 5; B133",
       "source_url": "https://github.com/sunayjoshi/sunayjoshi.github.io/blob/eef13ac74b7d11f70289a099b08df8b98b6bd39e/ideas/ideas.json",
@@ -5680,7 +5808,7 @@
         "original_text"
       ],
       "prior_scores": {
-        "originality": 7,
+        "originality": 4.4,
         "startup": 26.5
       },
       "prior_startup_components": {
@@ -5695,25 +5823,91 @@
         "departure_reason": "It connects an unfamiliar learned mechanism to a human-usable intuition.",
         "consequence_reason": "The anticipated payoff is a conjecture without a concrete unexpected prediction.",
         "missing_evidence": "No extracted mechanism, conjecture or successful interpretation is supplied.",
-        "comparison_source": "assessor_background_unverified",
-        "evidence_status": "source_and_assessor_judgment",
-        "sources": [],
-        "change_reason": "Versioned reassessment: replaces the earlier holistic originality score with explicit departure and consequence judgments. The old total was not decomposed or fitted to recover its ordering."
+        "comparison_source": "targeted_external_check",
+        "evidence_status": "targeted_external_check",
+        "sources": [
+          {
+            "label": "Meng et al., Studying the Effects of Task Diversity Using Small Mathematical Worlds",
+            "url": "https://arxiv.org/abs/2610.13750",
+            "checked_at": "2026-12-01",
+            "checked_level": "Experimental setup, probing results and successor ablations",
+            "supports": "A linear probe recovered some permutation properties that the Transformer had never been trained to predict. One could take a property with a strong probe and ask what mathematical relation the model uses to encode it.",
+            "does_not_establish": "Whether the mechanism can be explained to a mathematician or suggests a new conjecture."
+          }
+        ],
+        "change_reason": "The study gives a candidate setting for looking for an unfamiliar mechanism. The proposed contribution remains a mathematical insight a person can use."
       },
       "startup": {
         "demand": 3,
-        "product": 2,
+        "product": 3,
         "edge": 3,
         "buyer_product": "Hypothesis: researchers use a model-discovered-intuition tool.",
         "demand_reason": "The broad research audience has no clearly purchasable workflow.",
-        "product_reason": "Extraction and translation methods must be discovered first.",
+        "product_reason": "IntWorld and PermWorld supply a specific starting point for a pilot: choose a held-out property that a probe can recover and inspect how the model computes it. A human-usable conjecture still requires a new method.",
         "edge_reason": "Interpretability and conjecture tools are familiar alternatives; no unique asset is identified.",
         "missing_evidence": "A usable mechanism, new mathematical output and demand are unknown.",
-        "change_reason": "Unchanged components; reviewed against the fixed rubric.",
-        "evidence_status": "source_and_assessor_judgment",
-        "sources": [],
-        "component_changes": []
-      }
+        "change_reason": "Pilot readiness rose from 2 to 3. A probe in PermWorld provides a specific model and property to investigate. Extracting a mechanism and translating it into a conjecture remain open.",
+        "evidence_status": "targeted_external_check",
+        "sources": [
+          {
+            "label": "Meng et al., Studying the Effects of Task Diversity Using Small Mathematical Worlds",
+            "url": "https://arxiv.org/abs/2610.13750",
+            "checked_at": "2026-12-01",
+            "checked_level": "Experimental setup, probing results and successor ablations",
+            "supports": "A linear probe recovered some permutation properties that the Transformer had never been trained to predict. One could take a property with a strong probe and ask what mathematical relation the model uses to encode it.",
+            "does_not_establish": "Whether the mechanism can be explained to a mathematician or suggests a new conjecture."
+          }
+        ],
+        "component_changes": [
+          "Pilot readiness 2 to 3. Buyer value and potential advantage retained."
+        ]
+      },
+      "assessment_history": [
+        {
+          "source_fingerprint": "e34c7ab52cc9eaf0df300c7b4bbc83c6846cc658c85238970634d8dc7d468e59",
+          "assessed_at": "2026-11-30",
+          "evaluator": "AI rubric review, with a separate consistency check; no independent human validation",
+          "prior_scores": {
+            "originality": 7,
+            "startup": 26.5
+          },
+          "prior_startup_components": {
+            "demand": 3,
+            "product": 2,
+            "edge": 3
+          },
+          "originality": {
+            "departure": 2,
+            "consequence": 1,
+            "baseline": "Mechanistic interpretation and automated mathematical conjecture discovery.",
+            "departure_reason": "It connects an unfamiliar learned mechanism to a human-usable intuition.",
+            "consequence_reason": "The anticipated payoff is a conjecture without a concrete unexpected prediction.",
+            "missing_evidence": "No extracted mechanism, conjecture or successful interpretation is supplied.",
+            "comparison_source": "assessor_background_unverified",
+            "evidence_status": "source_and_assessor_judgment",
+            "sources": [],
+            "change_reason": "Versioned reassessment: replaces the earlier holistic originality score with explicit departure and consequence judgments. The old total was not decomposed or fitted to recover its ordering."
+          },
+          "startup": {
+            "demand": 3,
+            "product": 2,
+            "edge": 3,
+            "buyer_product": "Hypothesis: researchers use a model-discovered-intuition tool.",
+            "demand_reason": "The broad research audience has no clearly purchasable workflow.",
+            "product_reason": "Extraction and translation methods must be discovered first.",
+            "edge_reason": "Interpretability and conjecture tools are familiar alternatives; no unique asset is identified.",
+            "missing_evidence": "A usable mechanism, new mathematical output and demand are unknown.",
+            "change_reason": "Unchanged components; reviewed against the fixed rubric.",
+            "evidence_status": "source_and_assessor_judgment",
+            "sources": [],
+            "component_changes": []
+          },
+          "scores": {
+            "originality": 4.4,
+            "startup": 26.5
+          }
+        }
+      ]
     },
     {
       "id": "B134",
@@ -9291,8 +9485,8 @@
       "idea_id": "B206",
       "title": "Helping researchers move between fields, and bringing problems to new solvers",
       "source_fingerprint": "586903ad9f26fcb3099d34f8e7938ed5cb243946ee104d7bc6513f66ec954235",
-      "assessed_at": "2026-11-30",
-      "evaluator": "AI rubric review, with a separate consistency check; no independent human validation",
+      "assessed_at": "2026-12-01",
+      "evaluator": "AI rubric reassessment",
       "source_excerpt": "What will mathematicians do if AI displaces some of the work they trained for? I imagine people in materials science, hardware design, or computational biology helping build a path into their field for a particular mathematician. What carries over? Perhaps the willingness, sometimes even the enjoyment, of following a d",
       "source_location": "Section 10; B206",
       "source_url": "https://github.com/sunayjoshi/sunayjoshi.github.io/blob/eef13ac74b7d11f70289a099b08df8b98b6bd39e/ideas/ideas.json",
@@ -9303,7 +9497,7 @@
         "original_text"
       ],
       "prior_scores": {
-        "originality": 5,
+        "originality": 5.5,
         "startup": 43.5
       },
       "prior_startup_components": {
@@ -9318,10 +9512,19 @@
         "departure_reason": "Combining prerequisite scaffolding with translation of a frontier problem into a new field offers a substantive workflow twist.",
         "consequence_reason": "A successful scaffold should improve actual transfer on an unfamiliar task, rather than merely make the learner feel informed.",
         "missing_evidence": "Expert-quality translations and evidence of productive outsider contributions are missing.",
-        "comparison_source": "assessor_background_unverified",
-        "evidence_status": "source_and_assessor_judgment",
-        "sources": [],
-        "change_reason": "Versioned reassessment: replaces the earlier holistic originality score with explicit departure and consequence judgments. The old total was not decomposed or fitted to recover its ordering."
+        "comparison_source": "targeted_external_check",
+        "evidence_status": "targeted_external_check",
+        "sources": [
+          {
+            "label": "D’Ambrosio et al., The Value of Not Knowing: How Fresh Eyes through Naive LLMs Fuel Creativity",
+            "url": "https://arxiv.org/abs/2611.11725",
+            "checked_at": "2026-12-01",
+            "checked_level": "Experimental setup, results and limitations",
+            "supports": "A model with limited knowledge of the target field proposed an idea, then a stronger mentor developed it. In three of four 7B domains, an LLM judge rated the resulting proposals more novel than refinements of baseline ideas.",
+            "does_not_establish": "Would a human newcomer with the right introduction solve an unfamiliar problem? The experiment evaluated written proposals from models, without testing inventions or recruiting human solvers."
+          }
+        ],
+        "change_reason": "The novice–mentor comparison adds a baseline. B206 asks whether a human researcher can learn to solve a problem in another field, a different outcome from a model judge’s novelty rating."
       },
       "startup": {
         "demand": 4,
@@ -9332,11 +9535,66 @@
         "product_reason": "A bounded brief-and-task pilot is possible; expert validation and useful transfer remain central dependencies.",
         "edge_reason": "Problem-specific scaffolding is more tailored than generic courses or challenge boards, but labor-intensive and imitable.",
         "missing_evidence": "Validated briefs, demonstrated transfer, delivery cost, and repeat buyer demand are missing.",
-        "change_reason": "Unchanged components; reviewed against the fixed rubric.",
-        "evidence_status": "source_and_assessor_judgment",
-        "sources": [],
+        "change_reason": "Expert review and evidence of learning on the destination task remain the limiting steps for an institute pilot.",
+        "evidence_status": "targeted_external_check",
+        "sources": [
+          {
+            "label": "D’Ambrosio et al., The Value of Not Knowing: How Fresh Eyes through Naive LLMs Fuel Creativity",
+            "url": "https://arxiv.org/abs/2611.11725",
+            "checked_at": "2026-12-01",
+            "checked_level": "Experimental setup, results and limitations",
+            "supports": "A model with limited knowledge of the target field proposed an idea, then a stronger mentor developed it. In three of four 7B domains, an LLM judge rated the resulting proposals more novel than refinements of baseline ideas.",
+            "does_not_establish": "Would a human newcomer with the right introduction solve an unfamiliar problem? The experiment evaluated written proposals from models, without testing inventions or recruiting human solvers."
+          }
+        ],
         "component_changes": []
-      }
+      },
+      "assessment_history": [
+        {
+          "source_fingerprint": "586903ad9f26fcb3099d34f8e7938ed5cb243946ee104d7bc6513f66ec954235",
+          "assessed_at": "2026-11-30",
+          "evaluator": "AI rubric review, with a separate consistency check; no independent human validation",
+          "prior_scores": {
+            "originality": 5,
+            "startup": 43.5
+          },
+          "prior_startup_components": {
+            "demand": 4,
+            "product": 5,
+            "edge": 4
+          },
+          "originality": {
+            "departure": 2,
+            "consequence": 2,
+            "baseline": "Cross-disciplinary learning support and challenge platforms that broadcast research problems.",
+            "departure_reason": "Combining prerequisite scaffolding with translation of a frontier problem into a new field offers a substantive workflow twist.",
+            "consequence_reason": "A successful scaffold should improve actual transfer on an unfamiliar task, rather than merely make the learner feel informed.",
+            "missing_evidence": "Expert-quality translations and evidence of productive outsider contributions are missing.",
+            "comparison_source": "assessor_background_unverified",
+            "evidence_status": "source_and_assessor_judgment",
+            "sources": [],
+            "change_reason": "Versioned reassessment: replaces the earlier holistic originality score with explicit departure and consequence judgments. The old total was not decomposed or fitted to recover its ordering."
+          },
+          "startup": {
+            "demand": 4,
+            "product": 5,
+            "edge": 4,
+            "buyer_product": "Hypothetical product: research institutes commission translated problem briefs and learning paths for new disciplinary entrants.",
+            "demand_reason": "The buyer is plausible, but repeated purchasing and the value of each transition are uncertain.",
+            "product_reason": "A bounded brief-and-task pilot is possible; expert validation and useful transfer remain central dependencies.",
+            "edge_reason": "Problem-specific scaffolding is more tailored than generic courses or challenge boards, but labor-intensive and imitable.",
+            "missing_evidence": "Validated briefs, demonstrated transfer, delivery cost, and repeat buyer demand are missing.",
+            "change_reason": "Unchanged components; reviewed against the fixed rubric.",
+            "evidence_status": "source_and_assessor_judgment",
+            "sources": [],
+            "component_changes": []
+          },
+          "scores": {
+            "originality": 5.5,
+            "startup": 43.5
+          }
+        }
+      ]
     },
     {
       "id": "B207",
@@ -12039,8 +12297,8 @@
       "idea_id": "B266",
       "title": "Finding new definitions across a family of proofs",
       "source_fingerprint": "8cb2d52f585bc328c901547581c1971da57101bde87f4d9f36c3f7d02920c041",
-      "assessed_at": "2026-11-30",
-      "evaluator": "AI rubric review, with a separate consistency check; no independent human validation",
+      "assessed_at": "2026-12-01",
+      "evaluator": "AI rubric reassessment",
       "source_excerpt": "Behrad asked whether AI had invented anything like a group, a communication channel or a rigid body. Suppose a model has already solved a large collection of problems. Could it recognize that several of its proofs keep rebuilding the same object, then compress those proofs by giving the object a definition? I’d be espe",
       "source_location": "Section 5; B266",
       "source_url": "https://github.com/sunayjoshi/sunayjoshi.github.io/blob/eef13ac74b7d11f70289a099b08df8b98b6bd39e/ideas/ideas.json",
@@ -12051,8 +12309,8 @@
         "original_text"
       ],
       "prior_scores": {
-        "originality": 7,
-        "startup": 35
+        "originality": 5.5,
+        "startup": 35.0
       },
       "prior_startup_components": {
         "demand": 3,
@@ -12066,10 +12324,19 @@
         "departure_reason": "Searching for recurring objects across differently named theorem families extends compression beyond one local proof vocabulary.",
         "consequence_reason": "A useful definition should aid a new theorem family, not merely shorten proofs already solved.",
         "missing_evidence": "A learned definition with held-out cross-family usefulness beyond existing library learning is unknown.",
-        "comparison_source": "assessor_background_unverified",
-        "evidence_status": "source_and_assessor_judgment",
-        "sources": [],
-        "change_reason": "Versioned reassessment: replaces the earlier holistic originality score with explicit departure and consequence judgments. The old total was not decomposed or fitted to recover its ordering."
+        "comparison_source": "targeted_external_check",
+        "evidence_status": "targeted_external_check",
+        "sources": [
+          {
+            "label": "Meng et al., Studying the Effects of Task Diversity Using Small Mathematical Worlds",
+            "url": "https://arxiv.org/abs/2610.13750",
+            "checked_at": "2026-12-01",
+            "checked_level": "Experimental setup, probing results and successor ablations",
+            "supports": "A model that had learned successor needed few examples to learn predecessor. Removing successor from pretraining reduced that advantage. This suggests a test for a proposed definition: does it help on a new family of proofs?",
+            "does_not_establish": "Whether a model can discover and name a useful abstraction from proof texts. The training tasks here were specified in advance."
+          }
+        ],
+        "change_reason": "An input ablation supplies a transfer comparison. Discovering a shared definition across proofs and testing it on a new theorem family remain the distinguishing steps."
       },
       "startup": {
         "demand": 3,
@@ -12080,11 +12347,66 @@
         "product_reason": "The abstraction mechanism and credible cross-family evaluation need discovery before a useful product.",
         "edge_reason": "Cross-family definition discovery could be distinctive compared with local lemma mining, with durability unproven.",
         "missing_evidence": "A working extractor, held-out proof gains and commercial demand are unknown.",
-        "change_reason": "Unchanged components; reviewed against the fixed rubric.",
-        "evidence_status": "source_and_assessor_judgment",
-        "sources": [],
+        "change_reason": "The transfer result gives a baseline for evaluation. A usable definition-discovery method is still a prerequisite for a pilot.",
+        "evidence_status": "targeted_external_check",
+        "sources": [
+          {
+            "label": "Meng et al., Studying the Effects of Task Diversity Using Small Mathematical Worlds",
+            "url": "https://arxiv.org/abs/2610.13750",
+            "checked_at": "2026-12-01",
+            "checked_level": "Experimental setup, probing results and successor ablations",
+            "supports": "A model that had learned successor needed few examples to learn predecessor. Removing successor from pretraining reduced that advantage. This suggests a test for a proposed definition: does it help on a new family of proofs?",
+            "does_not_establish": "Whether a model can discover and name a useful abstraction from proof texts. The training tasks here were specified in advance."
+          }
+        ],
         "component_changes": []
-      }
+      },
+      "assessment_history": [
+        {
+          "source_fingerprint": "8cb2d52f585bc328c901547581c1971da57101bde87f4d9f36c3f7d02920c041",
+          "assessed_at": "2026-11-30",
+          "evaluator": "AI rubric review, with a separate consistency check; no independent human validation",
+          "prior_scores": {
+            "originality": 7,
+            "startup": 35
+          },
+          "prior_startup_components": {
+            "demand": 3,
+            "product": 3,
+            "edge": 5
+          },
+          "originality": {
+            "departure": 2,
+            "consequence": 2,
+            "baseline": "Program-library learning, lemma mining and abstraction by proof compression.",
+            "departure_reason": "Searching for recurring objects across differently named theorem families extends compression beyond one local proof vocabulary.",
+            "consequence_reason": "A useful definition should aid a new theorem family, not merely shorten proofs already solved.",
+            "missing_evidence": "A learned definition with held-out cross-family usefulness beyond existing library learning is unknown.",
+            "comparison_source": "assessor_background_unverified",
+            "evidence_status": "source_and_assessor_judgment",
+            "sources": [],
+            "change_reason": "Versioned reassessment: replaces the earlier holistic originality score with explicit departure and consequence judgments. The old total was not decomposed or fitted to recover its ordering."
+          },
+          "startup": {
+            "demand": 3,
+            "product": 3,
+            "edge": 5,
+            "buyer_product": "Hypothesis: formal-mathematics teams use a definition-discovery tool evaluated on future proof search.",
+            "demand_reason": "The research audience is clear, but a recurring purchasing problem is not established.",
+            "product_reason": "The abstraction mechanism and credible cross-family evaluation need discovery before a useful product.",
+            "edge_reason": "Cross-family definition discovery could be distinctive compared with local lemma mining, with durability unproven.",
+            "missing_evidence": "A working extractor, held-out proof gains and commercial demand are unknown.",
+            "change_reason": "Unchanged components; reviewed against the fixed rubric.",
+            "evidence_status": "source_and_assessor_judgment",
+            "sources": [],
+            "component_changes": []
+          },
+          "scores": {
+            "originality": 5.5,
+            "startup": 35.0
+          }
+        }
+      ]
     },
     {
       "id": "B267",
@@ -14930,8 +15252,8 @@
       "idea_id": "N12",
       "title": "Automated theory-building through toy models",
       "source_fingerprint": "76bb70a688816b506f47fa73e3b7ff1a2e8efb8291e1d5b0ea4815b2d7aa2dce",
-      "assessed_at": "2026-11-30",
-      "evaluator": "AI rubric review, with a separate consistency check; no independent human validation",
+      "assessed_at": "2026-12-01",
+      "evaluator": "AI rubric reassessment",
       "source_excerpt": "If we are willing to relax the usual notion of rigor in applied mathematics, can we automate a useful form of theory-building? Given a hypothesis about the world, construct several distinct toy models in which it has a precise meaning. Ask a powerful AI system to analyze whether it holds in each model, using mathematic",
       "source_location": "Personal notes · November 29, 2026",
       "source_url": "https://github.com/sunayjoshi/sunayjoshi.github.io/blob/eef13ac74b7d11f70289a099b08df8b98b6bd39e/ideas/ideas.json",
@@ -14942,7 +15264,7 @@
         "original_text"
       ],
       "prior_scores": {
-        "originality": 6,
+        "originality": 5.5,
         "startup": 36.5
       },
       "prior_startup_components": {
@@ -14957,8 +15279,8 @@
         "departure_reason": "It combines cross-model hypothesis assessment with recursive formation of higher-order hypotheses.",
         "consequence_reason": "A claim may be rigorous within several models while belief in its real-world counterpart remains uncalibrated.",
         "missing_evidence": "A working aggregation procedure and useful higher-order claim tested in fresh models are missing.",
-        "comparison_source": "assessor_background_unverified",
-        "evidence_status": "source_and_assessor_judgment",
+        "comparison_source": "targeted_external_check",
+        "evidence_status": "targeted_external_check",
         "sources": [
           {
             "label": "Weisberg, Robustness Analysis",
@@ -14973,21 +15295,29 @@
             "checked_level": "Carried forward from the previous ranking; not rechecked in this review",
             "supports": "Retained comparison link; this review does not independently verify its claims.",
             "does_not_establish": "Empirical validation of the component scores or exhaustive literature/market coverage."
+          },
+          {
+            "label": "Meng et al., Studying the Effects of Task Diversity Using Small Mathematical Worlds",
+            "url": "https://arxiv.org/abs/2610.13750",
+            "checked_at": "2026-12-01",
+            "checked_level": "Experimental setup, probing results and successor ablations",
+            "supports": "The authors tested the same hypothesis in two toy worlds: does training on more tasks make other properties easier to recover? Probes generally improved in both worlds, while performance on new tasks depended on which tasks the model had seen.",
+            "does_not_establish": "How to choose new worlds or combine their results into a general theory."
           }
         ],
-        "change_reason": "Versioned reassessment: replaces the earlier holistic originality score with explicit departure and consequence judgments. The old total was not decomposed or fitted to recover its ordering."
+        "change_reason": "The two-world experiment supplies a worked comparison. The distinctive step in N12 is proposing higher-order hypotheses from the results and testing them in fresh worlds."
       },
       "startup": {
         "demand": 4,
-        "product": 3,
+        "product": 4,
         "edge": 4,
         "buyer_product": "Hypothesis: research teams use a cross-model theory-building workbench.",
         "demand_reason": "An identifiable research audience exists, but a recurring costly workflow is not established.",
-        "product_reason": "Trustworthy within-model analyses and an interpretation of disagreement are central prerequisites.",
+        "product_reason": "A pilot can start by repeating one task-diversity comparison in IntWorld and PermWorld. Turning agreement or disagreement into a new, testable higher-order claim remains unresolved.",
         "edge_reason": "The recursive comparison workflow offers some distinction from hypothesis generators, with durability unknown.",
         "missing_evidence": "Analysis reliability, model diversity, useful discoveries and demand are unknown.",
-        "change_reason": "Unchanged components; reviewed against the fixed rubric.",
-        "evidence_status": "source_and_assessor_judgment",
+        "change_reason": "Pilot readiness rose from 3 to 4. One can test the first comparison on specified integer and permutation tasks. Generating a useful second hypothesis and interpreting divergent results remain open.",
+        "evidence_status": "targeted_external_check",
         "sources": [
           {
             "label": "Google Labs · Co-Scientist Workbench",
@@ -14995,10 +15325,89 @@
             "checked_level": "Carried forward from the previous ranking; not rechecked in this review",
             "supports": "Retained comparison link; this review does not independently verify its claims.",
             "does_not_establish": "Empirical validation of the component scores or exhaustive literature/market coverage."
+          },
+          {
+            "label": "Meng et al., Studying the Effects of Task Diversity Using Small Mathematical Worlds",
+            "url": "https://arxiv.org/abs/2610.13750",
+            "checked_at": "2026-12-01",
+            "checked_level": "Experimental setup, probing results and successor ablations",
+            "supports": "The authors tested the same hypothesis in two toy worlds: does training on more tasks make other properties easier to recover? Probes generally improved in both worlds, while performance on new tasks depended on which tasks the model had seen.",
+            "does_not_establish": "How to choose new worlds or combine their results into a general theory."
           }
         ],
-        "component_changes": []
-      }
+        "component_changes": [
+          "Pilot readiness 3 to 4. Buyer value and potential advantage retained."
+        ]
+      },
+      "assessment_history": [
+        {
+          "source_fingerprint": "76bb70a688816b506f47fa73e3b7ff1a2e8efb8291e1d5b0ea4815b2d7aa2dce",
+          "assessed_at": "2026-11-30",
+          "evaluator": "AI rubric review, with a separate consistency check; no independent human validation",
+          "prior_scores": {
+            "originality": 6,
+            "startup": 36.5
+          },
+          "prior_startup_components": {
+            "demand": 4,
+            "product": 3,
+            "edge": 4
+          },
+          "originality": {
+            "departure": 2,
+            "consequence": 2,
+            "baseline": "Robustness analysis across toy models and automated concept formation.",
+            "departure_reason": "It combines cross-model hypothesis assessment with recursive formation of higher-order hypotheses.",
+            "consequence_reason": "A claim may be rigorous within several models while belief in its real-world counterpart remains uncalibrated.",
+            "missing_evidence": "A working aggregation procedure and useful higher-order claim tested in fresh models are missing.",
+            "comparison_source": "assessor_background_unverified",
+            "evidence_status": "source_and_assessor_judgment",
+            "sources": [
+              {
+                "label": "Weisberg, Robustness Analysis",
+                "url": "https://doi.org/10.1086/518628",
+                "checked_level": "Carried forward from the previous ranking; not rechecked in this review",
+                "supports": "Retained comparison link; this review does not independently verify its claims.",
+                "does_not_establish": "Empirical validation of the component scores or exhaustive literature/market coverage."
+              },
+              {
+                "label": "Colton, Bundy and Walsh, Automatic Concept Formation in Pure Mathematics",
+                "url": "https://ijcai.org/proceedings/1999/112",
+                "checked_level": "Carried forward from the previous ranking; not rechecked in this review",
+                "supports": "Retained comparison link; this review does not independently verify its claims.",
+                "does_not_establish": "Empirical validation of the component scores or exhaustive literature/market coverage."
+              }
+            ],
+            "change_reason": "Versioned reassessment: replaces the earlier holistic originality score with explicit departure and consequence judgments. The old total was not decomposed or fitted to recover its ordering."
+          },
+          "startup": {
+            "demand": 4,
+            "product": 3,
+            "edge": 4,
+            "buyer_product": "Hypothesis: research teams use a cross-model theory-building workbench.",
+            "demand_reason": "An identifiable research audience exists, but a recurring costly workflow is not established.",
+            "product_reason": "Trustworthy within-model analyses and an interpretation of disagreement are central prerequisites.",
+            "edge_reason": "The recursive comparison workflow offers some distinction from hypothesis generators, with durability unknown.",
+            "missing_evidence": "Analysis reliability, model diversity, useful discoveries and demand are unknown.",
+            "change_reason": "Unchanged components; reviewed against the fixed rubric.",
+            "evidence_status": "source_and_assessor_judgment",
+            "sources": [
+              {
+                "label": "Google Labs · Co-Scientist Workbench",
+                "url": "https://labs.google/science/",
+                "checked_level": "Carried forward from the previous ranking; not rechecked in this review",
+                "supports": "Retained comparison link; this review does not independently verify its claims.",
+                "does_not_establish": "Empirical validation of the component scores or exhaustive literature/market coverage."
+              }
+            ],
+            "component_changes": []
+          },
+          "scores": {
+            "originality": 5.5,
+            "startup": 36.5
+          }
+        }
+      ]
     },
     {
       "id": "N13",
@@ -15080,8 +15489,8 @@
       "idea_id": "N14",
       "title": "Discovering mathematical concepts through interventions",
       "source_fingerprint": "58a788d75f735e87d7a3e5822eb3373d63d28ef5fba417c90dadb20bb3bcbdca",
-      "assessed_at": "2026-11-30",
-      "evaluator": "AI rubric review, with a separate consistency check; no independent human validation",
+      "assessed_at": "2026-12-01",
+      "evaluator": "AI rubric reassessment",
       "source_excerpt": "Can we view mathematics as a dynamic graph of theorems and proof dependencies, and inspect that graph to identify a useful new concept or definition? I am interested in when recurring structure can be isolated into a concept like “group,” and how introducing it changes the mathematics that develops afterward.\n\nOne expe",
       "source_location": "Personal notes · November 29, 2026",
       "source_url": "https://github.com/sunayjoshi/sunayjoshi.github.io/blob/eef13ac74b7d11f70289a099b08df8b98b6bd39e/ideas/ideas.json",
@@ -15092,7 +15501,7 @@
         "original_text"
       ],
       "prior_scores": {
-        "originality": 7,
+        "originality": 5.5,
         "startup": 32.5
       },
       "prior_startup_components": {
@@ -15107,8 +15516,8 @@
         "departure_reason": "It combines recurring proof structure with interventions on explicit concept use to evaluate proposed definitions.",
         "consequence_reason": "Allowing a concept may change lemma reuse and later discoveries as well as proof length, while banning its words does not remove latent knowledge.",
         "missing_evidence": "A valid explicit-use intervention, reliable dependency graphs, and a successful definition-discovery loop are missing.",
-        "comparison_source": "assessor_background_unverified",
-        "evidence_status": "source_and_assessor_judgment",
+        "comparison_source": "targeted_external_check",
+        "evidence_status": "targeted_external_check",
         "sources": [
           {
             "label": "Ellis et al., DreamCoder",
@@ -15123,24 +15532,120 @@
             "checked_level": "Carried forward from the previous ranking; not rechecked in this review",
             "supports": "Retained comparison link; this review does not independently verify its claims.",
             "does_not_establish": "Empirical validation of the component scores or exhaustive literature/market coverage."
+          },
+          {
+            "label": "D’Ambrosio et al., The Value of Not Knowing: How Fresh Eyes through Naive LLMs Fuel Creativity",
+            "url": "https://arxiv.org/abs/2611.11725",
+            "checked_at": "2026-12-01",
+            "checked_level": "Experimental setup, results and limitations",
+            "supports": "The authors compared withholding a topic during training or inducing forgetting with simply prompting a trained model to act unfamiliar. A mentor then refined the seed ideas. The comparison suggests a control for N14: a model told to avoid groups may still draw on its training in group theory.",
+            "does_not_establish": "Whether withholding a mathematical concept changes a proof graph or helps a model discover a reusable definition. The paper measured LLM-rated invention proposals."
+          },
+          {
+            "label": "Meng et al., Studying the Effects of Task Diversity Using Small Mathematical Worlds",
+            "url": "https://arxiv.org/abs/2610.13750",
+            "checked_at": "2026-12-01",
+            "checked_level": "Experimental setup, probing results and successor ablations",
+            "supports": "Removing successor from the training mix made predecessor harder to learn from a few examples. One could similarly hold a target theorem fixed and vary which elementary facts a model encounters before it attempts the proof.",
+            "does_not_establish": "What changes when a model may explicitly invoke a definition during a proof. The paper varied training tasks and evaluated answers."
           }
         ],
-        "change_reason": "Versioned reassessment: replaces the earlier holistic originality score with explicit departure and consequence judgments. The old total was not decomposed or fitted to recover its ordering."
+        "change_reason": "The two papers distinguish changes to training from changes to a prompt. N14 asks how access to a definition changes proof structure and later discoveries."
       },
       "startup": {
         "demand": 3,
-        "product": 3,
+        "product": 4,
         "edge": 4,
         "buyer_product": "Hypothesis: a mathematical reasoning team pilots concept-use interventions on a controlled problem collection.",
         "demand_reason": "The research audience is identifiable, but a recurring costly buyer problem is unclear.",
-        "product_reason": "The intervention and reliable concept-discovery procedure require methodological development first.",
+        "product_reason": "A pilot can contrast allowed versus withheld proof steps for a known concept, with a separate training-task ablation as a control. Reliably tracing concept use and evaluating the changed proof graphs remain open.",
         "edge_reason": "Graph-guided definition evaluation offers some distinction from ordinary proof search, without a demonstrated advantage.",
         "missing_evidence": "Intervention validity, leakage controls, useful discovered definitions, compute benefit, and buyer demand are unknown.",
-        "change_reason": "Unchanged components; reviewed against the fixed rubric.",
-        "evidence_status": "source_and_assessor_judgment",
-        "sources": [],
-        "component_changes": []
-      }
+        "change_reason": "Pilot readiness rose from 3 to 4. Removing a known training task supplies a control for a first experiment on one concept. Controlling the permitted proof steps and scoring the resulting proof graphs remain unresolved.",
+        "evidence_status": "targeted_external_check",
+        "sources": [
+          {
+            "label": "D’Ambrosio et al., The Value of Not Knowing: How Fresh Eyes through Naive LLMs Fuel Creativity",
+            "url": "https://arxiv.org/abs/2611.11725",
+            "checked_at": "2026-12-01",
+            "checked_level": "Experimental setup, results and limitations",
+            "supports": "The authors compared withholding a topic during training or inducing forgetting with simply prompting a trained model to act unfamiliar. A mentor then refined the seed ideas. The comparison suggests a control for N14: a model told to avoid groups may still draw on its training in group theory.",
+            "does_not_establish": "Whether withholding a mathematical concept changes a proof graph or helps a model discover a reusable definition. The paper measured LLM-rated invention proposals."
+          },
+          {
+            "label": "Meng et al., Studying the Effects of Task Diversity Using Small Mathematical Worlds",
+            "url": "https://arxiv.org/abs/2610.13750",
+            "checked_at": "2026-12-01",
+            "checked_level": "Experimental setup, probing results and successor ablations",
+            "supports": "Removing successor from the training mix made predecessor harder to learn from a few examples. One could similarly hold a target theorem fixed and vary which elementary facts a model encounters before it attempts the proof.",
+            "does_not_establish": "What changes when a model may explicitly invoke a definition during a proof. The paper varied training tasks and evaluated answers."
+          }
+        ],
+        "component_changes": [
+          "Pilot readiness 3 to 4. Buyer value and potential advantage retained."
+        ]
+      },
+      "assessment_history": [
+        {
+          "source_fingerprint": "58a788d75f735e87d7a3e5822eb3373d63d28ef5fba417c90dadb20bb3bcbdca",
+          "assessed_at": "2026-11-30",
+          "evaluator": "AI rubric review, with a separate consistency check; no independent human validation",
+          "prior_scores": {
+            "originality": 7,
+            "startup": 32.5
+          },
+          "prior_startup_components": {
+            "demand": 3,
+            "product": 3,
+            "edge": 4
+          },
+          "originality": {
+            "departure": 2,
+            "consequence": 2,
+            "baseline": "Proof-dependency graphs and abstraction discovery.",
+            "departure_reason": "It combines recurring proof structure with interventions on explicit concept use to evaluate proposed definitions.",
+            "consequence_reason": "Allowing a concept may change lemma reuse and later discoveries as well as proof length, while banning its words does not remove latent knowledge.",
+            "missing_evidence": "A valid explicit-use intervention, reliable dependency graphs, and a successful definition-discovery loop are missing.",
+            "comparison_source": "assessor_background_unverified",
+            "evidence_status": "source_and_assessor_judgment",
+            "sources": [
+              {
+                "label": "Ellis et al., DreamCoder",
+                "url": "https://people.csail.mit.edu/asolar/papers/EllisWNSMHCST21.pdf",
+                "checked_level": "Carried forward from the previous ranking; not rechecked in this review",
+                "supports": "Retained comparison link; this review does not independently verify its claims.",
+                "does_not_establish": "Empirical validation of the component scores or exhaustive literature/market coverage."
+              },
+              {
+                "label": "Colton, Bundy and Walsh, Automatic Concept Formation in Pure Mathematics",
+                "url": "https://ijcai.org/proceedings/1999/112",
+                "checked_level": "Carried forward from the previous ranking; not rechecked in this review",
+                "supports": "Retained comparison link; this review does not independently verify its claims.",
+                "does_not_establish": "Empirical validation of the component scores or exhaustive literature/market coverage."
+              }
+            ],
+            "change_reason": "Versioned reassessment: replaces the earlier holistic originality score with explicit departure and consequence judgments. The old total was not decomposed or fitted to recover its ordering."
+          },
+          "startup": {
+            "demand": 3,
+            "product": 3,
+            "edge": 4,
+            "buyer_product": "Hypothesis: a mathematical reasoning team pilots concept-use interventions on a controlled problem collection.",
+            "demand_reason": "The research audience is identifiable, but a recurring costly buyer problem is unclear.",
+            "product_reason": "The intervention and reliable concept-discovery procedure require methodological development first.",
+            "edge_reason": "Graph-guided definition evaluation offers some distinction from ordinary proof search, without a demonstrated advantage.",
+            "missing_evidence": "Intervention validity, leakage controls, useful discovered definitions, compute benefit, and buyer demand are unknown.",
+            "change_reason": "Unchanged components; reviewed against the fixed rubric.",
+            "evidence_status": "source_and_assessor_judgment",
+            "sources": [],
+            "component_changes": []
+          },
+          "scores": {
+            "originality": 5.5,
+            "startup": 32.5
+          }
+        }
+      ]
     },
     {
       "id": "N15",
@@ -16662,6 +17167,62 @@
         "evidence_status": "source_and_assessor_judgment",
         "sources": [],
         "component_changes": []
+      }
+    }
+  ],
+  "review_log": [
+    {
+      "date": "2026-12-01",
+      "subject": "recent entries and newly cited papers",
+      "rubric": "2026-11-30-v2",
+      "reviewed_ids": [
+        "N06-L",
+        "N09",
+        "N10",
+        "N11",
+        "N12",
+        "N13",
+        "N14",
+        "N15",
+        "N16",
+        "N17",
+        "N18",
+        "B015",
+        "B016",
+        "B206",
+        "B133",
+        "B266"
+      ],
+      "coverage": {
+        "visible_canonical": 322,
+        "scored_canonical": 311,
+        "assessments_per_pool": 312,
+        "validated_fingerprints": 312,
+        "unscored_ids": [
+          "B123",
+          "B131",
+          "B155",
+          "B195",
+          "B212",
+          "B232",
+          "B234",
+          "B236",
+          "H21",
+          "R07",
+          "R09"
+        ]
+      },
+      "review": "Reviewed each listed idea against the component anchors, both newly cited papers for the linked assessments, and every assessed source fingerprint. Each omitted entry remains a definition, reading or planning note, or lacks a standalone proposal. No new customer or outcome data.",
+      "unchanged_recent_assessments": {
+        "N06-L": "The explicit one-level offset between mathematics and programming still gives a discriminating cross-field prediction. Measuring comparable levels of delegation remains the pilot constraint.",
+        "N09": "Tracing a familiar object to its prerequisites can be piloted on the web. The use case and competition from existing explainers are unchanged.",
+        "N10": "The catalogue applies established design-research methods. Curation is feasible, and recurring buyer value remains uncertain.",
+        "N11": "The note still needs a measurable observable and a defined scale transformation.",
+        "N13": "A narrow archival search with provenance is feasible. Restricted access and verification still constrain the service.",
+        "N15": "A company report and its references suffice for a pilot. Verifying technical dependence still takes expert work.",
+        "N16": "The example identifies an ambiguity; a repeatable method of eliciting and representing incompatible acceptance criteria remains open.",
+        "N17": "A human comparison for the specified vignette remains necessary. No new observations of human responses were supplied.",
+        "N18": "Current assessment already uses a two-match test of return participation and viewing. Existing duels and mathathons leave willingness to pay open."
       }
     }
   ]

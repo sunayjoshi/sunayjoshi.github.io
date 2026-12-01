@@ -195,11 +195,11 @@
   "update_rule": "Keep frozen component inputs for unchanged source fingerprints and rubric. New content/evidence or an explicitly requested reassessment can change inputs, with a dated reason and prior score. A rubric change requires a versioned review of all affected entries. Adding an idea changes ranks but does not rerate old inputs.",
   "evidence_policy": "Every record has an exact excerpt from the user note, source location and fingerprint. Literature/product citations carried from earlier work are marked not rechecked this pass. Only explicitly read references receive a checked date and supported/unsupported claim description. No customer interviews, purchase observations, or new experiments were conducted for this review.",
   "research": {
-    "version": "2026-11-10 fine-grained; N17 added 2026-11-30",
+    "version": "2026-11-10 fine-grained rubric",
     "feasibility": "round_half_up(min(0.25*claim+0.30*technical+0.25*resources+0.20*validation, min(components)+1),1)",
     "impact": "round_half_up(0.45*value+0.30*reach+0.25*distinctiveness,1)",
     "input_scale": "1–5, half-point component steps",
-    "status": "Existing 252 assessments retained and checked against exact decimal arithmetic. N17 is a new scoped assessment. Research score product is a planning sort key, not a probability or expected utility."
+    "status": "270 scored ideas as of December 1, 2026. The November 10 review scored 252, the November 30 review added N17, and the December 1 review added 17. F × I is a planning sort key."
   },
   "weight_rationale": "Originality weights treat its two facets symmetrically. Startup weights prioritize the hypothesized buyer problem (40%), then a useful pilot (35%), then potential advantage (25%). These are declared planning preferences, not empirical findings.",
   "scale_assumptions": "The anchored ordinal judgments are treated as equally spaced for this sorting rule. Weighted sums permit compensation across components. Originality has nine attainable base scores, so ties are expected; decimal normalization is not measurement precision."

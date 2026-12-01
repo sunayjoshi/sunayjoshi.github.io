@@ -19,12 +19,12 @@
   <h1>Ranking methodology</h1>
   <p class="meta">2026-11-30-v2 · Updated December 1, 2026</p>
   <p class="lead">Given an idea’s written scope and evidence, the rubric assigns <strong>AI component judgments</strong> and computes ranks using fixed formulas. These are planning scores, not measured novelty or probabilities of success. The calculation is reproducible; the judgments remain contestable.</p>
-  <p class="note">322 canonical ideas. Each originality and startup ranking covers 311 canonical ideas plus N06-E, the exposition subquestion within N06. Eleven ideas remain unscored in these pools. Research feasibility/impact covers 253 ideas.</p>
+  <p class="note">322 canonical ideas. Each originality and startup ranking covers 311 canonical ideas plus N06-E, the exposition subquestion within N06. Eleven ideas remain unscored in these pools. Research feasibility and impact cover 270 ideas. The other 52 fall outside the paper rubric.</p>
 
   <section class="section" id="inputs" aria-labelledby="inputs-title">
     <h2 id="inputs-title">Evidence</h2>
     <p>Each assessment uses the full note, its scope, and the proposed first check. Earlier assessments use the <a href="https://github.com/sunayjoshi/sunayjoshi.github.io/blob/eef13ac74b7d11f70289a099b08df8b98b6bd39e/ideas/ideas.json">source snapshot <code>eef13ac74b7d11f70289a099b08df8b98b6bd39e</code></a>. Later additions link to their own source and carry a content fingerprint. Each disclosure records component reasons, an exact excerpt, missing evidence, date, and changes.</p>
-    <p>Background comparisons are unverified; earlier citations were carried forward without rechecking. N17 and N18 received targeted external checks. No new surveys, customer data, experiments, or independent human validation were obtained. A separate consistency check reviewed the AI assessments; this was not a comprehensive literature or market review.</p>
+    <p>Each entry distinguishes checked sources from background comparisons. The December 1 review revisited seven ideas linked to two new papers and added research scores for 17 previously unrated proposals. Customer demand and commercial advantage remain judgments.</p>
   </section>
 
   <section class="section" id="formulas" aria-labelledby="formulas-title">
@@ -63,7 +63,7 @@
     <p>The baseline is one scoped contribution over twelve weeks, with ordinary advisor/coauthor feedback, accessible data/models, and bounded compute. Impact is conditional on that contribution succeeding.</p>
     <p class="formula"><strong>F = round-half-up(min(0.25C + 0.30T + 0.25R + 0.20V, min(C, T, R, V) + 1), 1)</strong><br><strong>I = round-half-up(0.45A + 0.30B + 0.25N, 1)</strong></p>
     <p>C, T, R, V denote claim specificity, technical tractability, resources, and validation. A, B, N denote value, reach, and distinctiveness. Components run from 1 to 5 in half-point steps. The cap limits compensation for a feasibility bottleneck.</p>
-    <details><summary>Research anchors and scope</summary><p>1: absent/blocked/negligible; 2: weak/unresolved/narrow; 3: plausible, substantive, bounded; 4: strong and supported; 5: exceptional readiness or field-changing value with concrete support. Half-points interpolate.</p><p>The November 10 research rubric and its 252 assessments were retained and arithmetic-checked; N17 adds one. F × I is a planning sort key, not expected utility.</p></details>
+    <details><summary>Research anchors and scope</summary><p>1: absent/blocked/negligible; 2: weak/unresolved/narrow; 3: plausible, substantive, bounded; 4: strong and supported; 5: exceptional readiness or field-changing value with concrete support. Half-points interpolate.</p><p>The November 10 review scored 252 ideas. N17 was added November 30 and 17 further ideas on December 1. The navigator uses F × I to sort proposals.</p></details>
   </section>
 
   <section class="section" id="n17" aria-labelledby="n17-title">

@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "snapshot": "2026-12-01 updated; N18 product idea added",
+  "snapshot": "2026-12-01 updated; N18 product idea, two related papers, and 17 first research assessments",
   "source_url": "https://www.overleaf.com/project/679049496c769f29fefd3f44",
   "method": {
-    "date": "Content updated December 1, 2026; 252 research scores reviewed November 10; N17 assessed November 30, 2026",
+    "date": "Content updated December 1, 2026; 252 research scores reviewed November 10; N17 assessed November 30; 17 initial research assessments added December 1.",
     "source_url": "https://www.overleaf.com/project/679049496c769f29fefd3f44",
     "baseline": "One primary project receiving sustained attention for twelve weeks, with ordinary advisor/coauthor feedback, public or already accessible data and checkpoints, and a bounded academic compute plan. Named contacts are not assumed to have committed labor, specialist labels, hardware, or new grants.",
     "feasibility": "Feasibility assesses a credible ML conference-paper contribution, including a distinct result, proof or evaluation, comparisons, and writing. It assesses the actual stated or explicitly narrowed source question. Easy implementation and an uninformative null pilot do not by themselves make a paper feasible.",
     "impact": "Impact is conditional on success of the SAME rated version, within its relevant scientific or practical community. Venue fit affects feasibility; impact is not penalized a second time for lying outside ML. Broad topic importance does not automatically transfer to a small diagnostic.",
     "scope": "Research ideas selected for the website from the current Sunay Storage notebook. Separate companion agendas and manuscript revision notes are outside this collection.",
     "caveats": "Scores are judgmental planning indices on a 1–5 scale, shown to one decimal. Both assess the same stated scope. Component weights and the bottleneck cap are judgment calls. Small decimal gaps are weak evidence, not measured differences or acceptance probabilities. Genuine ties are retained.",
-    "coverage": "322 visible entries: 253 rated, 51 not applicable, and 18 research questions not yet assessed.",
-    "evidence": "Each entry assessed in the November 10 scoring pass and its first-pass assessment received a second review for source fidelity and score consistency. Targeted primary literature checks focused on close overlaps and consequential ratings, with full methods inspected for selected cases. Abstract-only and failed-access checks are distinguished in the review records. No entry has exhaustive novelty clearance.",
+    "coverage": "322 visible entries: 270 rated, 52 not applicable, and 0 research questions not yet assessed.",
+    "evidence": "Each entry assessed in the November 10 scoring pass and its first-pass assessment received a second review for source fidelity and score consistency. Targeted primary literature checks focused on close overlaps and consequential ratings, with full methods inspected for selected cases. Abstract-only and failed-access checks are distinguished in the review records. No entry has exhaustive novelty clearance. December 1 assessments used the full notes, scoped comparisons, and targeted source checks documented per entry. Participant access and prospective outcomes were not counted as observed evidence.",
     "existing": "Established manuscript components are not converted into invented follow-on papers. Genuine open continuations and finishing working papers are scored on their stated remaining work; B055, B068, and B263 remain manuscript-completion candidates. An unanswered broad question can still receive a low score; it need not already be a complete proposal.",
     "schedule": "Use weeks 1-2 to settle the claim, closest baseline, resources, and first discriminating result. Weeks 3-6 develop the core result; weeks 7-9 test robustness and comparisons; weeks 10-12 write and revise. Reassess if the initial gate fails.",
     "anchors": [
@@ -1159,7 +1159,13 @@
       "source_url": "https://www.overleaf.com/project/679049496c769f29fefd3f44",
       "aliases": [],
       "original_note": "Original citation markers link to Storage; checked references are listed above when available.",
-      "content_updated": "2026-12-01"
+      "content_updated": "2026-12-01",
+      "research_review": {
+        "date": "2026-12-01",
+        "previous_F": 3.3,
+        "previous_I": 3.3,
+        "reason": "The Lila experiment changes training and scores invention proposals. It leaves open whether masking a failed attempt improves recovery at matched inference cost. Original component ratings retained."
+      }
     },
     {
       "id": "B016",
@@ -1223,7 +1229,13 @@
       "source_url": "https://www.overleaf.com/project/679049496c769f29fefd3f44",
       "aliases": [],
       "original_note": "Original citation markers link to Storage; checked references are listed above when available.",
-      "content_updated": "2026-12-01"
+      "content_updated": "2026-12-01",
+      "research_review": {
+        "date": "2026-12-01",
+        "previous_F": 3.5,
+        "previous_I": 2.2,
+        "reason": "The Lila experiment withholds topical knowledge. It leaves open the effect of changing a problem’s reputation while holding mathematical knowledge fixed. Original component ratings retained."
+      }
     },
     {
       "id": "B017",
@@ -7522,7 +7534,13 @@
       "source_file": "october31/notebook-b.tex",
       "source_url": "https://www.overleaf.com/project/679049496c769f29fefd3f44",
       "aliases": [],
-      "original_note": "Original citation markers link to Storage; checked references are listed above when available."
+      "original_note": "Original citation markers link to Storage; checked references are listed above when available.",
+      "research_review": {
+        "date": "2026-12-01",
+        "previous_F": 1.4,
+        "previous_I": 3.4,
+        "reason": "The Small Worlds study measures representations and transfer on predefined tasks. Finding an unknown mechanism and explaining a new conjecture still need independent validation. Original component ratings retained."
+      }
     },
     {
       "id": "B266",
@@ -7587,7 +7605,13 @@
       "source_file": "october31/notebook-c.tex",
       "source_url": "https://www.overleaf.com/project/679049496c769f29fefd3f44",
       "aliases": [],
-      "original_note": "Original citation markers link to Storage; checked references are listed above when available."
+      "original_note": "Original citation markers link to Storage; checked references are listed above when available.",
+      "research_review": {
+        "date": "2026-12-01",
+        "previous_F": 2.3,
+        "previous_I": 3.2,
+        "reason": "Transfer across elementary arithmetic tasks does not demonstrate abstraction discovery in formal proof corpora or improvement over frequent-lemma baselines. Original component ratings retained."
+      }
     },
     {
       "id": "B254",
@@ -12805,7 +12829,13 @@
         "B247"
       ],
       "original_note": "Original citation markers link to Storage; checked references are listed above when available.",
-      "content_updated": "2026-12-01"
+      "content_updated": "2026-12-01",
+      "research_review": {
+        "date": "2026-12-01",
+        "previous_F": 2.2,
+        "previous_I": 2.9,
+        "reason": "The Lila study tests a model and a mentor. Its results provide no human recruitment or validation of a prerequisite bridge. Original component ratings retained."
+      }
     },
     {
       "id": "B207",
@@ -17101,14 +17131,14 @@
       "id": "E04",
       "title": "Is a model's chain of thought faithful to the task?",
       "original_title": "E04. Is a model's chain of thought faithful to the task?",
-      "F": null,
-      "I": null,
-      "status": "unassessed_proposal",
+      "F": 2.9,
+      "I": 2.6,
+      "status": "proposal",
       "scope": "Proposed research question; no feasibility or impact assessment has been completed.",
-      "rated_version": "Not yet assessed.",
-      "feasibility_reason": "Not yet assessed; added after the November 10 scoring pass.",
-      "impact_reason": "Not yet assessed; added after the November 10 scoring pass.",
-      "confidence": "unassessed",
+      "rated_version": "On one checkable reasoning task, label whether a visible trace respects the task constraints. Change a constraint or a step in the trace and test whether the answer responds. Estimate both outcomes on held-out examples.",
+      "feasibility_reason": "An open model can generate traces and condition on an edited prefix. A new contribution requires reliable constraint labels and an intervention that separates trace quality from reliance on the changed step.",
+      "impact_reason": "The study could identify when a task-compliant explanation gives a misleading picture of which stated steps affect the answer. Its causal conclusion applies to the particular intervention and model.",
+      "confidence": "low",
       "gate": "Define a bounded task, comparison, and outcome before assessing feasibility.",
       "related_ids": [
         "E02",
@@ -17116,7 +17146,9 @@
         "E05",
         "B028"
       ],
-      "evidence": [],
+      "evidence": [
+        "https://arxiv.org/abs/2307.13702"
+      ],
       "section_number": 17,
       "section": "Faithful reasoning and the limits of prompt steering",
       "group": "",
@@ -17127,27 +17159,65 @@
       "original_text": "Can we determine whether a model’s chain of thought is faithful to the task it was given, across a collection of examples? Does it actually work through the requested problem, respect its constraints, and support the final answer? Could we identify recurring departures from the task and estimate how often they occur on new examples?\n\nThere are two questions here. One is whether the stated reasoning is relevant and correct. The other is whether it faithfully describes what led the model to its answer. A plausible explanation alone does not settle the second question. Could changes to the task, or interventions on the available reasoning, help distinguish them? What could we conclude from the traces and answers alone, and what would require additional access to the model?",
       "original_html": "<p>Can we determine whether a model’s chain of thought is faithful to the task it was given, across a collection of examples? Does it actually work through the requested problem, respect its constraints, and support the final answer? Could we identify recurring departures from the task and estimate how often they occur on new examples?</p>\n<p>There are two questions here. One is whether the stated reasoning is relevant and correct. The other is whether it faithfully describes what led the model to its answer. A plausible explanation alone does not settle the second question. Could changes to the task, or interventions on the available reasoning, help distinguish them? What could we conclude from the traces and answers alone, and what would require additional access to the model?</p>",
       "original_note": "Existing November 10 source restored to the navigator. Not yet assessed.",
-      "content_updated": "2026-11-11",
+      "content_updated": "2026-12-01",
       "audit_checks": {
         "source_checked": true,
-        "literature_checked": false,
+        "literature_checked": true,
         "novelty_cleared": false
       },
-      "audit_uncertainty": "Not included in the November 10 ratings review.",
-      "score_revision": null
+      "audit_uncertainty": "Planning judgment on the scoped proposal. Access to participants, data annotations, and results is assumed only where documented.",
+      "score_revision": "2026-12-01 research assessment",
+      "F_components": {
+        "claim": 2.5,
+        "technical": 3.5,
+        "resources": 3,
+        "validation": 2.5
+      },
+      "I_components": {
+        "value": 3,
+        "reach": 2.5,
+        "distinctiveness": 2
+      },
+      "F_component_reasons": {
+        "claim": "The distinction is precise, but testing interventions on reasoning traces has substantial prior work.",
+        "technical": "Controlled tasks and an open model make it possible to rerun the same prefix with one step changed.",
+        "resources": "A small benchmark and inference runs are plausible; checked trace annotations still need to be produced.",
+        "validation": "An edit can disturb fluency or introduce a new cue; matched edits and an independent compliance check are needed."
+      },
+      "I_component_reasons": {
+        "value": "Estimating disagreement between written correctness and behavioral dependence could improve trace evaluation.",
+        "reach": "The technique is reusable on tasks with checkable constraints and editable traces.",
+        "distinctiveness": "Intervening on traces and measuring answer changes is an established baseline; the added comparison is with task compliance."
+      },
+      "F_note": "The distinction is precise, but testing interventions on reasoning traces has substantial prior work.",
+      "I_note": "Intervening on traces and measuring answer changes is an established baseline; the added comparison is with task compliance.",
+      "research_review": {
+        "date": "2026-12-01",
+        "previous_F": null,
+        "previous_I": null,
+        "reason": "First research assessment of the bounded proposal above under the existing twelve-week rubric."
+      },
+      "audit_evidence": [
+        {
+          "url": "https://arxiv.org/abs/2307.13702",
+          "checked_level": "Lanham et al., Measuring Faithfulness in Chain-of-Thought Reasoning (2023). Primary abstract checked December 1, 2026.",
+          "establishes": "Changing or paraphrasing an intermediate reasoning trace can reveal whether answers depend on it; results vary by task and model.",
+          "does_not_establish": "Whether the visible trace respects each task constraint or recovers all the internal causes of the original answer."
+        }
+      ]
     },
     {
       "id": "E05",
       "title": "Why does a model fail to write in a requested style?",
       "original_title": "E05. Why does a model fail to write in a requested style?",
-      "F": null,
-      "I": null,
-      "status": "unassessed_proposal",
+      "F": 2.9,
+      "I": 2.7,
+      "status": "proposal",
       "scope": "Proposed research question; no feasibility or impact assessment has been completed.",
-      "rated_version": "Not yet assessed.",
-      "feasibility_reason": "Not yet assessed; added after the November 10 scoring pass.",
-      "impact_reason": "Not yet assessed; added after the November 10 scoring pass.",
-      "confidence": "unassessed",
+      "rated_version": "For one author and one rewrite task, compare generating a satisfactory revision with recognizing it among alternatives. Vary the revision budget, then evaluate both style match and preservation of meaning on held-out drafts.",
+      "feasibility_reason": "Drafts, examples and repeated model calls suffice for a pilot. Credible evidence depends on reliable, independently applied acceptance criteria and an equal-budget generation baseline.",
+      "impact_reason": "A measured gap between recognition and generation would identify a setting where additional checking can help. A finite experiment cannot establish convergence as computation grows without bound.",
+      "confidence": "low",
       "gate": "Define a bounded task, comparison, and outcome before assessing feasibility.",
       "related_ids": [
         "E02",
@@ -17156,7 +17226,9 @@
         "B167",
         "N16"
       ],
-      "evidence": [],
+      "evidence": [
+        "https://aclanthology.org/2025.findings-emnlp.532/"
+      ],
       "section_number": 17,
       "section": "Faithful reasoning and the limits of prompt steering",
       "group": "",
@@ -17167,14 +17239,52 @@
       "original_text": "Suppose I give a model a description of my writing style, examples of my writing, or both, but it still cannot rewrite a draft in that style. What does this failure imply? Perhaps it cannot reason long enough or deeply enough to understand the relevant features of the style and systematically revise its previous response. Perhaps translating between styles while preserving meaning has a computational complexity of its own. How does that complexity depend on the text, the style requirements, and the examples provided?\n\nAlternatively, the model may understand the requirements but make mistakes in carrying them out. Could it even knowingly accept a poor revision because it behaves as though checking is not worth the effort—a form of “laziness”? I would want to distinguish that possibility from an inability to produce the revision, an inability to recognize its errors, or a learned tendency to stop too soon. Failure by itself would not tell us which explanation is right.\n\nThe natural thought is that enough inference-time computation should resolve the problem. Before returning a revision, the model could compare its statistics with those of the examples or the style guide, check that it preserves the meaning of the original draft, and try again if either check fails. My intuition is that checking a proposed revision should sometimes be easier than producing one. When is that true? Which aspects of style and semantic faithfulness can actually be checked reliably, and which errors would the model repeat even while checking itself?\n\nLet x be the original draft, S the style guide and examples, and 𝒱(x, S) the set of acceptable rewrites that preserve the intended meaning and satisfy the specified style requirements. If Y_(B) is the output after inference-time computation B, under what conditions should\nPr {Y_(B) ∈ 𝒱(x, S)} → 1   as B → ∞?\nThis is the convergence hypothesis I would like to understand. It needs at least a compatible specification, a valid output the search can reach, and a way to recognize success reliably. Matching a chosen list of style statistics might still miss what makes the writing sound right. More computation may also repeat an ineffective revision procedure rather than improve it.\n\nCould we separate these obstacles by varying the amount of computation, the number of writing examples, the explicitness of the style requirements, and whether feedback comes from the model itself or an independent checker? If convergence fails, what does that tell us about the model’s ability to infer a specification, search for a valid response, verify one, or use additional computation? The same question extends to tasks we try to steer through prompt engineering more generally.\n\nNovember 11: a small revision experiment.\n\nA first pilot could track a vector e_(t) of error types after revision t and test the local approximation 𝔼[e_(t + 1)] ≈ M𝔼[e_(t)] + b. Here M describes which existing errors persist or produce other errors, and b describes errors introduced even from an initially correct draft. Estimate these effects using isolated errors and test whether they predict revisions containing several errors. This is a hypothesis about a bounded revision process, not a general convergence result. It also suggests a comparison between revising the whole text and making localized edits that preserve already-correct passages.",
       "original_html": "<p>Suppose I give a model a description of my writing style, examples of my writing, or both, but it still cannot rewrite a draft in that style. What does this failure imply? Perhaps it cannot reason long enough or deeply enough to understand the relevant features of the style and systematically revise its previous response. Perhaps translating between styles while preserving meaning has a computational complexity of its own. How does that complexity depend on the text, the style requirements, and the examples provided?</p>\n<p>Alternatively, the model may understand the requirements but make mistakes in carrying them out. Could it even knowingly accept a poor revision because it behaves as though checking is not worth the effort—a form of “laziness”? I would want to distinguish that possibility from an inability to produce the revision, an inability to recognize its errors, or a learned tendency to stop too soon. Failure by itself would not tell us which explanation is right.</p>\n<p>The natural thought is that enough inference-time computation should resolve the problem. Before returning a revision, the model could compare its statistics with those of the examples or the style guide, check that it preserves the meaning of the original draft, and try again if either check fails. My intuition is that checking a proposed revision should sometimes be easier than producing one. When is that true? Which aspects of style and semantic faithfulness can actually be checked reliably, and which errors would the model repeat even while checking itself?</p>\n<p>Let <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mi>x</mi><annotation encoding=\"application/x-tex\">x</annotation></semantics></math> be the original draft, <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mi>S</mi><annotation encoding=\"application/x-tex\">S</annotation></semantics></math> the style guide and examples, and <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>𝒱</mi><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><mi>x</mi><mo>,</mo><mi>S</mi><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow></mrow><annotation encoding=\"application/x-tex\">\\mathcal V(x,S)</annotation></semantics></math> the set of acceptable rewrites that preserve the intended meaning and satisfy the specified style requirements. If <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><msub><mi>Y</mi><mi>B</mi></msub><annotation encoding=\"application/x-tex\">Y_B</annotation></semantics></math> is the output after inference-time computation <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mi>B</mi><annotation encoding=\"application/x-tex\">B</annotation></semantics></math>, under what conditions should <math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>Pr</mo><mo stretchy=\"false\" form=\"prefix\">{</mo><msub><mi>Y</mi><mi>B</mi></msub><mo>∈</mo><mi>𝒱</mi><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><mi>x</mi><mo>,</mo><mi>S</mi><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow><mo stretchy=\"false\" form=\"postfix\">}</mo><mo>→</mo><mn>1</mn><mspace width=\"2.0em\"></mspace><mrow><mtext mathvariant=\"normal\">as </mtext><mspace width=\"0.333em\"></mspace></mrow><mi>B</mi><mo>→</mo><mi>∞</mi><mi>?</mi></mrow><annotation encoding=\"application/x-tex\">\\Pr\\{Y_B\\in\\mathcal V(x,S)\\}\\longrightarrow 1\n  \\qquad\\text{as }B\\longrightarrow\\infty?</annotation></semantics></math> This is the convergence hypothesis I would like to understand. It needs at least a compatible specification, a valid output the search can reach, and a way to recognize success reliably. Matching a chosen list of style statistics might still miss what makes the writing sound right. More computation may also repeat an ineffective revision procedure rather than improve it.</p>\n<p>Could we separate these obstacles by varying the amount of computation, the number of writing examples, the explicitness of the style requirements, and whether feedback comes from the model itself or an independent checker? If convergence fails, what does that tell us about the model’s ability to infer a specification, search for a valid response, verify one, or use additional computation? The same question extends to tasks we try to steer through prompt engineering more generally.</p>\n<h4 id=\"november-11-a-small-revision-experiment.\">November 11: a small revision experiment.</h4>\n<p>A first pilot could track a vector <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><msub><mi>e</mi><mi>t</mi></msub><annotation encoding=\"application/x-tex\">e_t</annotation></semantics></math> of error types after revision <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mi>t</mi><annotation encoding=\"application/x-tex\">t</annotation></semantics></math> and test the local approximation <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>𝔼</mi><mrow><mo stretchy=\"true\" form=\"prefix\">[</mo><msub><mi>e</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow></msub><mo stretchy=\"true\" form=\"postfix\">]</mo></mrow><mo>≈</mo><mi>M</mi><mi>𝔼</mi><mrow><mo stretchy=\"true\" form=\"prefix\">[</mo><msub><mi>e</mi><mi>t</mi></msub><mo stretchy=\"true\" form=\"postfix\">]</mo></mrow><mo>+</mo><mi>b</mi></mrow><annotation encoding=\"application/x-tex\">\\mathbb{E}[e_{t+1}]\\approx M\\mathbb{E}[e_t]+b</annotation></semantics></math>. Here M describes which existing errors persist or produce other errors, and b describes errors introduced even from an initially correct draft. Estimate these effects using isolated errors and test whether they predict revisions containing several errors. This is a hypothesis about a bounded revision process, not a general convergence result. It also suggests a comparison between revising the whole text and making localized edits that preserve already-correct passages.</p>",
       "original_note": "Existing November 10 source restored to the navigator; November 11 follow-up added. Not yet assessed.",
-      "content_updated": "2026-11-11",
+      "content_updated": "2026-12-01",
       "audit_checks": {
         "source_checked": true,
-        "literature_checked": false,
+        "literature_checked": true,
         "novelty_cleared": false
       },
-      "audit_uncertainty": "Not included in the November 10 ratings review.",
-      "score_revision": null
+      "audit_uncertainty": "Planning judgment on the scoped proposal. Access to participants, data annotations, and results is assumed only where documented.",
+      "score_revision": "2026-12-01 research assessment",
+      "F_components": {
+        "claim": 3,
+        "technical": 3.5,
+        "resources": 2.5,
+        "validation": 2.5
+      },
+      "I_components": {
+        "value": 3,
+        "reach": 2.5,
+        "distinctiveness": 2.5
+      },
+      "F_component_reasons": {
+        "claim": "Recognition versus generation at fixed resources specifies a testable difference.",
+        "technical": "Candidate generation, selection and repeated revision can be compared with bounded inference compute.",
+        "resources": "Held-out drafts and independent ratings of style and meaning need to be assembled.",
+        "validation": "Reference judgments must be reliable enough to distinguish style mismatch from semantic drift and selection bias."
+      },
+      "I_component_reasons": {
+        "value": "If a model can recognize a good rewrite more readily than it can produce one, the finding informs how to allocate a revision budget.",
+        "reach": "Other authors, genres and longer drafts would require separate tests.",
+        "distinctiveness": "Style imitation is already benchmarked. The prospective contribution is a matched comparison of candidate recognition and production."
+      },
+      "F_note": "Held-out drafts and independent ratings of style and meaning need to be assembled.",
+      "I_note": "Other authors, genres and longer drafts would require separate tests.",
+      "research_review": {
+        "date": "2026-12-01",
+        "previous_F": null,
+        "previous_I": null,
+        "reason": "First research assessment of the bounded proposal above under the existing twelve-week rubric."
+      },
+      "audit_evidence": [
+        {
+          "url": "https://aclanthology.org/2025.findings-emnlp.532/",
+          "checked_level": "Wang et al., Catch Me If You Can? Not Yet (2025). Primary abstract checked December 1, 2026.",
+          "establishes": "The authors evaluate imitation of individual writing styles from examples, using multiple measures across authors and genres.",
+          "does_not_establish": "Whether recognizing a sound rewrite is easier than generating one at matched cost, or whether attempts converge."
+        }
+      ]
     },
     {
       "id": "R12",
@@ -17236,14 +17346,14 @@
       "id": "N01",
       "title": "Adaptability and reciprocal human–AI learning",
       "original_title": "N01. Adaptability and reciprocal human–AI learning",
-      "F": null,
-      "I": null,
-      "status": "unassessed_proposal",
+      "F": 3.3,
+      "I": 3.5,
+      "status": "proposal",
       "scope": "Measure what each participant learns from an interaction, the cost of teaching, and how often either participant needs help afterward.",
-      "rated_version": "Not yet assessed.",
-      "feasibility_reason": "Not yet assessed; added after the November 10 scoring pass.",
-      "impact_reason": "Not yet assessed; added after the November 10 scoring pass.",
-      "confidence": "unassessed",
+      "rated_version": "Compare answer-only corrections and reusable lessons under matched interaction time. Measure when the teaching cost pays for itself, then test the human unaided and the fixed-weight model with its retained examples.",
+      "feasibility_reason": "The matched comparison and separate tests are well specified. Recruiting people for repeat sessions and delayed tests is the main scheduling risk.",
+      "impact_reason": "The study could tell practitioners when investing in teaching saves future interventions and whether both participants retain the benefit.",
+      "confidence": "medium",
       "gate": "Use comparable repeated cases and count the human time spent curating examples as well as future interventions.",
       "related_ids": [
         "R12",
@@ -17255,7 +17365,9 @@
         "N08",
         "B140"
       ],
-      "evidence": [],
+      "evidence": [
+        "https://vis.csail.mit.edu/pubs/teaching-defer-exemplars/"
+      ],
       "section_number": null,
       "section": "Recent directions: November 18–23, 2026",
       "group": "",
@@ -17266,27 +17378,65 @@
       "original_text": "Suppose a model and I occupy the same point on a cost–performance plot for familiar tasks. How many examples would each of us need to learn a new task? This suggests a third axis, and a role for the human beyond resolving individual cases.\n\nWhen an unfamiliar case triggers a request for help, compare giving the answer with also curating reusable in-context examples. Keep the model weights fixed. Count the teaching time, then measure future accuracy and requests for help. Does the initial investment pay for itself, and how often must similar cases recur?\n\nReciprocal extension (November 20).\n\nThe later discussion with Shayan asks whether both participants can teach the other. Compare ordinary corrections plus memory with a process that turns an interaction into reusable lessons for both human and model. Match the interaction budget. Afterward, test each participant separately on fresh tasks, including delayed retention, so better joint performance is not mistaken for learning by either participant. State which model memory or context survives into the test; test the human without the assistant. This is a developed proposal, not an established benefit of reciprocity.",
       "original_html": "<p>Suppose a model and I occupy the same point on a cost–performance plot for familiar tasks. How many examples would each of us need to learn a new task? This suggests a third axis, and a role for the human beyond resolving individual cases.</p>\n<p>When an unfamiliar case triggers a request for help, compare giving the answer with also curating reusable in-context examples. Keep the model weights fixed. Count the teaching time, then measure future accuracy and requests for help. Does the initial investment pay for itself, and how often must similar cases recur?</p>\n<p><strong>Reciprocal extension (November 20).</strong></p>\n<p>The later discussion with Shayan asks whether both participants can teach the other. Compare ordinary corrections plus memory with a process that turns an interaction into reusable lessons for both human and model. Match the interaction budget. Afterward, test each participant separately on fresh tasks, including delayed retention, so better joint performance is not mistaken for learning by either participant. State which model memory or context survives into the test; test the human without the assistant. This is a developed proposal, not an established benefit of reciprocity.</p>\n",
       "original_note": "November 17 correspondence with Shayan and the November 18 research notes. The reciprocal-learning extension comes from the November 20 discussion.",
-      "content_updated": "2026-11-23",
+      "content_updated": "2026-12-01",
       "audit_checks": {
         "source_checked": true,
-        "literature_checked": false,
+        "literature_checked": true,
         "novelty_cleared": false
       },
-      "audit_uncertainty": "Not included in the November 10 ratings review.",
-      "score_revision": null
+      "audit_uncertainty": "Planning judgment on the scoped proposal. Access to participants, data annotations, and results is assumed only where documented.",
+      "score_revision": "2026-12-01 research assessment",
+      "F_components": {
+        "claim": 4,
+        "technical": 3.5,
+        "resources": 2.5,
+        "validation": 3
+      },
+      "I_components": {
+        "value": 3.5,
+        "reach": 3.5,
+        "distinctiveness": 3.5
+      },
+      "F_component_reasons": {
+        "claim": "Each treatment specifies what information persists and how to distinguish individual from joint improvement.",
+        "technical": "Logging help, time and accuracy is straightforward. Tasks must recur often enough to estimate the break-even point.",
+        "resources": "Model runs require modest resources, while access to a returning participant cohort is unconfirmed.",
+        "validation": "Answer-only and memory baselines are attainable. Delayed tests need enough cases and returning participants."
+      },
+      "I_component_reasons": {
+        "value": "Break-even time and separate retention answer practical questions about whether teaching is worth the effort.",
+        "reach": "The protocol can transfer to repeated assistance tasks with objectively scored outcomes.",
+        "distinctiveness": "Exemplar teaching is established. Measuring both partners separately and charging for curation adds a distinct comparison."
+      },
+      "F_note": "Model runs require modest resources, while access to a returning participant cohort is unconfirmed.",
+      "I_note": "Break-even time and separate retention answer practical questions about whether teaching is worth the effort.",
+      "research_review": {
+        "date": "2026-12-01",
+        "previous_F": null,
+        "previous_I": null,
+        "reason": "First research assessment of the bounded proposal above under the existing twelve-week rubric."
+      },
+      "audit_evidence": [
+        {
+          "url": "https://vis.csail.mit.edu/pubs/teaching-defer-exemplars/",
+          "checked_level": "Author project abstract. Checked December 1, 2026.",
+          "establishes": "Teaching examples can inform a person's decisions about when to defer to a classifier.",
+          "does_not_establish": "Whether reciprocal teaching improves both parties' later independent performance."
+        }
+      ]
     },
     {
       "id": "N02",
       "title": "What uncertainty guarantee does a decision need?",
       "original_title": "N02. What uncertainty guarantee does a decision need?",
-      "F": null,
-      "I": null,
-      "status": "unassessed_proposal",
+      "F": 3.8,
+      "I": 2.9,
+      "status": "proposal",
       "scope": "Compare the decision loss from a conformal procedure and a Bayesian predictive rule under a stated loss, deferral cost, and model misspecification.",
-      "rated_version": "Not yet assessed.",
-      "feasibility_reason": "Not yet assessed; added after the November 10 scoring pass.",
-      "impact_reason": "Not yet assessed; added after the November 10 scoring pass.",
-      "confidence": "unassessed",
+      "rated_version": "Compare realized decision loss for one act-or-defer problem under a conformal rule and a Bayesian predictive rule, varying prespecified model misspecification at a fixed deferral cost.",
+      "feasibility_reason": "A specified loss and deferral cost permit direct calculations and controlled simulation. A distinct regime or result beyond existing decision-theoretic comparisons is still needed.",
+      "impact_reason": "Identifying when one rule loses less would inform similar deferral decisions. The conclusion would depend on the loss and misspecification family.",
+      "confidence": "medium",
       "gate": "Specify one loss, a deferral cost, each guarantee and its assumptions, then compare decisions under a defined misspecification.",
       "related_ids": [
         "R12",
@@ -17294,7 +17444,9 @@
         "B057",
         "B100"
       ],
-      "evidence": [],
+      "evidence": [
+        "https://arxiv.org/abs/2503.11709"
+      ],
       "section_number": null,
       "section": "Recent directions: November 18–23, 2026",
       "group": "",
@@ -17305,27 +17457,65 @@
       "original_text": "When I mentioned my conformal work, Brandon emphasized that uncertainty quantification remains fundamental. Start with one decision where the assumptions matter: act now or pay to defer. Marginal coverage concerns coverage across cases; a posterior predictive probability can enter the expected loss of acting on this case. What assumptions make either informative for the choice?\n\nSpecify loss and deferral cost in advance, state each procedure's actual guarantee, and compare realized loss when the working model is right and when it is wrong. What do stronger assumptions buy, and what happens when they fail? See B076.",
       "original_html": "<p>When I mentioned my conformal work, Brandon emphasized that uncertainty quantification remains fundamental. Start with one decision where the assumptions matter: act now or pay to defer. Marginal coverage concerns coverage across cases; a posterior predictive probability can enter the expected loss of acting on this case. What assumptions make either informative for the choice?</p>\n<p>Specify loss and deferral cost in advance, state each procedure's actual guarantee, and compare realized loss when the working model is right and when it is wrong. What do stronger assumptions buy, and what happens when they fail? See <a href=\"#B076\" data-idea=\"B076\">B076</a>.</p>\n",
       "original_note": "From the November 18 account of the Brandon Amos roundtable.",
-      "content_updated": "2026-11-23",
+      "content_updated": "2026-12-01",
       "audit_checks": {
         "source_checked": true,
-        "literature_checked": false,
+        "literature_checked": true,
         "novelty_cleared": false
       },
-      "audit_uncertainty": "Not included in the November 10 ratings review.",
-      "score_revision": null
+      "audit_uncertainty": "Planning judgment on the scoped proposal. Access to participants, data annotations, and results is assumed only where documented.",
+      "score_revision": "2026-12-01 research assessment",
+      "F_components": {
+        "claim": 3,
+        "technical": 4,
+        "resources": 4.5,
+        "validation": 3.5
+      },
+      "I_components": {
+        "value": 3,
+        "reach": 3,
+        "distinctiveness": 2.5
+      },
+      "F_component_reasons": {
+        "claim": "One action comparison is precise, but its new implication has yet to be identified.",
+        "technical": "A low-dimensional model permits decision regions and realized loss to be computed directly.",
+        "resources": "Basic calculations and simulations need no new dataset or specialist recruitment.",
+        "validation": "Comparable actions, calibration and explicit misspecification can be checked, though a single illustration may fall short of a paper."
+      },
+      "I_component_reasons": {
+        "value": "Shows which guarantee matters for a specific operational loss.",
+        "reach": "The example can guide analogous decisions with a known deferral cost. Other payoff structures require separate work.",
+        "distinctiveness": "Existing research already compares calibrated probabilities and conformal sets as decision signals."
+      },
+      "F_note": "One action comparison is precise, but its new implication has yet to be identified.",
+      "I_note": "Existing research already compares calibrated probabilities and conformal sets as decision signals.",
+      "research_review": {
+        "date": "2026-12-01",
+        "previous_F": null,
+        "previous_I": null,
+        "reason": "First research assessment of the bounded proposal above under the existing twelve-week rubric."
+      },
+      "audit_evidence": [
+        {
+          "url": "https://arxiv.org/abs/2503.11709",
+          "checked_level": "Paper abstract and problem statement. Checked December 1, 2026.",
+          "establishes": "The authors compare prediction sets and calibrated probabilities in a decision-theoretic framework.",
+          "does_not_establish": "A loss comparison for the proposed act-or-defer problem under its chosen misspecification."
+        }
+      ]
     },
     {
       "id": "N03",
       "title": "What structure can theory exploit in RL for language models?",
       "original_title": "N03. What structure can theory exploit in RL for language models?",
-      "F": null,
-      "I": null,
-      "status": "unassessed_proposal",
+      "F": 2.8,
+      "I": 2.4,
+      "status": "proposal",
       "scope": "Determine which LLM-specific assumptions change a reinforcement-learning result and test a candidate centering rule after identifying it.",
-      "rated_version": "Not yet assessed.",
-      "feasibility_reason": "Not yet assessed; added after the November 10 scoring pass.",
-      "impact_reason": "Not yet assessed; added after the November 10 scoring pass.",
-      "confidence": "unassessed",
+      "rated_version": "After identifying the intended centering rule, compare it with an uncentered update in a small known-reward problem, holding samples fixed and varying the starting policy's quality.",
+      "feasibility_reason": "A controlled simulation is inexpensive. The unidentified rule and the missing prediction about base-policy strength make a distinct theorem or experiment uncertain.",
+      "impact_reason": "A result could guide a choice of estimator in a specified regime. A toy comparison would need an argument linking it to language-model training.",
+      "confidence": "low",
       "gate": "Identify the score-centering reference and the quantity it centers. Then compare the updates at a fixed sampling budget while varying base-policy strength.",
       "related_ids": [
         "B111",
@@ -17333,7 +17523,9 @@
         "B257",
         "B026"
       ],
-      "evidence": [],
+      "evidence": [
+        "https://aclanthology.org/2024.acl-long.662.pdf"
+      ],
       "section_number": null,
       "section": "Recent directions: November 18–23, 2026",
       "group": "",
@@ -17344,34 +17536,74 @@
       "original_text": "I asked Brandon why so much remained to be done in RL for language models despite the age of methods such as PPO. He pointed to a relatively strong base policy, a rich action space, and abundant real and synthetic data. Which feature changes the mathematical problem?\n\nHe mentioned score centering, but I do not yet have the reference. First identify the paper and what it centers. Then, in a small problem with known reward, compare centered and uncentered updates at the same sampling budget. Does an advantage depend on beginning with a good policy? No theorem or attribution to a particular algorithm is intended before resolving the reference.",
       "original_html": "<p>I asked Brandon why so much remained to be done in RL for language models despite the age of methods such as PPO. He pointed to a relatively strong base policy, a rich action space, and abundant real and synthetic data. Which feature changes the mathematical problem?</p>\n<p>He mentioned <em>score centering</em>, but I do not yet have the reference. First identify the paper and what it centers. Then, in a small problem with known reward, compare centered and uncentered updates at the same sampling budget. Does an advantage depend on beginning with a good policy? No theorem or attribution to a particular algorithm is intended before resolving the reference.</p>\n",
       "original_note": "From the November 18 account of the Brandon Amos roundtable. The reference for score centering is unresolved.",
-      "content_updated": "2026-11-23",
+      "content_updated": "2026-12-01",
       "audit_checks": {
         "source_checked": true,
-        "literature_checked": false,
+        "literature_checked": true,
         "novelty_cleared": false
       },
-      "audit_uncertainty": "Not included in the November 10 ratings review.",
-      "score_revision": null
+      "audit_uncertainty": "Planning judgment on the scoped proposal. Access to participants, data annotations, and results is assumed only where documented.",
+      "score_revision": "2026-12-01 research assessment",
+      "F_components": {
+        "claim": 2,
+        "technical": 3,
+        "resources": 3.5,
+        "validation": 2.5
+      },
+      "I_components": {
+        "value": 2.5,
+        "reach": 2.5,
+        "distinctiveness": 2
+      },
+      "F_component_reasons": {
+        "claim": "The centering reference and even the quantity being centered remain unresolved.",
+        "technical": "A small policy-gradient problem can be analyzed once its estimator, rewards and initialization are fixed.",
+        "resources": "Known rewards and tabular policies require little compute. Confirming the original reference remains an input.",
+        "validation": "Comparisons need both an uncentered update and a standard variance-reduction baseline at the same sampling cost."
+      },
+      "I_component_reasons": {
+        "value": "The result would identify a regime in which centering matters for a given estimator.",
+        "reach": "A small controlled instance can motivate tests in other policy families but establishes little about large action spaces on its own.",
+        "distinctiveness": "Multi-sample reward baselines already exist. Distinctiveness depends on a new interaction with policy strength."
+      },
+      "F_note": "The centering reference and even the quantity being centered remain unresolved.",
+      "I_note": "Multi-sample reward baselines already exist. Distinctiveness depends on a new interaction with policy strength.",
+      "research_review": {
+        "date": "2026-12-01",
+        "previous_F": null,
+        "previous_I": null,
+        "reason": "First research assessment of the bounded proposal above under the existing twelve-week rubric."
+      },
+      "audit_evidence": [
+        {
+          "url": "https://aclanthology.org/2024.acl-long.662.pdf",
+          "checked_level": "Full paper, §2.3 on the RLOO estimator. Checked December 1, 2026.",
+          "establishes": "A leave-one-out reward baseline is a concrete variance-reduction comparator in language-model RL.",
+          "does_not_establish": "That this was the score-centering reference cited in conversation, or how its gain depends on base-policy strength."
+        }
+      ]
     },
     {
       "id": "N04",
       "title": "How do we turn an agent’s goal into a reward?",
       "original_title": "N04. How do we turn an agent’s goal into a reward?",
-      "F": null,
-      "I": null,
-      "status": "unassessed_proposal",
+      "F": 2.8,
+      "I": 2.4,
+      "status": "proposal",
       "scope": "Use the attacker’s and defender’s stated goals to separate the parts of their rewards that can be specified logically from the parts that have to be learned from data.",
-      "rated_version": "Not yet assessed.",
-      "feasibility_reason": "Not yet assessed; added after the November 10 scoring pass.",
-      "impact_reason": "Not yet assessed; added after the November 10 scoring pass.",
-      "confidence": "unassessed",
+      "rated_version": "For a stated pair of goals, separate reward terms fixed by the benign/harmful distinction from terms that require judgments about answer quality.",
+      "feasibility_reason": "The two branches are straightforward to formalize. The note lacks a criterion for deriving a reward from goals or a test that would distinguish it from existing rule-based rewards.",
+      "impact_reason": "A worked example would clarify which preferences remain unspecified by a goal. Existing reward designs already combine rules and learned helpfulness judgments.",
+      "confidence": "low",
       "gate": "Write the two rewards on benign and harmful prompts. Identify which terms are fixed by the specification and which require judgments about answers.",
       "related_ids": [
         "H15",
         "B176",
         "B004"
       ],
-      "evidence": [],
+      "evidence": [
+        "https://openai.com/index/improving-model-safety-behavior-with-rule-based-rewards/"
+      ],
       "section_number": null,
       "section": "Recent directions: November 18–23, 2026",
       "group": "",
@@ -17382,33 +17614,73 @@
       "original_text": "Sara mentioned the attention reward shaping is receiving. Brandon's talk gave me an example where the question arises before training. An attacker wants a model to answer a harmful prompt. A defender wants it to decline harmful prompts and help with benign ones. Why should their rewards be exact negatives over all prompts and completions?\n\nPerhaps we can specify some logical structure and learn the remaining parts. On a harmful prompt, the defender might receive the negative of the attacker's reward; on a benign prompt, it should receive a reward for helpfulness. The branches still leave helpfulness unspecified. How much can we derive from a goal stated in words, and which parts require data?",
       "original_html": "<p>Sara mentioned the attention reward shaping is receiving. Brandon's talk gave me an example where the question arises before training. An attacker wants a model to answer a harmful prompt. A defender wants it to decline harmful prompts and help with benign ones. Why should their rewards be exact negatives over all prompts and completions?</p>\n<p>Perhaps we can specify some logical structure and learn the remaining parts. On a harmful prompt, the defender might receive the negative of the attacker's reward; on a benign prompt, it should receive a reward for helpfulness. The branches still leave helpfulness unspecified. How much can we derive from a goal stated in words, and which parts require data?</p>\n",
       "original_note": "November 18 voice note to Sara following Brandon Amos’s talk.",
-      "content_updated": "2026-11-23",
+      "content_updated": "2026-12-01",
       "audit_checks": {
         "source_checked": true,
-        "literature_checked": false,
+        "literature_checked": true,
         "novelty_cleared": false
       },
-      "audit_uncertainty": "Not included in the November 10 ratings review.",
-      "score_revision": null
+      "audit_uncertainty": "Planning judgment on the scoped proposal. Access to participants, data annotations, and results is assumed only where documented.",
+      "score_revision": "2026-12-01 research assessment",
+      "F_components": {
+        "claim": 2,
+        "technical": 3.5,
+        "resources": 3.5,
+        "validation": 2
+      },
+      "I_components": {
+        "value": 2.5,
+        "reach": 2.5,
+        "distinctiveness": 2
+      },
+      "F_component_reasons": {
+        "claim": "The note poses an identification question, with no proposed rule for deciding what is implied by a goal.",
+        "technical": "A finite example is tractable. A general characterization needs an explicit representation of goals and preferences.",
+        "resources": "A small illustrative case needs few resources. Any empirical assessment of helpfulness needs credible judgments.",
+        "validation": "The note describes two rewards but leaves their comparison and success measure open."
+      },
+      "I_component_reasons": {
+        "value": "Makes explicit where adopting a zero-sum reward adds an assumption.",
+        "reach": "The decomposition may aid related reward designs, but transfer from the single example is uncertain.",
+        "distinctiveness": "Published rule-based rewards already combine behavioral rules with learned components for helpfulness."
+      },
+      "F_note": "The note poses an identification question, with no proposed rule for deciding what is implied by a goal.",
+      "I_note": "Published rule-based rewards already combine behavioral rules with learned components for helpfulness.",
+      "research_review": {
+        "date": "2026-12-01",
+        "previous_F": null,
+        "previous_I": null,
+        "reason": "First research assessment of the bounded proposal above under the existing twelve-week rubric."
+      },
+      "audit_evidence": [
+        {
+          "url": "https://openai.com/index/improving-model-safety-behavior-with-rule-based-rewards/",
+          "checked_level": "Authors' methods description. Checked December 1, 2026.",
+          "establishes": "The published method combines prescribed response rules, fitted weights and a learned helpfulness reward.",
+          "does_not_establish": "How to infer a unique reward function from two agents' verbal goals."
+        }
+      ]
     },
     {
       "id": "N05",
       "title": "Which perturbations preserve catness?",
       "original_title": "N05. Which perturbations preserve catness?",
-      "F": null,
-      "I": null,
-      "status": "unassessed_proposal",
+      "F": 2.8,
+      "I": 2.5,
+      "status": "proposal",
       "scope": "At each point on the clean image manifold, what pixel perturbations preserve the perceived label? Compare how far the set extends along a coordinate axis, a coordinate plane, and a dense diagonal direction.",
-      "rated_version": "Not yet assessed.",
-      "feasibility_reason": "Not yet assessed; added after the November 10 scoring pass.",
-      "impact_reason": "Not yet assessed; added after the November 10 scoring pass.",
-      "confidence": "unassessed",
+      "rated_version": "Measure human recognition of cat images along one-pixel, two-pixel and dense perturbation directions, specifying the norm, allowed intensities and recognition criterion.",
+      "feasibility_reason": "The images are easy to generate. Inferring a geometric pattern requires human judgments and a comparison that accounts for clipping and the different pixel amplitudes at equal norm.",
+      "impact_reason": "This could sharpen how perturbation size is defined in recognition experiments. A few directions and one category reveal only part of the geometry.",
+      "confidence": "low",
       "gate": "Compare perturbations along one pixel, a pair of pixels, and a dense diagonal direction. What does the sparse-testing analogy predict, if anything?",
       "related_ids": [
         "B107",
         "B273"
       ],
-      "evidence": [],
+      "evidence": [
+        "https://openaccess.thecvf.com/content_cvpr_2018/papers/Zhang_The_Unreasonable_Effectiveness_CVPR_2018_paper.pdf"
+      ],
       "section_number": null,
       "section": "Recent directions: November 18–23, 2026",
       "group": "",
@@ -17419,27 +17691,65 @@
       "original_text": "My intuition is that changing one or two pixels of a clean cat image can leave it recognizably a cat. If clean images lie on a low-dimensional manifold, what geometric object above each image describes perturbations that preserve this recognition?\n\nI imagine a spiky set: long movements along individual coordinate directions, with different behavior along (e₁ + ⋯ + e_d)/√d, where all pixels change together. Lucas suggested an analogy with hypothesis testing when an adversary changes k of d coordinates. Perhaps the sparse–dense distinction helps describe the set. I do not yet know how to make the analogy precise, and the manifold picture is an assumption to specify, not a proved description of images.",
       "original_html": "<p>My intuition is that changing one or two pixels of a clean cat image can leave it recognizably a cat. If clean images lie on a low-dimensional manifold, what geometric object above each image describes perturbations that preserve this recognition?</p>\n<p>I imagine a spiky set: long movements along individual coordinate directions, with different behavior along <i>(e₁ + ⋯ + e<sub>d</sub>)/√d</i>, where all pixels change together. Lucas suggested an analogy with hypothesis testing when an adversary changes <i>k</i> of <i>d</i> coordinates. Perhaps the sparse–dense distinction helps describe the set. I do not yet know how to make the analogy precise, and the manifold picture is an assumption to specify, not a proved description of images.</p>\n",
       "original_note": "November 18 voice note to Sara, following a discussion with Lucas.",
-      "content_updated": "2026-11-23",
+      "content_updated": "2026-12-01",
       "audit_checks": {
         "source_checked": true,
-        "literature_checked": false,
+        "literature_checked": true,
         "novelty_cleared": false
       },
-      "audit_uncertainty": "Not included in the November 10 ratings review.",
-      "score_revision": null
+      "audit_uncertainty": "Planning judgment on the scoped proposal. Access to participants, data annotations, and results is assumed only where documented.",
+      "score_revision": "2026-12-01 research assessment",
+      "F_components": {
+        "claim": 2.5,
+        "technical": 3,
+        "resources": 3,
+        "validation": 2.5
+      },
+      "I_components": {
+        "value": 2.5,
+        "reach": 2.5,
+        "distinctiveness": 2.5
+      },
+      "F_component_reasons": {
+        "claim": "The three directions are concrete. A recognition threshold and testable geometric claim remain to be specified.",
+        "technical": "Generating matched perturbations is simple. Pixel bounds can truncate sparse directions before recognition changes.",
+        "resources": "Public images are accessible but fresh human category judgments are required.",
+        "validation": "A useful comparison must separate category recognition from visible distortion and report directions that never cross a threshold."
+      },
+      "I_component_reasons": {
+        "value": "Would provide a measured contrast between sparse and dense perturbations for a semantic label.",
+        "reach": "Generalization across categories and perturbation families would require additional measurements.",
+        "distinctiveness": "Existing perceptual metrics use human judgments. Category preservation along specified directions asks a different, narrower question."
+      },
+      "F_note": "The three directions are concrete. A recognition threshold and testable geometric claim remain to be specified.",
+      "I_note": "Would provide a measured contrast between sparse and dense perturbations for a semantic label.",
+      "research_review": {
+        "date": "2026-12-01",
+        "previous_F": null,
+        "previous_I": null,
+        "reason": "First research assessment of the bounded proposal above under the existing twelve-week rubric."
+      },
+      "audit_evidence": [
+        {
+          "url": "https://openaccess.thecvf.com/content_cvpr_2018/papers/Zhang_The_Unreasonable_Effectiveness_CVPR_2018_paper.pdf",
+          "checked_level": "Full-paper extract, p. 2, on distortions and perceptual judgments. Checked December 1, 2026.",
+          "establishes": "Perceptual similarity has been measured with human comparisons on distorted patches.",
+          "does_not_establish": "Human category-recognition thresholds along the proposed directions."
+        }
+      ]
     },
     {
       "id": "N06",
       "title": "Can model reskilling predict human learning?",
       "original_title": "N06. Can model reskilling predict human learning?",
-      "F": null,
-      "I": null,
-      "status": "unassessed_proposal",
+      "F": 3.3,
+      "I": 3.4,
+      "status": "proposal",
       "scope": "Compare model specialists’ directed reskilling costs with human practice time on the same target. A related experiment varies the explanation a learner receives.",
-      "rated_version": "Not yet assessed.",
-      "feasibility_reason": "Not yet assessed; added after the November 10 scoring pass.",
-      "impact_reason": "Not yet assessed; added after the November 10 scoring pass.",
-      "confidence": "unassessed",
+      "rated_version": "Predict the ordering of human practice costs from a model's source-to-destination transfer matrix in the proposed spreadsheet and SQL tasks. Include initial proficiency, time to threshold and source-skill retention.",
+      "feasibility_reason": "The randomized source and destination tasks specify a repeatable model experiment. The human comparison requires recruitment and comparable proficiency tests.",
+      "impact_reason": "A successful held-out ordering would support using model transfer as a hypothesis about human reskilling in these tasks. Extending it to occupations needs independent evidence.",
+      "confidence": "medium",
       "gate": "Preregister a model ranking across source lessons. Test it in people assigned spreadsheet aggregation, SQL filtering, or a neutral lesson before a common target.",
       "related_ids": [
         "B111",
@@ -17452,7 +17762,9 @@
         "N06-L",
         "N17"
       ],
-      "evidence": [],
+      "evidence": [
+        "https://openaccess.thecvf.com/content_cvpr_2018/papers/Zamir_Taskonomy_Disentangling_Task_CVPR_2018_paper.pdf"
+      ],
       "section_number": null,
       "section": "Recent directions: November 18–23, 2026",
       "group": "",
@@ -17463,27 +17775,65 @@
       "original_text": "Start from one fixed base model, train separate specialists in source skill x, then train each on destination skill y. Let the held-out loss after t destination updates be L_y(θ^(t)_x→y). For a prespecified threshold τ_y, define\n\nT^M_x→y(τ_y) = inf {t ≥ 0 : L_y(θ^(t)_x→y) ≤ τ_y}.\n\nThis is a directed transfer cost: x → y need not resemble y → x. Record when the threshold is not reached within budget. Fix the update protocol and compare tokens and examples as well as optimizer steps. Report full learning curves, initial destination proficiency, and final performance so an advantageous starting point is not mistaken for faster subsequent learning.\n\nThe human hypothesis is that the ordering of these model costs predicts how much active practice different people need to acquire the same destination skill. Test rankings within a fixed destination before trying to convert model updates into human hours. Human validation is a separate experiment, with prior knowledge measured and training time recorded.\n\nA proposed first test randomizes source training among spreadsheet aggregation, SQL filtering, and a neutral condition, and independently randomizes the destination to SQL aggregation or SQL filtering. Use fresh tables and matched training budgets. This separates overlap in the operation from familiarity with SQL notation. Run the model comparison first, then ask whether its preregistered ordering predicts human performance. Also test the original skill after reskilling and measure rehearsal needed to retain it; learning y quickly while losing x is a different outcome.\n\nThe immediate deliverable is a reproducible source-to-destination matrix and one human comparison, not a universal distance between occupations. Related entries are B111, B112, B114, B115, and N01.\n\nCan one model teach a proof to another? The reskilling experiment varies the learner’s background. To score exposition, fix the theorem and proof strategy and vary the explanation. Give fresh copies of student models from other model families either the theorem alone or the theorem with the teacher’s explanation. Test whether the student can use the same idea on a new problem.\n\nFor example, after reading why every graph has an even number of odd-degree vertices, can the student show that a connected graph with all degrees even has no bridge? Score the explanation by the increase in the probability of a valid solution over the theorem-only baseline, averaged over student models and held-out problems. Randomly assign human readers to the same explanations and test whether the model gains predict which helps them more. If the rankings agree on new proofs, try using the score to post-train a teacher to write clearer proofs.\n\nExposition proposal, October 28, 2026. The baseline, transfer test, and human comparison are developed in §6 of the November 23 research note “What Can Experiments on Language Models Teach Us About People?”",
       "original_html": "<p>Start from one fixed base model, train separate specialists in source skill <i>x</i>, then train each on destination skill <i>y</i>. Let the held-out loss after <i>t</i> destination updates be <i>L<sub>y</sub>(θ<sup>(t)</sup><sub>x→y</sub>)</i>. For a prespecified threshold <i>τ<sub>y</sub></i>, define</p>\n<p>T<sup>M</sup><sub>x→y</sub>(τ<sub>y</sub>) = inf {t ≥ 0 : L<sub>y</sub>(θ<sup>(t)</sup><sub>x→y</sub>) ≤ τ<sub>y</sub>}.</p>\n<p>This is a directed transfer cost: <i>x → y</i> need not resemble <i>y → x</i>. Record when the threshold is not reached within budget. Fix the update protocol and compare tokens and examples as well as optimizer steps. Report full learning curves, initial destination proficiency, and final performance so an advantageous starting point is not mistaken for faster subsequent learning.</p>\n<p>The human hypothesis is that the ordering of these model costs predicts how much active practice different people need to acquire the same destination skill. Test rankings within a fixed destination before trying to convert model updates into human hours. Human validation is a separate experiment, with prior knowledge measured and training time recorded.</p>\n<p>A proposed first test randomizes source training among spreadsheet aggregation, SQL filtering, and a neutral condition, and independently randomizes the destination to SQL aggregation or SQL filtering. Use fresh tables and matched training budgets. This separates overlap in the operation from familiarity with SQL notation. Run the model comparison first, then ask whether its preregistered ordering predicts human performance. Also test the original skill after reskilling and measure rehearsal needed to retain it; learning <i>y</i> quickly while losing <i>x</i> is a different outcome.</p>\n<p>The immediate deliverable is a reproducible source-to-destination matrix and one human comparison, not a universal distance between occupations. Related entries are <a href=\"#B111\" data-idea=\"B111\">B111</a>, <a href=\"#B112\" data-idea=\"B112\">B112</a>, <a href=\"#B114\" data-idea=\"B114\">B114</a>, <a href=\"#B115\" data-idea=\"B115\">B115</a>, and <a href=\"#N01\" data-idea=\"N01\">N01</a>.</p>\n<p><strong>Can one model teach a proof to another?</strong> The reskilling experiment varies the learner’s background. To score exposition, fix the theorem and proof strategy and vary the explanation. Give fresh copies of student models from other model families either the theorem alone or the theorem with the teacher’s explanation. Test whether the student can use the same idea on a new problem.</p>\n<p>For example, after reading why every graph has an even number of odd-degree vertices, can the student show that a connected graph with all degrees even has no bridge? Score the explanation by the increase in the probability of a valid solution over the theorem-only baseline, averaged over student models and held-out problems. Randomly assign human readers to the same explanations and test whether the model gains predict which helps them more. If the rankings agree on new proofs, try using the score to post-train a teacher to write clearer proofs.</p>\n<p><em>Exposition proposal, October 28, 2026. The baseline, transfer test, and human comparison are developed in §6 of the November 23 research note “What Can Experiments on Language Models Teach Us About People?”</em></p>\n",
       "original_note": "Reskilling proposal and SQL experiment from the November 23 note on language models and human behavior. The exposition experiment draws on the October 28 proposal and §6 of the revised note.",
-      "content_updated": "2026-11-23",
+      "content_updated": "2026-12-01",
       "audit_checks": {
         "source_checked": true,
-        "literature_checked": false,
+        "literature_checked": true,
         "novelty_cleared": false
       },
-      "audit_uncertainty": "Not included in the November 10 ratings review.",
-      "score_revision": null
+      "audit_uncertainty": "Planning judgment on the scoped proposal. Access to participants, data annotations, and results is assumed only where documented.",
+      "score_revision": "2026-12-01 research assessment",
+      "F_components": {
+        "claim": 4,
+        "technical": 3.5,
+        "resources": 2.5,
+        "validation": 3
+      },
+      "I_components": {
+        "value": 3.5,
+        "reach": 3,
+        "distinctiveness": 3.5
+      },
+      "F_component_reasons": {
+        "claim": "The crossed design separates shared operations from shared notation and states the prediction in advance.",
+        "technical": "The matrix needs repeated training runs and uncensored learning curves, both tractable at small scale.",
+        "resources": "The model pilot is bounded. Participant access and the time needed to observe human thresholds are unconfirmed.",
+        "validation": "Fresh tables and retention tests provide controls. Only a few destination tasks and transfers are specified."
+      },
+      "I_component_reasons": {
+        "value": "Provides a test of when a cheap model experiment anticipates a costly human training comparison.",
+        "reach": "SQL and spreadsheet skills yield an interpretable first result. Other professions need new transfer tests.",
+        "distinctiveness": "Model task-affinity matrices are established. The preregistered human transfer ordering is the distinctive part."
+      },
+      "F_note": "The model pilot is bounded. Participant access and the time needed to observe human thresholds are unconfirmed.",
+      "I_note": "SQL and spreadsheet skills yield an interpretable first result. Other professions need new transfer tests.",
+      "research_review": {
+        "date": "2026-12-01",
+        "previous_F": null,
+        "previous_I": null,
+        "reason": "First research assessment of the bounded proposal above under the existing twelve-week rubric."
+      },
+      "audit_evidence": [
+        {
+          "url": "https://openaccess.thecvf.com/content_cvpr_2018/papers/Zamir_Taskonomy_Disentangling_Task_CVPR_2018_paper.pdf",
+          "checked_level": "Full-paper extracts, pp. 1–2. Checked December 1, 2026.",
+          "establishes": "Taskonomy uses learned model affinities to map transfer among visual tasks.",
+          "does_not_establish": "Whether model transfer rankings predict how quickly people learn SQL or spreadsheet operations."
+        }
+      ]
     },
     {
       "id": "N07",
       "title": "An AI council that helps useful dissent be heard",
       "original_title": "N07. An AI council that helps useful dissent be heard",
-      "F": null,
-      "I": null,
-      "status": "unassessed_proposal",
+      "F": 3.4,
+      "I": 3.5,
+      "status": "proposal",
       "scope": "Compare ordinary review, one AI reviewer, and a council on whether dissent reaches the decision maker and improves the final decision.",
-      "rated_version": "Not yet assessed.",
-      "feasibility_reason": "Not yet assessed; added after the November 10 scoring pass.",
-      "impact_reason": "Not yet assessed; added after the November 10 scoring pass.",
-      "confidence": "unassessed",
+      "rated_version": "In a hidden-information decision task, compare ordinary review, one AI reviewer and a council at fixed human attention. Randomize which eligible objections reach the chair and score final decisions on flawed and sound proposals.",
+      "feasibility_reason": "The minority-information condition, single-reviewer comparison and attention budget define a paper-sized test. Human decisions and the value of the planted objections need calibration.",
+      "impact_reason": "A positive result would show when preserving dissent improves the decision after accounting for disruption and time. The benchmark would also expose councils that merely raise more objections.",
+      "confidence": "medium",
       "gate": "At a fixed attention budget, measure errors corrected, sound decisions disrupted, and whether a privately held objection reaches the chair.",
       "related_ids": [
         "B144",
@@ -17493,7 +17843,9 @@
         "B179",
         "R12"
       ],
-      "evidence": [],
+      "evidence": [
+        "https://doi.org/10.1006/obhd.2000.2890"
+      ],
       "section_number": null,
       "section": "Recent directions: November 18–23, 2026",
       "group": "",
@@ -17504,14 +17856,52 @@
       "original_text": "An AI devil's advocate has two jobs: discover an objection nobody noticed, and recover an objection somebody already knows but cannot get heard. The second matters when people self-censor or a chair filters out a minority view. A council should be able to agree with a sound proposal. Forced disagreement is not the objective, and several models are not automatically unbiased or independent.\n\nGive members distinct questions or evidence to examine, require an independent first judgment, preserve evidence provenance, and allow a minority report to survive the chair's summary. Compare this with ordinary review and one strong AI reviewer. Match available evidence and human review time across conditions, and match total compute and output length across AI conditions.\n\nThe quantity of interest is the effect of advice on the human's final decision. Let A(0) and A(1) be decisions without and with a surfaced objection, Y the outcome, and L decision loss. A possible target is\n\nΔ(x) = 𝔼[L(A(0), Y) − L(A(1), Y) ∣ X = x].\n\nWith s(x) the probability of surfacing an objection and b an attention budget, consider\n\nMaximize 𝔼[s(X) Δ(X)] over 0 ≤ s ≤ 1, subject to 𝔼[s(X)] ≤ b.\n\nThis is a proposed objective; estimating it requires a design, such as randomizing which eligible objections are shown, and assumptions about outcomes and interference. The critic's standalone correctness is not enough.\n\nA first experiment should include both flawed and sound proposals, and a condition with a useful objection privately available to one member. Measure mistakes corrected, sound decisions disrupted, time spent, and whether the private objection reaches the decision maker. Establish a benefit at a fixed attention budget before building a general council. See B144 for critique of economic arguments, B147 for correlated errors, B237 for useful versus affirming advice, B006 for decision costs, and B179 for reporting and authority.",
       "original_html": "<p>An AI devil's advocate has two jobs: discover an objection nobody noticed, and recover an objection somebody already knows but cannot get heard. The second matters when people self-censor or a chair filters out a minority view. A council should be able to agree with a sound proposal. Forced disagreement is not the objective, and several models are not automatically unbiased or independent.</p>\n<p>Give members distinct questions or evidence to examine, require an independent first judgment, preserve evidence provenance, and allow a minority report to survive the chair's summary. Compare this with ordinary review and one strong AI reviewer. Match available evidence and human review time across conditions, and match total compute and output length across AI conditions.</p>\n<p>The quantity of interest is the effect of advice on the human's final decision. Let <i>A(0)</i> and <i>A(1)</i> be decisions without and with a surfaced objection, <i>Y</i> the outcome, and <i>L</i> decision loss. A possible target is</p>\n<p>Δ(x) = 𝔼[L(A(0), Y) − L(A(1), Y) ∣ X = x].</p>\n<p>With <i>s(x)</i> the probability of surfacing an objection and <i>b</i> an attention budget, consider</p>\n<p>Maximize 𝔼[s(X) Δ(X)] over 0 ≤ s ≤ 1, subject to 𝔼[s(X)] ≤ b.</p>\n<p>This is a proposed objective; estimating it requires a design, such as randomizing which eligible objections are shown, and assumptions about outcomes and interference. The critic's standalone correctness is not enough.</p>\n<p>A first experiment should include both flawed and sound proposals, and a condition with a useful objection privately available to one member. Measure mistakes corrected, sound decisions disrupted, time spent, and whether the private objection reaches the decision maker. Establish a benefit at a fixed attention budget before building a general council. See <a href=\"#B144\" data-idea=\"B144\">B144</a> for critique of economic arguments, <a href=\"#B147\" data-idea=\"B147\">B147</a> for correlated errors, <a href=\"#B237\" data-idea=\"B237\">B237</a> for useful versus affirming advice, <a href=\"#B006\" data-idea=\"B006\">B006</a> for decision costs, and <a href=\"#B179\" data-idea=\"B179\">B179</a> for reporting and authority.</p>\n",
       "original_note": "November 23 AI devil’s advocate research note. The council and its evaluation are proposed experiments.",
-      "content_updated": "2026-11-23",
+      "content_updated": "2026-12-01",
       "audit_checks": {
         "source_checked": true,
-        "literature_checked": false,
+        "literature_checked": true,
         "novelty_cleared": false
       },
-      "audit_uncertainty": "Not included in the November 10 ratings review.",
-      "score_revision": null
+      "audit_uncertainty": "Planning judgment on the scoped proposal. Access to participants, data annotations, and results is assumed only where documented.",
+      "score_revision": "2026-12-01 research assessment",
+      "F_components": {
+        "claim": 4,
+        "technical": 3.5,
+        "resources": 3,
+        "validation": 3
+      },
+      "I_components": {
+        "value": 3.5,
+        "reach": 3.5,
+        "distinctiveness": 3.5
+      },
+      "F_component_reasons": {
+        "claim": "The design distinguishes discovering an objection from transmitting one already known to a member.",
+        "technical": "Synthetic hidden-information tasks and matched model budgets are tractable. Objection quality needs to be controlled.",
+        "resources": "Models and candidate cases are accessible. Recruitment of human decision makers is unconfirmed.",
+        "validation": "The sound-proposal condition and randomized surfacing identify both corrections and harm, provided cases and randomization units are adequate."
+      },
+      "I_component_reasons": {
+        "value": "Assesses advice by changes in final decision quality under scarce human attention.",
+        "reach": "The design is reusable for review tasks with verifiable outcomes and distributed information.",
+        "distinctiveness": "Hidden profiles are established in group decision research. Randomized AI advice and a compute-matched single reviewer add a distinct test."
+      },
+      "F_note": "Models and candidate cases are accessible. Recruitment of human decision makers is unconfirmed.",
+      "I_note": "Assesses advice by changes in final decision quality under scarce human attention.",
+      "research_review": {
+        "date": "2026-12-01",
+        "previous_F": null,
+        "previous_I": null,
+        "reason": "First research assessment of the bounded proposal above under the existing twelve-week rubric."
+      },
+      "audit_evidence": [
+        {
+          "url": "https://doi.org/10.1006/obhd.2000.2890",
+          "checked_level": "Publisher's abstract describing the experiment. Checked December 1, 2026.",
+          "establishes": "Participants preferentially discussed shared information in a controlled, distributed-information decision task.",
+          "does_not_establish": "Whether an AI council helps a human chair make a better decision than ordinary review or one reviewer."
+        }
+      ]
     },
     {
       "id": "N08",
@@ -17553,19 +17943,21 @@
       "id": "N06-L",
       "title": "When does AI’s impact in one field predict its impact in another?",
       "original_title": "N06-L. When does AI’s impact in one field predict its impact in another?",
-      "F": null,
-      "I": null,
-      "status": "unassessed_proposal",
+      "F": 2.8,
+      "I": 2.9,
+      "status": "proposal",
       "scope": "Compare how much a person understands when mathematics and programming tasks involve the same level of delegation.",
-      "rated_version": "Not yet assessed.",
-      "feasibility_reason": "Not yet assessed.",
-      "impact_reason": "Not yet assessed.",
-      "confidence": "unassessed",
+      "rated_version": "Compare unaided comprehension after matched mathematics and programming tasks at different levels of delegation, using a key-step explanation and diagnosis of a planted error.",
+      "feasibility_reason": "The outcomes are testable, but equating the tasks and making two levels of delegation meaningfully different are substantial design problems.",
+      "impact_reason": "A matched result could distinguish the effect of delegating a task from differences between the two fields. It would provide limited evidence for predicting changes in an entire profession.",
+      "confidence": "low",
       "gate": "After a task, ask the participant to explain a key step and diagnose a planted mistake. Compare writing code, directing a coding agent, and directing an agent that manages coding agents.",
       "related_ids": [
         "N06"
       ],
-      "evidence": [],
+      "evidence": [
+        "https://www.anthropic.com/research/AI-assistance-coding-skills"
+      ],
       "section_number": null,
       "section": "Recent directions: November 29, 2026",
       "group": "",
@@ -17576,34 +17968,74 @@
       "original_text": "Could a field already affected by AI serve as a leading indicator for another? My candidate is Math 1.0 → Programming 2.0. On my Princeton math problem sets, I could leave steps implicit that a coding assignment forced me to spell out. Writing a proof by hand already put me a level of abstraction above writing code by hand.\n\nThat changes the comparison. Directing a coding agent is one level above writing code. The closer analogue of agentic mathematics, I suspect, is asking an agent to manage coding agents, two levels up. At each level, can I still follow the work, spot a mistake, and come away with a deeper understanding?",
       "original_html": "<p>Could a field already affected by AI serve as a leading indicator for another? My candidate is Math 1.0 → Programming 2.0. On my Princeton math problem sets, I could leave steps implicit that a coding assignment forced me to spell out. Writing a proof by hand already put me a level of abstraction above writing code by hand.</p>\n<p>That changes the comparison. Directing a coding agent is one level above writing code. The closer analogue of agentic mathematics, I suspect, is asking an agent to manage coding agents, two levels up. At each level, can I still follow the work, spot a mistake, and come away with a deeper understanding?</p>",
       "original_note": "",
-      "content_updated": "2026-11-29",
+      "content_updated": "2026-12-01",
       "audit_checks": {
         "source_checked": true,
-        "literature_checked": false,
+        "literature_checked": true,
         "novelty_cleared": false
       },
-      "audit_uncertainty": "Not yet assessed.",
-      "score_revision": null
+      "audit_uncertainty": "Planning judgment on the scoped proposal. Access to participants, data annotations, and results is assumed only where documented.",
+      "score_revision": "2026-12-01 research assessment",
+      "F_components": {
+        "claim": 3,
+        "technical": 3,
+        "resources": 2.5,
+        "validation": 2.5
+      },
+      "I_components": {
+        "value": 3,
+        "reach": 2.5,
+        "distinctiveness": 3
+      },
+      "F_component_reasons": {
+        "claim": "The proposed step explanation and error diagnosis turn the analogy into a falsifiable comparison.",
+        "technical": "Comparable task difficulty, prior knowledge and genuinely distinct delegation conditions require piloting.",
+        "resources": "Small agent runs are available. Recruiting participants competent in both subjects is an additional dependency.",
+        "validation": "Unaided scoring is practical, while a cross-field match is sensitive to how tasks and errors are selected."
+      },
+      "I_component_reasons": {
+        "value": "Could inform how to evaluate the understanding a person retains after delegating work.",
+        "reach": "Transfer is strongest to similar proof and programming tasks at the tested skill level.",
+        "distinctiveness": "Coding-only work already tests comprehension after AI assistance. Matching delegation across fields is the proposed extension."
+      },
+      "F_note": "Small agent runs are available. Recruiting participants competent in both subjects is an additional dependency.",
+      "I_note": "Transfer is strongest to similar proof and programming tasks at the tested skill level.",
+      "research_review": {
+        "date": "2026-12-01",
+        "previous_F": null,
+        "previous_I": null,
+        "reason": "First research assessment of the bounded proposal above under the existing twelve-week rubric."
+      },
+      "audit_evidence": [
+        {
+          "url": "https://www.anthropic.com/research/AI-assistance-coding-skills",
+          "checked_level": "Authors' experiment and evaluation design. Checked December 1, 2026.",
+          "establishes": "A randomized coding study measured conceptual understanding and debugging after assisted versus unaided practice.",
+          "does_not_establish": "Whether levels of delegation in programming predict understanding in mathematics."
+        }
+      ]
     },
     {
       "id": "N09",
       "title": "Which discoveries and algorithms make my day possible?",
       "original_title": "N09. Which discoveries and algorithms make my day possible?",
-      "F": null,
-      "I": null,
-      "status": "unassessed_proposal",
+      "F": 2.8,
+      "I": 2.2,
+      "status": "proposal",
       "scope": "A visual guide that traces everyday objects and digital activities back to the scientific discoveries and mathematical ideas that enable them.",
-      "rated_version": "Not yet assessed.",
-      "feasibility_reason": "Not yet assessed.",
-      "impact_reason": "Not yet assessed.",
-      "confidence": "unassessed",
+      "rated_version": "For one familiar device, compare a map from daily uses to scientific discoveries with an illustrated list containing the same facts. Measure whether learners can explain the dependencies in a new use of the device.",
+      "feasibility_reason": "A small, fact-checked map and a matched list are feasible. Recruiting learners and designing a fair transfer test are the harder parts.",
+      "impact_reason": "A comparison could clarify when tracing dependencies helps learners explain an unfamiliar example. Its scope is one device and one set of learners.",
+      "confidence": "low",
       "gate": "Start with a day’s activities and one familiar object, such as a laptop. Can a learner trace how a discovery enables something they actually used, and revise a guess about which ideas recur most often?",
       "related_ids": [
         "R02",
         "N10",
         "N15"
       ],
-      "evidence": [],
+      "evidence": [
+        "https://www.nationalacademies.org/publications/12190"
+      ],
       "section_number": null,
       "section": "Recent directions: November 29, 2026",
       "group": "",
@@ -17614,14 +18046,52 @@
       "original_text": "I’d like to “regress everyday technology on fundamental physics.” If I traced the things I used today back to the discoveries that made them possible, how much of my day would depend on electromagnetism? How much would depend on the comparatively recent quantum physics behind semiconductors? I’d like to see where my guesses are off. I could ask the same question about basic chemistry when I eat a meal or take a medicine.\n\nImagine sitting down at my desk and looking at my MacBook through a headset. I could follow a transistor down to the physics that makes it switch, or follow a search result back to the algorithm that ranked it. An app could show which discoveries kept coming up across my day. I’d especially want to see the practical, “street-fighting” math in my digital life. Where does cryptography come in when I send a private message? What roles do statistics and learning algorithms play when I get a recommendation? A kid could follow whichever thread caught their eye and leave the rest as a black box.",
       "original_html": "<p>I’d like to “regress everyday technology on fundamental physics.” If I traced the things I used today back to the discoveries that made them possible, how much of my day would depend on electromagnetism? How much would depend on the comparatively recent quantum physics behind semiconductors? I’d like to see where my guesses are off. I could ask the same question about basic chemistry when I eat a meal or take a medicine.</p>\n<p>Imagine sitting down at my desk and looking at my MacBook through a headset. I could follow a transistor down to the physics that makes it switch, or follow a search result back to the algorithm that ranked it. An app could show which discoveries kept coming up across my day. I’d especially want to see the practical, “street-fighting” math in my digital life. Where does cryptography come in when I send a private message? What roles do statistics and learning algorithms play when I get a recommendation? A kid could follow whichever thread caught their eye and leave the rest as a black box.</p>",
       "original_note": "",
-      "content_updated": "2026-11-29",
+      "content_updated": "2026-12-01",
       "audit_checks": {
         "source_checked": true,
-        "literature_checked": false,
+        "literature_checked": true,
         "novelty_cleared": false
       },
-      "audit_uncertainty": "Not yet assessed.",
-      "score_revision": null
+      "audit_uncertainty": "Planning judgment on the scoped proposal. Access to participants, data annotations, and results is assumed only where documented.",
+      "score_revision": "2026-12-01 research assessment",
+      "F_components": {
+        "claim": 2.5,
+        "technical": 4,
+        "resources": 2,
+        "validation": 2.5
+      },
+      "I_components": {
+        "value": 2.5,
+        "reach": 2,
+        "distinctiveness": 2
+      },
+      "F_component_reasons": {
+        "claim": "The gate suggests an outcome, but distinguishing the value of the map from clearer writing takes a matched comparison.",
+        "technical": "A static map of one device suffices to test the question.",
+        "resources": "The explanations need expert checking and learner recruitment is unconfirmed.",
+        "validation": "A held-out use of the device tests transfer if the groups receive the same facts and time."
+      },
+      "I_component_reasons": {
+        "value": "The result could guide how educational tools explain the science behind familiar technology.",
+        "reach": "Evidence from one device would need replication for another subject or age group.",
+        "distinctiveness": "Everyday settings are well established in informal science learning. The specific dependency-map comparison is narrower."
+      },
+      "F_note": "The explanations need expert checking and learner recruitment is unconfirmed.",
+      "I_note": "Evidence from one device would need replication for another subject or age group.",
+      "research_review": {
+        "date": "2026-12-01",
+        "previous_F": null,
+        "previous_I": null,
+        "reason": "First research assessment of the bounded proposal above under the existing twelve-week rubric."
+      },
+      "audit_evidence": [
+        {
+          "url": "https://www.nationalacademies.org/publications/12190",
+          "checked_level": "National Research Council (2009), Learning Science in Informal Environments, publisher’s summary reviewed December 1, 2026.",
+          "establishes": "The report surveys research on learning science outside school and its evaluation.",
+          "does_not_establish": "Whether a dependency map outperforms a matched list for understanding a device."
+        }
+      ]
     },
     {
       "id": "N10",
@@ -17636,11 +18106,11 @@
       "original_title": "N10. An atlas of ways of living",
       "F": null,
       "I": null,
-      "status": "unassessed_proposal",
-      "rated_version": "Not yet assessed.",
-      "feasibility_reason": "Not yet assessed.",
-      "impact_reason": "Not yet assessed.",
-      "confidence": "unassessed",
+      "status": "not_proposal",
+      "rated_version": "A personal catalogue of routines, tastes and aspirations that might suggest things worth creating.",
+      "feasibility_reason": "Interviewing people and building the catalogue serves the stated exploratory goal. The note gives no research claim or comparison for a twelve-week paper.",
+      "impact_reason": "Its proposed value is broadening the author’s imagination about what other people would enjoy. Research impact would require a separately specified study.",
+      "confidence": "not_applicable",
       "evidence": [],
       "section_number": null,
       "section": "Recent directions: November 29, 2026",
@@ -17651,14 +18121,21 @@
       "aliases": [],
       "original_html": "<p>I personally don’t feel the need for much new technology in my life, but I also realize that my way of living is very particular. How can I learn systematically about other constructive ways of living—how an artist, a mathematician, a businessperson, or someone with quite different interests spends their time and experiences the world?</p>\n<p>I would like to build a catalogue of these ways of life: what people care about, what they find beautiful or satisfying, and what they hope to create or experience. The purpose is to broaden my imagination about what is worth making for other people’s aesthetic benefit and fulfillment. What could we build if we understood lives unlike our own? The catalogue should preserve individual differences while helping us notice recurring desires and possibilities.</p>",
       "original_note": "",
-      "content_updated": "2026-11-29",
+      "content_updated": "2026-12-01",
       "audit_checks": {
         "source_checked": true,
         "literature_checked": false,
         "novelty_cleared": false
       },
-      "audit_uncertainty": "Not yet assessed.",
-      "score_revision": null
+      "audit_uncertainty": "No conference-paper contribution was assessed.",
+      "score_revision": "2026-12-01 research applicability review",
+      "research_review": {
+        "date": "2026-12-01",
+        "previous_F": null,
+        "previous_I": null,
+        "reason": "Reviewed as a personal catalogue. The note supplies no independent scientific outcome."
+      },
+      "audit_evidence": []
     },
     {
       "id": "N11",
@@ -17671,14 +18148,16 @@
       ],
       "original_text": "I wonder whether societies are fractal: whether similar patterns of behavior and organization appear in different settings and then recur within each setting at smaller scales. Could societies look very different in aggregate while containing many of the same local structures? Perhaps some differences concern how common those structures are, how they combine, or the scales at which they become visible.\n\nCan we formulate this more precisely and investigate which aspects of social life exhibit self-similarity? I would like to compare patterns across societies, institutions, communities, and smaller groups, without assuming that a fractal description will turn out to be correct. The broader aim is to understand what is shared across social worlds, what varies with scale, and how differences in their overall character arise from their internal organization.",
       "original_title": "N11. Are societies fractal?",
-      "F": null,
-      "I": null,
-      "status": "unassessed_proposal",
-      "rated_version": "Not yet assessed.",
-      "feasibility_reason": "Not yet assessed.",
-      "impact_reason": "Not yet assessed.",
-      "confidence": "unassessed",
-      "evidence": [],
+      "F": 3.3,
+      "I": 2.2,
+      "status": "proposal",
+      "rated_version": "Measure reciprocity in a directed email network at two scales: people and departments. Compare the change under aggregation with networks that preserve individual degrees and with permutations of department labels that preserve department sizes.",
+      "feasibility_reason": "A public email graph includes department labels, so the aggregation and null comparisons can be run. Establishing that a pattern is meaningful beyond one institution is harder.",
+      "impact_reason": "The result would show whether a specific pattern recurs at two scales beyond the chosen nulls. A two-scale example gives limited evidence about other institutions or societies.",
+      "confidence": "medium",
+      "evidence": [
+        "https://snap.stanford.edu/data/email-Eu-core.html"
+      ],
       "section_number": null,
       "section": "Recent directions: November 29, 2026",
       "group": "",
@@ -17688,14 +18167,52 @@
       "aliases": [],
       "original_html": "<p>I wonder whether societies are fractal: whether similar patterns of behavior and organization appear in different settings and then recur within each setting at smaller scales. Could societies look very different in aggregate while containing many of the same local structures? Perhaps some differences concern how common those structures are, how they combine, or the scales at which they become visible.</p>\n<p>Can we formulate this more precisely and investigate which aspects of social life exhibit self-similarity? I would like to compare patterns across societies, institutions, communities, and smaller groups, without assuming that a fractal description will turn out to be correct. The broader aim is to understand what is shared across social worlds, what varies with scale, and how differences in their overall character arise from their internal organization.</p>",
       "original_note": "",
-      "content_updated": "2026-11-29",
+      "content_updated": "2026-12-01",
       "audit_checks": {
         "source_checked": true,
-        "literature_checked": false,
+        "literature_checked": true,
         "novelty_cleared": false
       },
-      "audit_uncertainty": "Not yet assessed.",
-      "score_revision": null
+      "audit_uncertainty": "Planning judgment on the scoped proposal. Access to participants, data annotations, and results is assumed only where documented.",
+      "score_revision": "2026-12-01 research assessment",
+      "F_components": {
+        "claim": 3,
+        "technical": 3.5,
+        "resources": 4,
+        "validation": 2.5
+      },
+      "I_components": {
+        "value": 2.5,
+        "reach": 2,
+        "distinctiveness": 2
+      },
+      "F_component_reasons": {
+        "claim": "Reciprocity, the grouping rule and the comparison are explicit. Two scales permit a recurrence test.",
+        "technical": "Counts and permutation baselines are tractable at this graph size, with sensitivity checks for dense department-level graphs.",
+        "resources": "SNAP provides a public directed email graph of 1,005 people and labels for 42 departments.",
+        "validation": "Degree and label controls address simple explanations. Replication in another independently grouped network is unresolved."
+      },
+      "I_component_reasons": {
+        "value": "A positive or negative result would clarify what this observable can tell us about recurrence.",
+        "reach": "The statistic and controls could be reused, while observed behavior comes from one institution.",
+        "distinctiveness": "Aggregation and permutation controls are familiar. A new organizing principle would need stronger evidence."
+      },
+      "F_note": "Degree and label controls address simple explanations. Replication in another independently grouped network is unresolved.",
+      "I_note": "The statistic and controls could be reused, while observed behavior comes from one institution.",
+      "research_review": {
+        "date": "2026-12-01",
+        "previous_F": null,
+        "previous_I": null,
+        "reason": "First research assessment of the bounded proposal above under the existing twelve-week rubric."
+      },
+      "audit_evidence": [
+        {
+          "url": "https://snap.stanford.edu/data/email-Eu-core.html",
+          "checked_level": "Stanford SNAP, email-Eu-core dataset description and statistics reviewed December 1, 2026.",
+          "establishes": "The directed network records internal email links, with 1,005 nodes assigned to 42 departments.",
+          "does_not_establish": "Recurrence across scales, evidence about other institutions, or society-wide self-similarity."
+        }
+      ]
     },
     {
       "id": "N12",
@@ -17710,14 +18227,16 @@
       ],
       "original_text": "If we are willing to relax the usual notion of rigor in applied mathematics, can we automate a useful form of theory-building? Given a hypothesis about the world, construct several distinct toy models in which it has a precise meaning. Ask a powerful AI system to analyze whether it holds in each model, using mathematical arguments, computation, or counterexamples as appropriate.\n\nThen aggregate these assessments into a provisional belief about the original hypothesis, accounting for the assumptions, diversity, and shared limitations of the models. Next, look for similarities among the base hypotheses and use them to formulate higher-order hypotheses. Evaluate these in new toy models, and repeat.\n\nThe ambition is a growing hierarchy of theories, built by moving between simplified worlds and more general ideas. A claim might be established rigorously within a toy model while our belief about the corresponding real-world hypothesis remains provisional. Aggregation alone does not make that belief a calibrated probability.",
       "original_title": "N12. Automated theory-building through toy models",
-      "F": null,
-      "I": null,
-      "status": "unassessed_proposal",
-      "rated_version": "Not yet assessed.",
-      "feasibility_reason": "Not yet assessed.",
-      "impact_reason": "Not yet assessed.",
-      "confidence": "unassessed",
-      "evidence": [],
+      "F": 2.9,
+      "I": 3.2,
+      "status": "proposal",
+      "rated_version": "Give a model one hypothesis and several small, exactly solvable toy worlds. Have it record assumptions and counterexamples, infer a higher-order claim, and test that claim in fresh worlds. Compare with proposing the claim from a single world.",
+      "feasibility_reason": "Procedurally generated worlds make model claims checkable. Designing fresh worlds that genuinely distinguish competing explanations is the main obstacle.",
+      "impact_reason": "Successful transfer would provide a concrete test of whether comparing toy models improves automated theory-building. Its value would depend on how the held-out worlds were chosen.",
+      "confidence": "low",
+      "evidence": [
+        "https://arxiv.org/abs/2610.13750"
+      ],
       "section_number": null,
       "section": "Recent directions: November 29, 2026",
       "group": "",
@@ -17727,14 +18246,14 @@
       "aliases": [],
       "original_html": "<p>If we are willing to relax the usual notion of rigor in applied mathematics, can we automate a useful form of theory-building? Given a hypothesis about the world, construct several distinct toy models in which it has a precise meaning. Ask a powerful AI system to analyze whether it holds in each model, using mathematical arguments, computation, or counterexamples as appropriate.</p>\n<p>Then aggregate these assessments into a provisional belief about the original hypothesis, accounting for the assumptions, diversity, and shared limitations of the models. Next, look for similarities among the base hypotheses and use them to formulate higher-order hypotheses. Evaluate these in new toy models, and repeat.</p>\n<p>The ambition is a growing hierarchy of theories, built by moving between simplified worlds and more general ideas. A claim might be established rigorously within a toy model while our belief about the corresponding real-world hypothesis remains provisional. Aggregation alone does not make that belief a calibrated probability.</p>",
       "original_note": "",
-      "content_updated": "2026-11-29",
+      "content_updated": "2026-12-01",
       "audit_checks": {
         "source_checked": true,
-        "literature_checked": false,
+        "literature_checked": true,
         "novelty_cleared": false
       },
-      "audit_uncertainty": "Not yet assessed.",
-      "score_revision": null,
+      "audit_uncertainty": "Planning judgment on the scoped proposal. Access to participants, data annotations, and results is assumed only where documented.",
+      "score_revision": "2026-12-01 research assessment",
       "audit_evidence": [
         {
           "url": "https://arxiv.org/abs/2610.13750",
@@ -17742,7 +18261,37 @@
           "establishes": "The authors tested the same hypothesis in two toy worlds: does training on more tasks make other properties easier to recover? Probes generally improved in both worlds, while performance on new tasks depended on which tasks the model had seen.",
           "does_not_establish": "How to choose new worlds or combine their results into a general theory."
         }
-      ]
+      ],
+      "F_components": {
+        "claim": 3,
+        "technical": 3,
+        "resources": 3,
+        "validation": 2.5
+      },
+      "I_components": {
+        "value": 3.5,
+        "reach": 3,
+        "distinctiveness": 3
+      },
+      "F_component_reasons": {
+        "claim": "The held-out claim and single-world comparison give the first round a paper-sized target.",
+        "technical": "Small worlds admit exact checks. Generating meaningful claims and carrying assumptions across worlds require new work.",
+        "resources": "Existing mathematical worlds give a starting point. Additional worlds that vary assumptions still need to be built.",
+        "validation": "Prespecified held-out variations and checks against trivial claims are necessary for a fair comparison."
+      },
+      "I_component_reasons": {
+        "value": "The test connects automatically generated hypotheses to assumptions that can be varied and checked.",
+        "reach": "The evaluation could transfer to other families of toy models, with separate checks for each family.",
+        "distinctiveness": "The cited work tests task diversity in two mathematical worlds. Generating a higher-order claim and testing it in fresh worlds adds a distinct step."
+      },
+      "F_note": "Prespecified held-out variations and checks against trivial claims are necessary for a fair comparison.",
+      "I_note": "The evaluation could transfer to other families of toy models, with separate checks for each family.",
+      "research_review": {
+        "date": "2026-12-01",
+        "previous_F": null,
+        "previous_I": null,
+        "reason": "First research assessment of the bounded proposal above under the existing twelve-week rubric."
+      }
     },
     {
       "id": "N13",
@@ -17755,14 +18304,16 @@
       ],
       "original_text": "I think data itself interests me: can we dig up very niche historical data? I would like a better way to find rare documents, correspondence, archival records, and forgotten tables. Sometimes the useful material may be buried in an archive, an old publication, or a collection I would never think to search.\n\nCould an AI help follow these leads, find the underlying sources, and bring back material that would otherwise be difficult to discover? It could help transcribe and connect the evidence while preserving where each observation came from. The attraction is discovering overlooked material that opens up new questions.",
       "original_title": "N13. Unearthing rare historical evidence",
-      "F": null,
-      "I": null,
-      "status": "unassessed_proposal",
-      "rated_version": "Not yet assessed.",
-      "feasibility_reason": "Not yet assessed.",
-      "impact_reason": "Not yet assessed.",
-      "confidence": "unassessed",
-      "evidence": [],
+      "F": 3.2,
+      "I": 2.6,
+      "status": "proposal",
+      "rated_version": "For one bounded historical question, compare an assistant that follows references and names across digitized newspapers with direct keyword retrieval from the same archive. Under a fixed review budget, count distinct relevant pages whose claims a reviewer can verify in the scans.",
+      "feasibility_reason": "Public OCR linked to page scans supports a pilot. A credible evaluation needs a question with genuinely hard-to-find records and someone qualified to judge relevance.",
+      "impact_reason": "The comparison could show when following archival leads finds verifiable material that a direct search misses. It covers one collection, question and review budget.",
+      "confidence": "low",
+      "evidence": [
+        "https://www.loc.gov/collections/chronicling-america/datasets/"
+      ],
       "section_number": null,
       "section": "Recent directions: November 29, 2026",
       "group": "",
@@ -17772,14 +18323,52 @@
       "aliases": [],
       "original_html": "<p>I think data itself interests me: can we dig up very niche historical data? I would like a better way to find rare documents, correspondence, archival records, and forgotten tables. Sometimes the useful material may be buried in an archive, an old publication, or a collection I would never think to search.</p>\n<p>Could an AI help follow these leads, find the underlying sources, and bring back material that would otherwise be difficult to discover? It could help transcribe and connect the evidence while preserving where each observation came from. The attraction is discovering overlooked material that opens up new questions.</p>",
       "original_note": "",
-      "content_updated": "2026-11-29",
+      "content_updated": "2026-12-01",
       "audit_checks": {
         "source_checked": true,
-        "literature_checked": false,
+        "literature_checked": true,
         "novelty_cleared": false
       },
-      "audit_uncertainty": "Not yet assessed.",
-      "score_revision": null
+      "audit_uncertainty": "Planning judgment on the scoped proposal. Access to participants, data annotations, and results is assumed only where documented.",
+      "score_revision": "2026-12-01 research assessment",
+      "F_components": {
+        "claim": 3,
+        "technical": 3.5,
+        "resources": 3.5,
+        "validation": 2.5
+      },
+      "I_components": {
+        "value": 3,
+        "reach": 2.5,
+        "distinctiveness": 2
+      },
+      "F_component_reasons": {
+        "claim": "An archive, a direct-search baseline and a count of verified pages define the comparison. A worthwhile historical question is still needed.",
+        "technical": "Following named entities or references from OCR and retaining page IDs is tractable on a bounded collection.",
+        "resources": "Chronicling America provides bulk OCR and stable page identifiers. Historical review capacity is unconfirmed.",
+        "validation": "Blind review and a common page budget are feasible, though the full set of relevant pages may be unknowable."
+      },
+      "I_component_reasons": {
+        "value": "Documented additional finds or characteristic failures could improve the workflow for one archival search.",
+        "reach": "Other collections differ in OCR quality, metadata and how records refer to one another.",
+        "distinctiveness": "The proposed comparison is narrow and no methodological advantage over existing archival search has been shown."
+      },
+      "F_note": "Blind review and a common page budget are feasible, though the full set of relevant pages may be unknowable.",
+      "I_note": "The proposed comparison is narrow and no methodological advantage over existing archival search has been shown.",
+      "research_review": {
+        "date": "2026-12-01",
+        "previous_F": null,
+        "previous_I": null,
+        "reason": "First research assessment of the bounded proposal above under the existing twelve-week rubric."
+      },
+      "audit_evidence": [
+        {
+          "url": "https://www.loc.gov/collections/chronicling-america/datasets/",
+          "checked_level": "Library of Congress, Chronicling America dataset and bulk OCR documentation reviewed December 1, 2026.",
+          "establishes": "The collection provides bulk newspaper OCR with identifiers pointing to the corresponding digitized pages.",
+          "does_not_establish": "How many relevant documents a search can find or whether citation-following improves retrieval."
+        }
+      ]
     },
     {
       "id": "N14",
@@ -17793,14 +18382,17 @@
       ],
       "original_text": "Can we view mathematics as a dynamic graph of theorems and proof dependencies, and inspect that graph to identify a useful new concept or definition? I am interested in when recurring structure can be isolated into a concept like “group,” and how introducing it changes the mathematics that develops afterward.\n\nOne experiment is to let an AI keep solving problems, intervening whenever it tries to invoke groups or associated results and requiring it to work from elementary objects and operations. Compare this with the same problems and computational budget when it may use the concept. How do the resulting theorem and proof graphs differ—in repeated arguments, proof length, reuse of lemmas, connections between problems, and further discoveries?\n\nThis is a proposed causal intervention on explicit concept use. A pretrained model may still draw on internal knowledge of groups, so the comparison does not isolate the full effect of possessing that knowledge. The broader discovery loop is to find recurring structure in elementary proofs, propose a definition that captures it, and test whether the new concept organizes reasoning and enables progress on further problems.",
       "original_title": "N14. Discovering mathematical concepts through interventions",
-      "F": null,
-      "I": null,
-      "status": "unassessed_proposal",
-      "rated_version": "Not yet assessed.",
-      "feasibility_reason": "Not yet assessed.",
-      "impact_reason": "Not yet assessed.",
-      "confidence": "unassessed",
-      "evidence": [],
+      "F": 2.7,
+      "I": 3.2,
+      "status": "proposal",
+      "rated_version": "For one family of formal proofs, compare access to a known definition with access to its elementary primitives at a matched search budget. Identify a repeated construction in the restricted proofs, then test whether naming it improves proof search on held-out problems.",
+      "feasibility_reason": "Restricting which lemmas a prover may call gives a precise intervention. Constructing balanced problem sets and showing that an inferred definition improves held-out proofs beyond a mined lemma are the harder parts.",
+      "impact_reason": "A controlled example could show when a definition changes which proofs a system finds and whether a discovered abstraction transfers. One proof family would support a bounded conclusion.",
+      "confidence": "low",
+      "evidence": [
+        "https://arxiv.org/abs/2611.11725",
+        "https://arxiv.org/abs/2610.13750"
+      ],
       "section_number": null,
       "section": "Recent directions: November 29, 2026",
       "group": "",
@@ -17813,11 +18405,11 @@
       "content_updated": "2026-12-01",
       "audit_checks": {
         "source_checked": true,
-        "literature_checked": false,
+        "literature_checked": true,
         "novelty_cleared": false
       },
-      "audit_uncertainty": "Not yet assessed.",
-      "score_revision": null,
+      "audit_uncertainty": "Planning judgment on the scoped proposal. Access to participants, data annotations, and results is assumed only where documented.",
+      "score_revision": "2026-12-01 research assessment",
       "audit_evidence": [
         {
           "url": "https://arxiv.org/abs/2611.11725",
@@ -17831,7 +18423,37 @@
           "establishes": "Removing successor from the training mix made predecessor harder to learn from a few examples. One could similarly hold a target theorem fixed and vary which elementary facts a model encounters before it attempts the proof.",
           "does_not_establish": "What changes when a model may explicitly invoke a definition during a proof. The paper varied training tasks and evaluated answers."
         }
-      ]
+      ],
+      "F_components": {
+        "claim": 3.5,
+        "technical": 2.5,
+        "resources": 2.5,
+        "validation": 2.0
+      },
+      "I_components": {
+        "value": 3.5,
+        "reach": 3.0,
+        "distinctiveness": 3.0
+      },
+      "F_component_reasons": {
+        "claim": "One named concept, one proof family, and matched search budgets give a concrete comparison and a second test of an inferred definition.",
+        "technical": "Checking formal proofs and withholding a named lemma are tractable. Detecting repeated constructions and distinguishing a new abstraction from equivalent existing primitives require additional work.",
+        "resources": "A suitable formal library and prover could support the pilot. The note identifies no prepared problem split, verified access restrictions, or held-out benchmark.",
+        "validation": "The proof checker can enforce the allowed primitives, but the pretrained model may retain the concept. Tests must control for lemma availability and compare promotion of an inferred definition with ordinary lemma mining."
+      },
+      "I_component_reasons": {
+        "value": "An example connecting proof structure to the benefit of a definition would give a concrete criterion for introducing abstractions in automated proving.",
+        "reach": "The protocol could apply to other formal libraries; evidence for one concept leaves transfer across mathematical domains open.",
+        "distinctiveness": "Work on withholding knowledge and removing training tasks supplies useful controls. Neither cited study tests whether a newly named construction improves held-out formal proofs."
+      },
+      "F_note": "The proof checker can enforce the allowed primitives, but the pretrained model may retain the concept. Tests must control for lemma availability and compare promotion of an inferred definition with ordinary lemma mining.",
+      "I_note": "The protocol could apply to other formal libraries; evidence for one concept leaves transfer across mathematical domains open.",
+      "research_review": {
+        "date": "2026-12-01",
+        "previous_F": null,
+        "previous_I": null,
+        "reason": "First research assessment of the bounded proposal above under the existing twelve-week rubric."
+      }
     },
     {
       "id": "N15",
@@ -17846,14 +18468,16 @@
       ],
       "original_text": "I would like to use LLMs to compute a coherent notion of the real-world impact of research. Start with companies’ technical reports and the academic papers they cite, then trace those papers backward through prior work.\n\nThe important step is to recover technical dependencies. At each stage, ignore related-work sections as evidence of use and read the technical content to identify the key ingredients actually at play: which results, methods, or constructions does the work build on? Propagate attribution backward along those dependencies.\n\nI would curate the resulting links, their supporting passages, and uncertainties into a reusable dataset. Then we could study interesting questions about research and its connection to work outside academia. The graph would document reported technical dependence and support a notion of impact grounded in it; the LLM’s judgment alone would not establish causal impact.",
       "original_title": "N15. Tracing research impact through technical dependencies",
-      "F": null,
-      "I": null,
-      "status": "unassessed_proposal",
-      "rated_version": "Not yet assessed.",
-      "feasibility_reason": "Not yet assessed.",
-      "impact_reason": "Not yet assessed.",
-      "confidence": "unassessed",
-      "evidence": [],
+      "F": 3.1,
+      "I": 3.1,
+      "status": "proposal",
+      "rated_version": "For a small set of public company reports in one field, follow cited methods back two steps. Test extracted technical dependencies and their supporting passages against independently annotated links and a citation-intent baseline.",
+      "feasibility_reason": "Public reports and citation-intent methods support a pilot. Deciding whether a specific technical ingredient was used at both steps requires expert annotation and agreement; neither is in hand.",
+      "impact_reason": "A dataset of passage-supported dependencies could help researchers audit claims of influence. The reports reveal what their authors document, and give incomplete coverage of work done inside companies.",
+      "confidence": "low",
+      "evidence": [
+        "https://aclanthology.org/N19-1361/"
+      ],
       "section_number": null,
       "section": "Recent directions: November 29, 2026",
       "group": "",
@@ -17863,14 +18487,52 @@
       "aliases": [],
       "original_html": "<p>I would like to use LLMs to compute a coherent notion of the real-world impact of research. Start with companies’ technical reports and the academic papers they cite, then trace those papers backward through prior work.</p>\n<p>The important step is to recover technical dependencies. At each stage, ignore related-work sections as evidence of use and read the technical content to identify the key ingredients actually at play: which results, methods, or constructions does the work build on? Propagate attribution backward along those dependencies.</p>\n<p>I would curate the resulting links, their supporting passages, and uncertainties into a reusable dataset. Then we could study interesting questions about research and its connection to work outside academia. The graph would document reported technical dependence and support a notion of impact grounded in it; the LLM’s judgment alone would not establish causal impact.</p>",
       "original_note": "",
-      "content_updated": "2026-11-29",
+      "content_updated": "2026-12-01",
       "audit_checks": {
         "source_checked": true,
-        "literature_checked": false,
+        "literature_checked": true,
         "novelty_cleared": false
       },
-      "audit_uncertainty": "Not yet assessed.",
-      "score_revision": null
+      "audit_uncertainty": "Planning judgment on the scoped proposal. Access to participants, data annotations, and results is assumed only where documented.",
+      "score_revision": "2026-12-01 research assessment",
+      "F_components": {
+        "claim": 3.5,
+        "technical": 3.5,
+        "resources": 2.5,
+        "validation": 2.5
+      },
+      "I_components": {
+        "value": 3.5,
+        "reach": 3,
+        "distinctiveness": 2.5
+      },
+      "F_component_reasons": {
+        "claim": "The two-step task defines an edge to validate and a comparison to ordinary citation intent.",
+        "technical": "Retrieving cited work and extracting passages are tractable on a small set of reports.",
+        "resources": "Public reports are accessible; evidence-bearing examples and independent technical annotations still need to be collected.",
+        "validation": "Agreement on direct use and compounding errors over two steps need measurement."
+      },
+      "I_component_reasons": {
+        "value": "An auditable link distinguishes use of a named result from a background citation.",
+        "reach": "The dataset and annotation scheme could be reused on reports from the same field; coverage across industries is open.",
+        "distinctiveness": "Citation-intent classification already distinguishes method use. The added contribution is a curated multistep chain with passage-level support."
+      },
+      "F_note": "Public reports are accessible; evidence-bearing examples and independent technical annotations still need to be collected.",
+      "I_note": "Citation-intent classification already distinguishes method use. The added contribution is a curated multistep chain with passage-level support.",
+      "research_review": {
+        "date": "2026-12-01",
+        "previous_F": null,
+        "previous_I": null,
+        "reason": "First research assessment of the bounded proposal above under the existing twelve-week rubric."
+      },
+      "audit_evidence": [
+        {
+          "url": "https://aclanthology.org/N19-1361/",
+          "checked_level": "Cohan et al., Structural Scaffolds for Citation Intent Classification in Scientific Publications (2019). Primary abstract checked December 1, 2026.",
+          "establishes": "SciCite distinguishes citations describing methods from background or result comparisons.",
+          "does_not_establish": "Whether a claimed chain from a company report to an earlier technique is supported at every step."
+        }
+      ]
     },
     {
       "id": "N16",
@@ -17883,14 +18545,16 @@
       ],
       "original_text": "If we can formally verify that an AI follows a specification, what does this tell us when the original instruction is intrinsically ambiguous? I want to set aside errors in translating natural language into formal instructions and focus on a more basic question: what counts as satisfying a request whose acceptance criteria are themselves open to interpretation?\n\nSuppose I ask an AI to rewrite a draft in the style of a researcher’s recent conference papers. What exactly would it mean to formalize satisfaction of that request? Which aspects of style matter, and what would count as matching them? I would like to understand what formal verification could establish here, and how to represent the remaining ambiguity without silently replacing the original request with a more definite one.",
       "original_title": "N16. Formalizing intrinsically ambiguous instructions",
-      "F": null,
-      "I": null,
-      "status": "unassessed_proposal",
-      "rated_version": "Not yet assessed.",
-      "feasibility_reason": "Not yet assessed.",
-      "impact_reason": "Not yet assessed.",
-      "confidence": "unassessed",
-      "evidence": [],
+      "F": 2.8,
+      "I": 2.4,
+      "status": "proposal",
+      "rated_version": "For a style-rewriting task, give two defensible acceptance rules that disagree on a candidate. Characterize which rewrites a verifier can certify under all admissible rules, and which decisions require clarification.",
+      "feasibility_reason": "A disagreement example and a conditional guarantee are easy to construct. A paper needs a defensible choice of interpretations and a result beyond intersecting their acceptance sets.",
+      "impact_reason": "The example could clarify what a verification claim means for one ambiguous writing task. Its usefulness elsewhere depends on how admissible interpretations are identified.",
+      "confidence": "low",
+      "evidence": [
+        "https://aclanthology.org/2025.findings-naacl.306/"
+      ],
       "section_number": null,
       "section": "Recent directions: November 30, 2026",
       "group": "",
@@ -17900,14 +18564,52 @@
       "aliases": [],
       "original_html": "<p>If we can formally verify that an AI follows a specification, what does this tell us when the original instruction is intrinsically ambiguous? I want to set aside errors in translating natural language into formal instructions and focus on a more basic question: what counts as satisfying a request whose acceptance criteria are themselves open to interpretation?</p>\n<p>Suppose I ask an AI to rewrite a draft in the style of a researcher’s recent conference papers. What exactly would it mean to formalize satisfaction of that request? Which aspects of style matter, and what would count as matching them? I would like to understand what formal verification could establish here, and how to represent the remaining ambiguity without silently replacing the original request with a more definite one.</p>",
       "original_note": "",
-      "content_updated": "2026-11-30",
+      "content_updated": "2026-12-01",
       "audit_checks": {
         "source_checked": true,
-        "literature_checked": false,
+        "literature_checked": true,
         "novelty_cleared": false
       },
-      "audit_uncertainty": "Not yet assessed.",
-      "score_revision": null
+      "audit_uncertainty": "Planning judgment on the scoped proposal. Access to participants, data annotations, and results is assumed only where documented.",
+      "score_revision": "2026-12-01 research assessment",
+      "F_components": {
+        "claim": 2,
+        "technical": 3.5,
+        "resources": 3.5,
+        "validation": 2
+      },
+      "I_components": {
+        "value": 2.5,
+        "reach": 2.5,
+        "distinctiveness": 2
+      },
+      "F_component_reasons": {
+        "claim": "The note gives a concrete example and a question, but no theorem or measured effect beyond the basic ambiguity.",
+        "technical": "One can construct paired acceptance rules and examine their common and conflicting judgments.",
+        "resources": "The example needs little compute; determining which interpretations are reasonable still calls for independent judgment.",
+        "validation": "Validation requires an account of where the family of acceptance rules came from and which claims it licenses."
+      },
+      "I_component_reasons": {
+        "value": "Specifying the quantifiers behind a verification guarantee could make the limitations of one style checker explicit.",
+        "reach": "The framework might transfer to other subjective instructions if one can elicit their plausible interpretations.",
+        "distinctiveness": "Prior work already models multiple user interpretations and clarification. A verifier-specific guarantee would need to add information."
+      },
+      "F_note": "The note gives a concrete example and a question, but no theorem or measured effect beyond the basic ambiguity.",
+      "I_note": "Prior work already models multiple user interpretations and clarification. A verifier-specific guarantee would need to add information.",
+      "research_review": {
+        "date": "2026-12-01",
+        "previous_F": null,
+        "previous_I": null,
+        "reason": "First research assessment of the bounded proposal above under the existing twelve-week rubric."
+      },
+      "audit_evidence": [
+        {
+          "url": "https://aclanthology.org/2025.findings-naacl.306/",
+          "checked_level": "Zhang and Choi, Clarify When Necessary (2025). Primary abstract checked December 1, 2026.",
+          "establishes": "The authors evaluate clarification policies using a distribution over request interpretations and user preferences.",
+          "does_not_establish": "What a verifier can certify over competing criteria for an acceptable rewrite."
+        }
+      ]
     },
     {
       "id": "N17",

@@ -82,21 +82,30 @@
       "idea_id": "B015",
       "title": "Selective amnesia and efficient test-time search",
       "assessment_version": "2026-11-30-v2",
-      "assessment_date": "2026-11-30",
-      "evaluator": "AI rubric review, with a separate consistency check; no independent human validation",
+      "assessment_date": "2026-12-01",
+      "evaluator": "AI rubric reassessment",
       "source_fingerprint": "a50221041f4734d4b05fdada3df7c59733ba988f70661d0a325608e67192dd25",
       "source_excerpt": "Once an autoregressive model has tried the same approach five times, every attempt is still in its context. Sometimes when I’m stuck I wish I could forget how I approached a problem and look at it as a beginner. Could a model learn to mask off selected blocks of old tokens? I discussed the idea with Surbhi. The goal wo",
       "source_location": "Section 2; B015 within M003",
       "source_url": "https://github.com/sunayjoshi/sunayjoshi.github.io/blob/eef13ac74b7d11f70289a099b08df8b98b6bd39e/ideas/ideas.json",
-      "evidence_status": "source_and_assessor_judgment",
+      "evidence_status": "targeted_external_check",
       "component_reasons": {
         "departure": "Separating text removal from retained internal states makes selective forgetting a state-level intervention.",
         "consequence": "A summary can omit a wrong turn while its cached states continue carrying the error, reversing the apparent benefit of deletion."
       },
       "missing_evidence": "Whether retained states causally preserve mistakes rather than useful lemmas is unknown.",
-      "sources": [],
-      "change_reason": "Versioned reassessment: replaces the earlier holistic originality score with explicit departure and consequence judgments. The old total was not decomposed or fitted to recover its ordering.",
-      "prior_score": 7,
+      "sources": [
+        {
+          "label": "D’Ambrosio et al., The Value of Not Knowing: How Fresh Eyes through Naive LLMs Fuel Creativity",
+          "url": "https://arxiv.org/abs/2611.11725",
+          "checked_at": "2026-12-01",
+          "checked_level": "Experimental setup, results and limitations",
+          "supports": "Filtering one topic from 1B pretraining, or inducing forgetting in a 7B model, sometimes produced ideas an LLM judge rated more novel. This gives a comparison for the intuition that forgetting can loosen fixation.",
+          "does_not_establish": "Does masking a failed attempt at inference help a model find a correct solution sooner at the same compute budget? The study changed training and scored invention proposals."
+        }
+      ],
+      "change_reason": "The new comparison concerns topic-level forgetting before generation. The distinguishing prediction here is that a retained state can carry a verified wrong turn into the next attempt.",
+      "prior_score": 6.6,
       "components": {
         "departure": 2,
         "consequence": 3
@@ -988,40 +997,6 @@
       "score": 5.5,
       "baseline": "Self-training, bootstrapped labels, and teacher-student distillation.",
       "why": "The proposal makes correlated teacher and student errors central to deciding when a student should correct its teacher. A disagreement can justify relabeling when it identifies teacher-only errors, while shared errors make the same policy ineffective.",
-      "rank": 24,
-      "weight_sensitivity": {
-        "min_rank": 24,
-        "max_rank": 24,
-        "scenarios": 3
-      }
-    },
-    {
-      "id": "B016",
-      "idea_id": "B016",
-      "title": "Does the reputation of a hard problem inhibit a model?",
-      "assessment_version": "2026-11-30-v2",
-      "assessment_date": "2026-11-30",
-      "evaluator": "AI rubric review, with a separate consistency check; no independent human validation",
-      "source_fingerprint": "6abc36a94119dee74ff454512d3a0edd2fa78f1d3677abcb619826759b45dd91",
-      "source_excerpt": "Does knowing that a problem is famous and hard change how hard a model tries? The story of Dantzig mistaking unsolved problems for homework made me wonder whether telling a model less about a problem’s reputation might give it a similar advantage. Could we hide that information, or selectively unlearn it, without remov",
-      "source_location": "Section 2; B016",
-      "source_url": "https://github.com/sunayjoshi/sunayjoshi.github.io/blob/eef13ac74b7d11f70289a099b08df8b98b6bd39e/ideas/ideas.json",
-      "evidence_status": "source_and_assessor_judgment",
-      "component_reasons": {
-        "departure": "The proposal isolates a problem's reputation from its mathematical content and links that framing to persistence.",
-        "consequence": "Identical problems may become less solvable when a model is told they are historically difficult."
-      },
-      "missing_evidence": "Randomized framing effects, contamination controls, and a measure separating persistence from competence are missing.",
-      "sources": [],
-      "change_reason": "Versioned reassessment: replaces the earlier holistic originality score with explicit departure and consequence judgments. The old total was not decomposed or fitted to recover its ordering.",
-      "prior_score": 7,
-      "components": {
-        "departure": 2,
-        "consequence": 2
-      },
-      "score": 5.5,
-      "baseline": "Prompt framing and difficulty-label effects on model performance.",
-      "why": "The proposal isolates a problem's reputation from its mathematical content and links that framing to persistence. Identical problems may become less solvable when a model is told they are historically difficult.",
       "rank": 24,
       "weight_sensitivity": {
         "min_rank": 24,
@@ -2530,21 +2505,30 @@
       "idea_id": "B206",
       "title": "Helping researchers move between fields, and bringing problems to new solvers",
       "assessment_version": "2026-11-30-v2",
-      "assessment_date": "2026-11-30",
-      "evaluator": "AI rubric review, with a separate consistency check; no independent human validation",
+      "assessment_date": "2026-12-01",
+      "evaluator": "AI rubric reassessment",
       "source_fingerprint": "586903ad9f26fcb3099d34f8e7938ed5cb243946ee104d7bc6513f66ec954235",
       "source_excerpt": "What will mathematicians do if AI displaces some of the work they trained for? I imagine people in materials science, hardware design, or computational biology helping build a path into their field for a particular mathematician. What carries over? Perhaps the willingness, sometimes even the enjoyment, of following a d",
       "source_location": "Section 10; B206",
       "source_url": "https://github.com/sunayjoshi/sunayjoshi.github.io/blob/eef13ac74b7d11f70289a099b08df8b98b6bd39e/ideas/ideas.json",
-      "evidence_status": "source_and_assessor_judgment",
+      "evidence_status": "targeted_external_check",
       "component_reasons": {
         "departure": "Combining prerequisite scaffolding with translation of a frontier problem into a new field offers a substantive workflow twist.",
         "consequence": "A successful scaffold should improve actual transfer on an unfamiliar task, rather than merely make the learner feel informed."
       },
       "missing_evidence": "Expert-quality translations and evidence of productive outsider contributions are missing.",
-      "sources": [],
-      "change_reason": "Versioned reassessment: replaces the earlier holistic originality score with explicit departure and consequence judgments. The old total was not decomposed or fitted to recover its ordering.",
-      "prior_score": 5,
+      "sources": [
+        {
+          "label": "D’Ambrosio et al., The Value of Not Knowing: How Fresh Eyes through Naive LLMs Fuel Creativity",
+          "url": "https://arxiv.org/abs/2611.11725",
+          "checked_at": "2026-12-01",
+          "checked_level": "Experimental setup, results and limitations",
+          "supports": "A model with limited knowledge of the target field proposed an idea, then a stronger mentor developed it. In three of four 7B domains, an LLM judge rated the resulting proposals more novel than refinements of baseline ideas.",
+          "does_not_establish": "Would a human newcomer with the right introduction solve an unfamiliar problem? The experiment evaluated written proposals from models, without testing inventions or recruiting human solvers."
+        }
+      ],
+      "change_reason": "The novice–mentor comparison adds a baseline. B206 asks whether a human researcher can learn to solve a problem in another field, a different outcome from a model judge’s novelty rating.",
+      "prior_score": 5.5,
       "components": {
         "departure": 2,
         "consequence": 2
@@ -2836,21 +2820,30 @@
       "idea_id": "B266",
       "title": "Finding new definitions across a family of proofs",
       "assessment_version": "2026-11-30-v2",
-      "assessment_date": "2026-11-30",
-      "evaluator": "AI rubric review, with a separate consistency check; no independent human validation",
+      "assessment_date": "2026-12-01",
+      "evaluator": "AI rubric reassessment",
       "source_fingerprint": "8cb2d52f585bc328c901547581c1971da57101bde87f4d9f36c3f7d02920c041",
       "source_excerpt": "Behrad asked whether AI had invented anything like a group, a communication channel or a rigid body. Suppose a model has already solved a large collection of problems. Could it recognize that several of its proofs keep rebuilding the same object, then compress those proofs by giving the object a definition? I’d be espe",
       "source_location": "Section 5; B266",
       "source_url": "https://github.com/sunayjoshi/sunayjoshi.github.io/blob/eef13ac74b7d11f70289a099b08df8b98b6bd39e/ideas/ideas.json",
-      "evidence_status": "source_and_assessor_judgment",
+      "evidence_status": "targeted_external_check",
       "component_reasons": {
         "departure": "Searching for recurring objects across differently named theorem families extends compression beyond one local proof vocabulary.",
         "consequence": "A useful definition should aid a new theorem family, not merely shorten proofs already solved."
       },
       "missing_evidence": "A learned definition with held-out cross-family usefulness beyond existing library learning is unknown.",
-      "sources": [],
-      "change_reason": "Versioned reassessment: replaces the earlier holistic originality score with explicit departure and consequence judgments. The old total was not decomposed or fitted to recover its ordering.",
-      "prior_score": 7,
+      "sources": [
+        {
+          "label": "Meng et al., Studying the Effects of Task Diversity Using Small Mathematical Worlds",
+          "url": "https://arxiv.org/abs/2610.13750",
+          "checked_at": "2026-12-01",
+          "checked_level": "Experimental setup, probing results and successor ablations",
+          "supports": "A model that had learned successor needed few examples to learn predecessor. Removing successor from pretraining reduced that advantage. This suggests a test for a proposed definition: does it help on a new family of proofs?",
+          "does_not_establish": "Whether a model can discover and name a useful abstraction from proof texts. The training tasks here were specified in advance."
+        }
+      ],
+      "change_reason": "An input ablation supplies a transfer comparison. Discovering a shared definition across proofs and testing it on a new theorem family remain the distinguishing steps.",
+      "prior_score": 5.5,
       "components": {
         "departure": 2,
         "consequence": 2
@@ -3176,13 +3169,13 @@
       "idea_id": "N12",
       "title": "Automated theory-building through toy models",
       "assessment_version": "2026-11-30-v2",
-      "assessment_date": "2026-11-30",
-      "evaluator": "AI rubric review, with a separate consistency check; no independent human validation",
+      "assessment_date": "2026-12-01",
+      "evaluator": "AI rubric reassessment",
       "source_fingerprint": "76bb70a688816b506f47fa73e3b7ff1a2e8efb8291e1d5b0ea4815b2d7aa2dce",
       "source_excerpt": "If we are willing to relax the usual notion of rigor in applied mathematics, can we automate a useful form of theory-building? Given a hypothesis about the world, construct several distinct toy models in which it has a precise meaning. Ask a powerful AI system to analyze whether it holds in each model, using mathematic",
       "source_location": "Personal notes · November 29, 2026",
       "source_url": "https://github.com/sunayjoshi/sunayjoshi.github.io/blob/eef13ac74b7d11f70289a099b08df8b98b6bd39e/ideas/ideas.json",
-      "evidence_status": "source_and_assessor_judgment",
+      "evidence_status": "targeted_external_check",
       "component_reasons": {
         "departure": "It combines cross-model hypothesis assessment with recursive formation of higher-order hypotheses.",
         "consequence": "A claim may be rigorous within several models while belief in its real-world counterpart remains uncalibrated."
@@ -3202,10 +3195,18 @@
           "checked_level": "Carried forward from the previous ranking; not rechecked in this review",
           "supports": "Retained comparison link; this review does not independently verify its claims.",
           "does_not_establish": "Empirical validation of the component scores or exhaustive literature/market coverage."
+        },
+        {
+          "label": "Meng et al., Studying the Effects of Task Diversity Using Small Mathematical Worlds",
+          "url": "https://arxiv.org/abs/2610.13750",
+          "checked_at": "2026-12-01",
+          "checked_level": "Experimental setup, probing results and successor ablations",
+          "supports": "The authors tested the same hypothesis in two toy worlds: does training on more tasks make other properties easier to recover? Probes generally improved in both worlds, while performance on new tasks depended on which tasks the model had seen.",
+          "does_not_establish": "How to choose new worlds or combine their results into a general theory."
         }
       ],
-      "change_reason": "Versioned reassessment: replaces the earlier holistic originality score with explicit departure and consequence judgments. The old total was not decomposed or fitted to recover its ordering.",
-      "prior_score": 6,
+      "change_reason": "The two-world experiment supplies a worked comparison. The distinctive step in N12 is proposing higher-order hypotheses from the results and testing them in fresh worlds.",
+      "prior_score": 5.5,
       "components": {
         "departure": 2,
         "consequence": 2
@@ -3225,13 +3226,13 @@
       "idea_id": "N14",
       "title": "Discovering mathematical concepts through interventions",
       "assessment_version": "2026-11-30-v2",
-      "assessment_date": "2026-11-30",
-      "evaluator": "AI rubric review, with a separate consistency check; no independent human validation",
+      "assessment_date": "2026-12-01",
+      "evaluator": "AI rubric reassessment",
       "source_fingerprint": "58a788d75f735e87d7a3e5822eb3373d63d28ef5fba417c90dadb20bb3bcbdca",
       "source_excerpt": "Can we view mathematics as a dynamic graph of theorems and proof dependencies, and inspect that graph to identify a useful new concept or definition? I am interested in when recurring structure can be isolated into a concept like “group,” and how introducing it changes the mathematics that develops afterward.\n\nOne expe",
       "source_location": "Personal notes · November 29, 2026",
       "source_url": "https://github.com/sunayjoshi/sunayjoshi.github.io/blob/eef13ac74b7d11f70289a099b08df8b98b6bd39e/ideas/ideas.json",
-      "evidence_status": "source_and_assessor_judgment",
+      "evidence_status": "targeted_external_check",
       "component_reasons": {
         "departure": "It combines recurring proof structure with interventions on explicit concept use to evaluate proposed definitions.",
         "consequence": "Allowing a concept may change lemma reuse and later discoveries as well as proof length, while banning its words does not remove latent knowledge."
@@ -3251,10 +3252,26 @@
           "checked_level": "Carried forward from the previous ranking; not rechecked in this review",
           "supports": "Retained comparison link; this review does not independently verify its claims.",
           "does_not_establish": "Empirical validation of the component scores or exhaustive literature/market coverage."
+        },
+        {
+          "label": "D’Ambrosio et al., The Value of Not Knowing: How Fresh Eyes through Naive LLMs Fuel Creativity",
+          "url": "https://arxiv.org/abs/2611.11725",
+          "checked_at": "2026-12-01",
+          "checked_level": "Experimental setup, results and limitations",
+          "supports": "The authors compared withholding a topic during training or inducing forgetting with simply prompting a trained model to act unfamiliar. A mentor then refined the seed ideas. The comparison suggests a control for N14: a model told to avoid groups may still draw on its training in group theory.",
+          "does_not_establish": "Whether withholding a mathematical concept changes a proof graph or helps a model discover a reusable definition. The paper measured LLM-rated invention proposals."
+        },
+        {
+          "label": "Meng et al., Studying the Effects of Task Diversity Using Small Mathematical Worlds",
+          "url": "https://arxiv.org/abs/2610.13750",
+          "checked_at": "2026-12-01",
+          "checked_level": "Experimental setup, probing results and successor ablations",
+          "supports": "Removing successor from the training mix made predecessor harder to learn from a few examples. One could similarly hold a target theorem fixed and vary which elementary facts a model encounters before it attempts the proof.",
+          "does_not_establish": "What changes when a model may explicitly invoke a definition during a proof. The paper varied training tasks and evaluated answers."
         }
       ],
-      "change_reason": "Versioned reassessment: replaces the earlier holistic originality score with explicit departure and consequence judgments. The old total was not decomposed or fitted to recover its ordering.",
-      "prior_score": 7,
+      "change_reason": "The two papers distinguish changes to training from changes to a prompt. N14 asks how access to a definition changes proof structure and later discoveries.",
+      "prior_score": 5.5,
       "components": {
         "departure": 2,
         "consequence": 2
@@ -3449,10 +3466,10 @@
       "score": 4.4,
       "baseline": "Decision-theoretic threshold selection and cost-sensitive model evaluation.",
       "why": "Eliciting error costs before comparing classifiers applies a familiar decision principle to evaluation practice. Two models can reverse order when their errors are weighted by the actual decision costs rather than a generic summary metric.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -3483,10 +3500,10 @@
       "score": 4.4,
       "baseline": "Single-example instruction induction and verified synthetic training data.",
       "why": "It applies familiar rule extraction and self-distillation to one mathematical demonstration. Regenerating the source proof can be separated from transferring its rule to independent problems.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -3517,10 +3534,10 @@
       "score": 4.4,
       "baseline": "Prompt distillation, demonstration selection, and parameter fine-tuning.",
       "why": "Uses a compact prefix to imitate a fine-tuned model in a familiar distillation setting. Testing the same prefix on another base family distinguishes portable task information from model-specific adaptation.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -3551,10 +3568,10 @@
       "score": 4.4,
       "baseline": "Token uncertainty and entropy used to locate difficult reasoning steps or branches.",
       "why": "Examining the time course around errors applies a familiar uncertainty signal to a more specific event. Matched errors and legitimate branches can distinguish an error-specific trajectory from generic branching uncertainty.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -3585,10 +3602,53 @@
       "score": 4.4,
       "baseline": "Task switching, fixation relief and inference-time search.",
       "why": "It transfers complementary-task interruptions to stalled model reasoning. Matched compute separates useful interruption content from simply spending more search time.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
+        "scenarios": 3
+      }
+    },
+    {
+      "id": "B016",
+      "idea_id": "B016",
+      "title": "Does the reputation of a hard problem inhibit a model?",
+      "assessment_version": "2026-11-30-v2",
+      "assessment_date": "2026-12-01",
+      "evaluator": "AI rubric reassessment",
+      "source_fingerprint": "6abc36a94119dee74ff454512d3a0edd2fa78f1d3677abcb619826759b45dd91",
+      "source_excerpt": "Does knowing that a problem is famous and hard change how hard a model tries? The story of Dantzig mistaking unsolved problems for homework made me wonder whether telling a model less about a problem’s reputation might give it a similar advantage. Could we hide that information, or selectively unlearn it, without remov",
+      "source_location": "Section 2; B016",
+      "source_url": "https://github.com/sunayjoshi/sunayjoshi.github.io/blob/eef13ac74b7d11f70289a099b08df8b98b6bd39e/ideas/ideas.json",
+      "evidence_status": "targeted_external_check",
+      "component_reasons": {
+        "departure": "Varying a reputation label applies a familiar framing experiment to mathematical problem solving. Holding the problem and token budget fixed isolates that label.",
+        "consequence": "Identical problems may become less solvable when a model is told they are historically difficult."
+      },
+      "missing_evidence": "Randomized framing effects, contamination controls, and a measure separating persistence from competence are missing.",
+      "sources": [
+        {
+          "label": "D’Ambrosio et al., The Value of Not Knowing: How Fresh Eyes through Naive LLMs Fuel Creativity",
+          "url": "https://arxiv.org/abs/2611.11725",
+          "checked_at": "2026-12-01",
+          "checked_level": "Experimental setup, results and limitations",
+          "supports": "In three of four 7B domains, inducing topic-specific forgetting produced seeds an LLM judge rated more novel than seeds from the same-size baseline, even when the baseline was prompted to act unfamiliar with the topic.",
+          "does_not_establish": "Would withholding only a math problem’s reputation change persistence or accuracy while preserving the model’s knowledge of the mathematics?"
+        }
+      ],
+      "change_reason": "Departure fell from 2 to 1. Randomizing a problem’s reputation uses a familiar framing intervention in a specific setting. The prediction about persistence on identical problems still merits 2 for consequence.",
+      "prior_score": 5.5,
+      "components": {
+        "departure": 1,
+        "consequence": 2
+      },
+      "score": 4.4,
+      "baseline": "Prompt framing and difficulty-label effects on model performance.",
+      "why": "Varying a reputation label applies a familiar framing experiment to mathematical problem solving. Holding the problem and token budget fixed isolates that label. Identical problems may become less solvable when a model is told they are historically difficult.",
+      "rank": 99,
+      "weight_sensitivity": {
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -3619,10 +3679,10 @@
       "score": 4.4,
       "baseline": "Ensembles, complementary error coverage, and selective escalation to human review.",
       "why": "Reward models optimized to catch human misses specialize familiar complementarity ideas to reasoning oversight. Joint human-model error patterns can change which cases should be escalated even when standalone accuracy is unchanged.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -3653,10 +3713,10 @@
       "score": 4.4,
       "baseline": "Adaptive retrieval and context compression.",
       "why": "Source revelation and pruning are familiar context-control methods. Charging for interaction as well as tokens can reverse which strategy appears cheaper.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -3687,10 +3747,10 @@
       "score": 4.4,
       "baseline": "Progressive summarization and successive-refinement source coding.",
       "why": "Nested summaries apply a familiar progressive-refinement structure to reader-selected news detail. The nesting requirement tests whether added detail preserves earlier claims while improving relevance.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -3721,10 +3781,10 @@
       "score": 4.4,
       "baseline": "Sequence-ordering exercises and synthetic curricula for small language models.",
       "why": "Ordering proof blocks transfers a familiar instructional task to a mathematical post-training curriculum. Fresh proof generation after matched training can test whether ordering teaches reasoning beyond surface sequencing.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -3755,10 +3815,10 @@
       "score": 4.4,
       "baseline": "Search with backtracking, roll-outs and learned restart policies.",
       "why": "Learning where to restart a failed proof transfers a familiar search-control decision to generated reasoning. Holding budget fixed separates better restart placement from likelihood or diversity improvements in decoding.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -3789,9 +3849,9 @@
       "score": 4.4,
       "baseline": "Sequential Monte Carlo and interacting-particle inference.",
       "why": "Private beliefs and repulsive reasoning particles combine familiar modeling ideas. The anticipated benefit is broader exploration without a specified discriminating result.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
+        "min_rank": 99,
         "max_rank": 198,
         "scenarios": 3
       }
@@ -3823,10 +3883,10 @@
       "score": 4.4,
       "baseline": "Submodular information gain and greedy experimental design.",
       "why": "It asks when information-greedy selection also controls downstream decision loss. A tool call can gain information without improving the eventual action.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -3857,10 +3917,10 @@
       "score": 4.4,
       "baseline": "Adaptive submodularity and information-gain selection in active learning.",
       "why": "The proposal applies conditional diminishing returns to noisy information-gathering calls. It distinguishes guarantees that survive observed outcomes from guarantees holding only on average.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -3891,10 +3951,10 @@
       "score": 4.4,
       "baseline": "Submodular optimization and Lovasz-extension relaxations.",
       "why": "The proposal checks whether information objectives satisfy the structure required by a familiar convex relaxation. Subtracting information gain can reverse the needed curvature, invalidating an apparently natural relaxation.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -3925,10 +3985,10 @@
       "score": 4.4,
       "baseline": "Convex relaxations for sensor allocation and Gaussian experimental design.",
       "why": "Applies an information-decay surrogate to a discrete computation-allocation problem. Checking true risk after rounding separates a convenient optimization objective from a valid performance guarantee.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -3959,10 +4019,10 @@
       "score": 4.4,
       "baseline": "Spectral-gap optimization and semidefinite relaxations for network design.",
       "why": "Using a spectral SDP as a surrogate for an agent communication graph transfers an established method. Directed adaptive information can make two spectrally similar graphs perform differently, yielding a concrete validity test for the surrogate.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -3993,10 +4053,10 @@
       "score": 4.4,
       "baseline": "Differentiable architecture search for agent graphs.",
       "why": "Continuous gates on ordered DAGs adapt an established search mechanism. A relaxed graph can look cheap while its executable rounded graph loses the advantage.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -4027,10 +4087,10 @@
       "score": 4.4,
       "baseline": "Graph-limit approximations for large network optimization.",
       "why": "Extends an ordered graphon approximation to sparse graphs with rescaled costs. Local dense patches can defeat a global sparse limit, motivating separate control of costs and risk.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -4061,10 +4121,10 @@
       "score": 4.4,
       "baseline": "Series-parallel system reliability and payoff-weighted architecture comparisons.",
       "why": "Comparing one long high-payoff chain with several shorter alternatives specializes standard reliability calculations. A single crossing identifies a precise reliability threshold at which the favored architecture reverses.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -4095,10 +4155,10 @@
       "score": 4.4,
       "baseline": "Budget-constrained stochastic routing and cascades.",
       "why": "The written proposal refines an established routing setup by separating early routing from paid weak-response cascades. Calibration mixes input-dependent routing rules to meet a bumped risk budget despite nonmonotone empirical loss; equal deployment cost remains a separate comparison.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -4129,10 +4189,10 @@
       "score": 4.4,
       "baseline": "Human-AI complementarity and combining dependent uncertainty sets.",
       "why": "Comparing merges with switching at equal coverage applies familiar complementarity to set-valued predictions. A constrained coverage-and-harm frontier could reveal when merging helps even though neither standalone set dominates.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -4163,10 +4223,10 @@
       "score": 4.4,
       "baseline": "Group-sequential testing and anytime-valid evidence.",
       "why": "Restricting admissible stopping rules is a familiar design choice applied explicitly to evidence optimization. A procedure can gain power by exploiting permitted interim looks without promising validity at every arbitrary stopping time.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -4197,10 +4257,10 @@
       "score": 4.4,
       "baseline": "Symbolic estimator search and analytic risk comparisons.",
       "why": "Uses automated search to propose estimators for a classical normal-means problem. Finite-grid success can fail globally, making analytic dominance a separate required output.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -4231,10 +4291,10 @@
       "score": 4.4,
       "baseline": "Group-invariant learning and random-design models for data augmentation.",
       "why": "Treating sampled transformations separately from a closed subgroup sharpens a familiar augmentation setting. Incomplete transformations and subgroup augmentation can induce different design laws and hence different risk.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -4265,10 +4325,10 @@
       "score": 4.4,
       "baseline": "Outer spectral-edge formulas, general polynomial spectral recipes and matrix-Dyson gap criteria.",
       "why": "The deterministic term and internal-gap questions extend existing spectral calculations within related representations. Stable real solutions could provide a computable test for internal gaps beyond the two outer edges.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -4299,10 +4359,10 @@
       "score": 4.4,
       "baseline": "Conformal time-series prediction under missingness and shift.",
       "why": "It combines familiar robustness requirements for multichannel sequences. Joint-vector, mask-conditional and long-run coverage can disagree.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -4333,10 +4393,10 @@
       "score": 4.4,
       "baseline": "Null-calibrated p-values and model-generated confidence judgments.",
       "why": "Asks whether a zero-shot statistical report can be tied to an explicitly specified null. A plausible numeric answer is insufficient unless its sampling behavior is superuniform under that null.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -4367,10 +4427,10 @@
       "score": 4.4,
       "baseline": "Source separation, nonnegative matrix factorization and structured signal decomposition.",
       "why": "Asking which structural condition identifies natural sources reframes a familiar decomposition problem. The equal-split degeneracy shows that a smoothness or norm objective can prefer decompositions with no source meaning.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -4401,10 +4461,10 @@
       "score": 4.4,
       "baseline": "Differentially private causal estimation and subgroup lower bounds.",
       "why": "Specializes privacy difficulty to rare-subgroup causal targets. Separating ordinary small-sample difficulty from the extra privacy penalty yields a discriminating lower-bound question.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -4435,10 +4495,10 @@
       "score": 4.4,
       "baseline": "Synthetic compositional curricula and held-out program-combination tests.",
       "why": "Minimizing a curriculum while preserving composition adds a focused optimization target to a familiar training setup. Matched primitive skill permits a test of composition gains that cannot be explained solely by better atomic-task learning.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -4469,10 +4529,10 @@
       "score": 4.4,
       "baseline": "Synthetic-data packing and shared-context training.",
       "why": "It groups examples by hidden program within a familiar packing strategy. Fixed tokens and masks separate shared structure from additional attention exposure.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -4503,10 +4563,10 @@
       "score": 4.4,
       "baseline": "Optimal-transport projection onto constrained distributions.",
       "why": "Separates estimating the desired constrained target from approximating its sampler. The two errors can imply different remedies even when generated outputs satisfy the same visible constraint.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -4537,10 +4597,10 @@
       "score": 4.4,
       "baseline": "Learned proximal operators and implicit numerical integration.",
       "why": "Approximation error in a learned step extends familiar inexact-proximal analysis to a learned implementation of the original dynamics. A locally accurate learned update can still produce unstable long-run dynamics, motivating a trajectory-level test.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -4571,10 +4631,10 @@
       "score": 4.4,
       "baseline": "Feature-wise attention and ordinary multi-head attention.",
       "why": "Channel-specific token weights adapt an existing attention design rather than introducing a new representation. The useful test is whether explicit channel readouts improve the cost-quality frontier over ordinary heads.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -4605,10 +4665,10 @@
       "score": 4.4,
       "baseline": "Embedding coordinate truncation, Matryoshka representations and vector quantization.",
       "why": "Putting dropped and rounded coordinates under one storage constraint organizes familiar compression choices. A common retrieval-margin analysis can distinguish dimension loss from precision loss rather than treating compression as one budget.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -4639,10 +4699,10 @@
       "score": 4.4,
       "baseline": "Representation probing and activation steering of model concepts.",
       "why": "Comparing readability, steerability, and interference applies existing interventions to a specific representation geometry. A concept may be readable before it is reliably steerable, and a successful intervention may disturb a second concept.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -4651,21 +4711,30 @@
       "idea_id": "B133",
       "title": "Interpreting new mathematical intuitions",
       "assessment_version": "2026-11-30-v2",
-      "assessment_date": "2026-11-30",
-      "evaluator": "AI rubric review, with a separate consistency check; no independent human validation",
+      "assessment_date": "2026-12-01",
+      "evaluator": "AI rubric reassessment",
       "source_fingerprint": "e34c7ab52cc9eaf0df300c7b4bbc83c6846cc658c85238970634d8dc7d468e59",
       "source_excerpt": "If a model develops a kind of mathematical intuition that humans don’t have, could mechanistic interpretability help us recognize it? I wonder whether some intuitions might be as hard to translate as trying to show someone what four dimensions look like.\n\nRelated work. Davies et al. used learned patterns to help mathem",
       "source_location": "Section 5; B133",
       "source_url": "https://github.com/sunayjoshi/sunayjoshi.github.io/blob/eef13ac74b7d11f70289a099b08df8b98b6bd39e/ideas/ideas.json",
-      "evidence_status": "source_and_assessor_judgment",
+      "evidence_status": "targeted_external_check",
       "component_reasons": {
         "departure": "It connects an unfamiliar learned mechanism to a human-usable intuition.",
         "consequence": "The anticipated payoff is a conjecture without a concrete unexpected prediction."
       },
       "missing_evidence": "No extracted mechanism, conjecture or successful interpretation is supplied.",
-      "sources": [],
-      "change_reason": "Versioned reassessment: replaces the earlier holistic originality score with explicit departure and consequence judgments. The old total was not decomposed or fitted to recover its ordering.",
-      "prior_score": 7,
+      "sources": [
+        {
+          "label": "Meng et al., Studying the Effects of Task Diversity Using Small Mathematical Worlds",
+          "url": "https://arxiv.org/abs/2610.13750",
+          "checked_at": "2026-12-01",
+          "checked_level": "Experimental setup, probing results and successor ablations",
+          "supports": "A linear probe recovered some permutation properties that the Transformer had never been trained to predict. One could take a property with a strong probe and ask what mathematical relation the model uses to encode it.",
+          "does_not_establish": "Whether the mechanism can be explained to a mathematician or suggests a new conjecture."
+        }
+      ],
+      "change_reason": "The study gives a candidate setting for looking for an unfamiliar mechanism. The proposed contribution remains a mathematical insight a person can use.",
+      "prior_score": 4.4,
       "components": {
         "departure": 2,
         "consequence": 1
@@ -4673,9 +4742,9 @@
       "score": 4.4,
       "baseline": "Mechanistic interpretation and automated mathematical conjecture discovery.",
       "why": "It connects an unfamiliar learned mechanism to a human-usable intuition. The anticipated payoff is a conjecture without a concrete unexpected prediction.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
+        "min_rank": 99,
         "max_rank": 198,
         "scenarios": 3
       }
@@ -4707,10 +4776,10 @@
       "score": 4.4,
       "baseline": "Quantile transition models and continuum approximations of heterogeneous populations.",
       "why": "Replacing consumer bins with a continuum is a familiar limiting construction. The transition may fail to close on rank alone, exposing a specific limit on what the continuum state can predict.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -4741,10 +4810,10 @@
       "score": 4.4,
       "baseline": "Searching for quasi-experimental discontinuities and validating assignment mechanisms.",
       "why": "Automating the search for effective randomization extends a familiar causal-design workflow. A promising predictive split may fail as a causal design, so independent assignment evidence and search-aware inference become decisive.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -4775,10 +4844,10 @@
       "score": 4.4,
       "baseline": "Evidence-based macroeconomic forecasting, historical analogies and multi-agent debate.",
       "why": "Combining contemporaneous evidence with structured critique applies familiar forecasting practices to agents. Separating analogy quality from forecast accuracy prevents persuasive historical parallels from counting as validated predictions.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -4809,10 +4878,10 @@
       "score": 4.4,
       "baseline": "Collaboration recommendation from individual records and network similarity.",
       "why": "Predicts pair complementarity rather than simply the strength of either researcher. Pre-collaboration and author-disjoint evaluation can distinguish complementarity signals from reputation or identity leakage.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -4843,10 +4912,10 @@
       "score": 4.4,
       "baseline": "Winner's curse, measurement error, and regression discontinuity around selection cutoffs.",
       "why": "It uses a familiar identification distinction to separate winning effects from selection-induced estimation bias. A cutoff design can identify the causal consequence of winning while failing to identify how much the selected value estimate was overstated.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -4877,10 +4946,10 @@
       "score": 4.4,
       "baseline": "Delivery scheduling, incentive design, and occupational-risk analysis.",
       "why": "Adds physical risk to a familiar platform timing-and-pay tradeoff. Exogenous deadline or payment changes could separate incentive-induced risk from worker selection.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -4911,10 +4980,10 @@
       "score": 4.4,
       "baseline": "Behavioral experiments separating local learning from generalized arousal or avoidance.",
       "why": "The fruit-fly anecdote supplies a particular setting for a familiar learning-versus-state distinction. Comparing disturbed and untouched bowls can distinguish location-specific memory from a broader defensive state.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -4945,10 +5014,10 @@
       "score": 4.4,
       "baseline": "Collective animal behavior, social cues and individual spatial memory.",
       "why": "It applies controlled cue separation to a collective return-after-disturbance example. Returning to the same place can arise from social imitation even without individual memory.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -4979,10 +5048,10 @@
       "score": 4.4,
       "baseline": "Inverse planning and comparative-cognition tasks with latent goals and constraints.",
       "why": "Inferring goals before interpreting animal performance applies a familiar inverse-planning idea to an intelligence measure. A slower path can reflect a different goal or constraint rather than lower intelligence, suggesting targeted interventions.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -5013,10 +5082,10 @@
       "score": 4.4,
       "baseline": "Feature-binding errors and temporal interference in attention experiments.",
       "why": "Applies competing cognitive explanations to confusion between sequential traffic-light signals. Separate color and source reports across delays can distinguish binding errors from forgetting.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -5047,10 +5116,10 @@
       "score": 4.4,
       "baseline": "Social learning and longitudinal studies of caregiving roles.",
       "why": "It tests whether a caregiving role transfers to behavior outside that relationship. More patient actions can reflect more opportunities rather than greater patience per opportunity.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -5081,10 +5150,10 @@
       "score": 4.4,
       "baseline": "Evaluator priming and imagined-observer effects in self-regulation.",
       "why": "Spontaneous imagined evaluation extends a familiar priming mechanism to uncued episodes of anger. Measuring the imagined observer may itself induce the event, so behavior must distinguish spontaneous regulation from prompted regulation.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -5115,10 +5184,10 @@
       "score": 4.4,
       "baseline": "Personalized recommendation and prediction-powered calibration with human labels.",
       "why": "Synthetic copies of a reader apply familiar personalization and calibration to poetry taste. Many synthetic ratings can share one bias, so extra draws need not replace a small set of real held-out judgments.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -5149,10 +5218,10 @@
       "score": 4.4,
       "baseline": "Repeated-game cooperation, collusion analysis, and correlated-error diagnostics.",
       "why": "Applies established mechanism distinctions to interacting AI traders. Identical actions may reflect shared errors rather than collusion, so communication restrictions need not identify or fix the cause.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -5183,10 +5252,10 @@
       "score": 4.4,
       "baseline": "Constitutional rules, selective prediction and abstention.",
       "why": "It compares explicit-rule-only behavior with inductive safety principles. Lower risk may arise from refusing more tasks rather than a better safety rule, so coverage must be matched.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -5217,10 +5286,10 @@
       "score": 4.4,
       "baseline": "Decoy-query privacy and sequence-level identity inference.",
       "why": "Coherent branching histories extend decoy activity from single queries to linked trajectories. Individually plausible decoys can still expose the real path through cross-time or cross-person inconsistency.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -5251,10 +5320,10 @@
       "score": 4.4,
       "baseline": "Location inference and linkage attacks across public datasets.",
       "why": "Combines images and trajectories to audit linked rather than isolated disclosures. Individually weak sources may jointly identify location, making broken cross-source links a distinct defense target.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -5285,10 +5354,10 @@
       "score": 4.4,
       "baseline": "Anatomically conditioned synthesis and patchwise or progressive image generation.",
       "why": "Regionwise generation applies familiar structured synthesis to MRI anatomy. Better downstream segmentation need not imply anatomically consistent joins, giving a distinct evaluation failure to test.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -5319,10 +5388,10 @@
       "score": 4.4,
       "baseline": "Spatial transcriptomic alignment using partially shared genes.",
       "why": "Focuses established alignment methods on identifiable scientific conclusions with limited anchors. Two equally compatible alignments can support different biological conclusions despite similar fit.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -5353,10 +5422,10 @@
       "score": 4.4,
       "baseline": "Caption-to-graphics programs and semantic constraint checking.",
       "why": "Checking caption-derived relations adds a familiar verification stage to executable diagram generation. Compilation and visual plausibility can coexist with reversed arrows or misplaced labels, so relation accuracy requires a separate test.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -5387,10 +5456,10 @@
       "score": 4.4,
       "baseline": "Mechanistic biological simulation and endpoint perturbation prediction.",
       "why": "Asks whether fitted endpoint predictions identify the internal mechanism of a biological twin. Models agreeing on observed endpoints can disagree on intervention trajectories, creating a distinct validation target.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -5421,10 +5490,10 @@
       "score": 4.4,
       "baseline": "Civic issue reporting, duplicate resolution, and inspection under biased complaint data.",
       "why": "Combining hazard reporting with responsibility and follow-through extends familiar municipal workflow tools. A neighborhood with few reports may need more independent inspection rather than less attention, because reports are not hazards themselves.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -5455,10 +5524,10 @@
       "score": 4.4,
       "baseline": "Low-resource language adaptation and grammar-assisted translation.",
       "why": "Separates grammar knowledge from practical production in endangered-language support. Better grammar-test performance need not transfer to speaker-judged communication or translation.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -5489,10 +5558,10 @@
       "score": 4.4,
       "baseline": "Contextual tutoring and expandable mathematical explanations.",
       "why": "It applies targeted help to the exact proof step where understanding fails. Immediate comprehension or user preference can diverge from later unaided transfer.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -5523,10 +5592,10 @@
       "score": 4.4,
       "baseline": "Open-problem collections, research benchmarks, and reproducibility artifacts.",
       "why": "Treats an executable formulation and its interpretation as a separately credited research output. Solver attempts can expose a mismatch between the stated problem and the intended phenomenon.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -5557,10 +5626,10 @@
       "score": 4.4,
       "baseline": "Personalized assistants and sycophancy evaluation.",
       "why": "It separates remembered explanation preferences from remembered user beliefs. Personalization can improve comprehension while corrupting facts when the user states a false belief.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -5591,10 +5660,10 @@
       "score": 4.4,
       "baseline": "Personalized paper ranking and practitioner-oriented research summaries.",
       "why": "Explaining relevance in the reader terminology extends standard personalized recommendation. Holding rankings fixed can test whether explanations improve recognition of an actual work decision rather than satisfaction alone.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -5625,10 +5694,10 @@
       "score": 4.4,
       "baseline": "Natural-language proof checking, process supervision, and formal verification.",
       "why": "Targets paired valid and invalid implications while retaining natural-language proof structure. A verifier must localize the broken step despite an unchanged final conclusion, separating checking from answer recognition.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -5659,10 +5728,10 @@
       "score": 4.4,
       "baseline": "Adaptive preference elicitation and controlled musical stimulus experiments.",
       "why": "It combines stem-level interventions with active comparisons of one listener feature. A stated preference for one feature can fail under isolated changes if correlated musical properties drive liking.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -5693,10 +5762,10 @@
       "score": 4.4,
       "baseline": "Hypothesis testing taught through everyday observations and imperfect detection.",
       "why": "Treating later card use as a test gives a familiar inference a new everyday framing. Waiting can have low power even when a positive observation is informative, because detection depends on another person acting.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -5727,10 +5796,10 @@
       "score": 4.4,
       "baseline": "Research-incentive studies and selection-versus-treatment effects.",
       "why": "It applies a familiar causal distinction to institutional support for intellectual exploration. An institution can appear to cause adventurous research by attracting adventurous researchers.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -5761,10 +5830,10 @@
       "score": 4.4,
       "baseline": "Incubation, complementary-task switching, and analogical prompting for stalled problem solving.",
       "why": "The proposal transfers a familiar task-switching mechanism to stalled model reasoning; its scope overlaps the complementary-task experiment in B014. A matched-budget comparison can test whether complementary task content helps more than continuation or restart, rather than merely adding computation.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -5795,10 +5864,10 @@
       "score": 4.4,
       "baseline": "Desktop resource monitoring, performance profiling, and causal diagnosis.",
       "why": "Connects resource anomalies to the latency of a specific user action. A conspicuous resource consumer may not cause the slowdown; an intervention tests the explanatory claim.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -5829,10 +5898,10 @@
       "score": 4.4,
       "baseline": "Personalized caffeine scheduling and alertness-sleep models.",
       "why": "It adapts an established scheduling approach to an individual objective. Bad sleep can both cause caffeine use and follow it, confounding simple diary-based recommendations.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -5863,10 +5932,10 @@
       "score": 4.4,
       "baseline": "Reusable extraction programs, program synthesis, and model cascades.",
       "why": "Replacing repeated calls with code uses familiar compilation and synthesis mechanisms, with explicit attention to the task specification. Faithfully copying a model's repeated answers can preserve systematic mistakes, while an independent specification can favor a different program.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -5897,10 +5966,10 @@
       "score": 4.4,
       "baseline": "Hazard inspection and conditional verification under uncertain perception.",
       "why": "It applies the familiar discovery-versus-verification distinction to household scene assessment. A scene can pass every specified check while containing an unlisted hazard.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -5931,10 +6000,10 @@
       "score": 4.4,
       "baseline": "Tutoring evaluations contrasting assisted performance with delayed unaided transfer.",
       "why": "The proposal applies an established learning-versus-performance distinction to proof assistance. Correct assisted proofs can coexist with worse later independent transfer, which a per-output correctness test cannot detect.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -5965,10 +6034,10 @@
       "score": 4.4,
       "baseline": "Intervening on reasoning traces to distinguish wording dependence from causal reasoning.",
       "why": "Targeting unfamiliar expressions specializes familiar chain-of-thought intervention methods. Failure of every attempted paraphrase cannot distinguish a useful new concept from a poor translation; matched familiar edits provide a discriminating control.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -5999,10 +6068,10 @@
       "score": 4.4,
       "baseline": "Synthetic-label debiasing, conformal prediction and sampling-budget allocation.",
       "why": "It applies resource allocation to trusted pairs and synthetic draws for local coverage. Additional synthetic labels can fail to improve local efficiency if generator error cannot be estimated cheaply.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -6033,10 +6102,10 @@
       "score": 4.4,
       "baseline": "BH dependence counterexamples, one-factor bounds and dependence-robust e-BH.",
       "why": "The two-block study refines known dependence analysis rather than changing the multiple-testing framework. A fixed correlation structure can quantify actual inflation alongside the power price of dependence protection.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -6067,10 +6136,10 @@
       "score": 4.4,
       "baseline": "Model stitching and low-rank representation translation.",
       "why": "It studies translator-capacity curves in a tractable random-feature setting. A low-capacity map can preserve task performance while losing much hidden-state reconstruction detail.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -6101,10 +6170,10 @@
       "score": 4.4,
       "baseline": "Interleaved hidden reasoning and think-then-answer generation.",
       "why": "The irreversible visible commitment specializes an existing interleaving mechanism. At fixed reasoning budget, an early visible error may be reinforced rather than repaired by later thought.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -6135,10 +6204,10 @@
       "score": 4.4,
       "baseline": "Decision-focused memory management and fixed-budget cache eviction.",
       "why": "It applies downstream decision loss to irreversible episodic deletion rather than retrieval frequency alone. An episode that initially appears unimportant can become valuable after a delayed cue, exposing a failure of recency-only retention.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -6169,10 +6238,10 @@
       "score": 4.4,
       "baseline": "Text-conditioned image restoration.",
       "why": "Varies the reliability of accompanying text while holding degraded image evidence fixed. Conflicting words can reveal a reliability boundary between recovered and invented features.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -6203,10 +6272,10 @@
       "score": 4.4,
       "baseline": "Portfolio-manager incentives, tournament effects and benchmark-based dismissal.",
       "why": "Comparing dismissal rules at fixed compensation specializes familiar agency and relative-performance incentives. Adaptive risk-taking or learning may reverse the fund preference between an external benchmark and internal rankings.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -6237,10 +6306,10 @@
       "score": 4.4,
       "baseline": "Revealed-preference tests and behavioral models of effort choices.",
       "why": "Applies a restricted utility-style checking model to language-model behavior. Held-out cost and audit manipulations can reject a post-hoc utility explanation, but cannot directly identify subjective beliefs.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -6271,10 +6340,10 @@
       "score": 4.4,
       "baseline": "Evidence-based investment research, claim tracking and narrative-economics analysis.",
       "why": "Decomposing dated narratives into evidence, mechanisms and predictions applies established research discipline with AI assistance. Truth and market influence can diverge, requiring separate outcomes rather than treating price movement as validation.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -6305,10 +6374,10 @@
       "score": 4.4,
       "baseline": "Repeated-game trust, collusion definitions, and correlated failure analysis.",
       "why": "Applies explicit authorization and counterpart uncertainty to AI interaction. Cooperation value depends on breach risk and checking cost; shared failures alone do not establish coordinated deviation.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -6339,10 +6408,10 @@
       "score": 4.4,
       "baseline": "Oversight systems with separate observation, reporting and intervention channels.",
       "why": "It applies a standard capability-and-authority decomposition to AI monitors. A monitor may detect and truthfully report a violation yet lack the power to prevent it.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -6373,10 +6442,10 @@
       "score": 4.4,
       "baseline": "Solver-auditor incentive games and coalition-proof monitoring.",
       "why": "Adding a specified coalition and enforceable resolution extends familiar audit incentive analysis. Deterring misconduct can remove the incentive to audit, and an equilibrium need not be reached during learning.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -6407,10 +6476,10 @@
       "score": 4.4,
       "baseline": "Two-player reductions of multiagent games under information and coalition constraints.",
       "why": "Demanding preservation of monitoring information specializes a familiar requirement for a valid game reduction. A payoff-preserving reduction can still change what a coalition knows and therefore change a safety conclusion.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -6441,10 +6510,10 @@
       "score": 4.4,
       "baseline": "Sparse-signal detection and watermark-fragment localization.",
       "why": "It transfers dependence-aware evidence aggregation to mixed-source watermarked fragments. Several individually weak fragments may jointly support detection when scans for strong fragments fail.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -6475,10 +6544,10 @@
       "score": 4.4,
       "baseline": "Training-mixture tuning, curriculum order and within-example concept co-occurrence.",
       "why": "The proposal separates familiar training-data choices in the setting of durable safety. Equal proportions can yield different retention if ordering or within-example co-occurrence matters, giving distinct controlled comparisons.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -6509,10 +6578,10 @@
       "score": 4.4,
       "baseline": "Machine unlearning, behavioral suppression and recovery after training.",
       "why": "It connects unexpected narrow-training transfer to a familiar erase-versus-suppress distinction. A behavior absent after intervention can return under further training, weakening a claim of durable removal.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -6543,10 +6612,10 @@
       "score": 4.4,
       "baseline": "Behavioral incentive-response models and audit-deterrence experiments.",
       "why": "A familiar gain-versus-expected-penalty model is applied to model misreporting behavior. Held-out reward and detection combinations can test the choice rule while comprehension checks distinguish mistaken beliefs from preferences.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -6577,10 +6646,10 @@
       "score": 4.4,
       "baseline": "Hybrid symbolic and learned reward design.",
       "why": "It branches a familiar hybrid reward construction by harmful versus benign prompts. Attacker and defender objectives need not be globally zero-sum when benign helpfulness is included.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -6611,10 +6680,10 @@
       "score": 4.4,
       "baseline": "Interactive science explainers and dependency maps of everyday technology.",
       "why": "The guide personalizes familiar technology-to-science explanations around one person's day. A tally of recurring scientific dependencies could reveal where a user's guesses about foundational contributions are wrong.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -6653,10 +6722,10 @@
       "score": 4.4,
       "baseline": "Citation-context analysis and research-impact mapping.",
       "why": "Anchors backward technical-dependency tracing in company reports and preserves evidence for each link. Reported technical dependence can differ from citation counts without establishing causal impact.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -6695,10 +6764,10 @@
       "score": 4.4,
       "baseline": "Specification uncertainty and the difference between formal verification and satisfaction of human intent.",
       "why": "Separating intrinsic ambiguity from translation error sharpens a familiar specification problem. Even a perfect translation can leave conflicting reasonable acceptance criteria, limiting what a verification statement certifies before one is chosen.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -6729,10 +6798,10 @@
       "score": 4.4,
       "baseline": "Behavioral decision experiments comparing beliefs and choices.",
       "why": "It applies matched framing experiments to humans and AI within a broader social-science agenda. With odds fixed, framing can change beliefs, choices conditional on beliefs, or both.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -6763,10 +6832,10 @@
       "score": 4.4,
       "baseline": "Topological autoencoding obstructions, manifold embeddings and multi-chart representations.",
       "why": "The width sweep applies familiar chart-versus-embedding distinctions to hidden layers. Good reconstruction at wider width need not mean a single coordinate chart exists, while narrow codes may identify distant points.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -6797,10 +6866,10 @@
       "score": 4.4,
       "baseline": "Neural arithmetic generalization and feature-assisted primality classification.",
       "why": "Tests limited-divisor features on larger composites specifically chosen to evade the supplied sieve. Strong ordinary classification can coexist with failure outside the supplied divisibility information.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -6831,10 +6900,10 @@
       "score": 4.4,
       "baseline": "Expert-guided failure discovery and targeted training-data curation.",
       "why": "Uses a mathematician’s diagnosis to choose examples around a recurring conceptual error. Independent new problems test whether diagnosis repairs a transferable concept rather than the observed examples.",
-      "rank": 100,
+      "rank": 99,
       "weight_sensitivity": {
-        "min_rank": 100,
-        "max_rank": 102,
+        "min_rank": 99,
+        "max_rank": 101,
         "scenarios": 3
       }
     },
@@ -11061,22 +11130,31 @@
       "idea_id": "B015",
       "title": "Selective amnesia and efficient test-time search",
       "assessment_version": "2026-11-30-v2",
-      "assessment_date": "2026-11-30",
-      "evaluator": "AI rubric review, with a separate consistency check; no independent human validation",
+      "assessment_date": "2026-12-01",
+      "evaluator": "AI rubric reassessment",
       "source_fingerprint": "a50221041f4734d4b05fdada3df7c59733ba988f70661d0a325608e67192dd25",
       "source_excerpt": "Once an autoregressive model has tried the same approach five times, every attempt is still in its context. Sometimes when I’m stuck I wish I could forget how I approached a problem and look at it as a beginner. Could a model learn to mask off selected blocks of old tokens? I discussed the idea with Surbhi. The goal wo",
       "source_location": "Section 2; B015 within M003",
       "source_url": "https://github.com/sunayjoshi/sunayjoshi.github.io/blob/eef13ac74b7d11f70289a099b08df8b98b6bd39e/ideas/ideas.json",
-      "evidence_status": "source_and_assessor_judgment",
+      "evidence_status": "targeted_external_check",
       "component_reasons": {
         "demand": "Repeated failed reasoning consumes compute and can contaminate subsequent attempts.",
         "product": "Controlled wrong turns and fixed-budget continuations provide a direct test using accessible model tooling.",
         "edge": "State-sensitive forgetting offers a distinctive control beyond text-only summarization, with durability unproven."
       },
       "missing_evidence": "Measured gains across models, access to required states and operational savings are unknown.",
-      "sources": [],
-      "change_reason": "Unchanged components; reviewed against the fixed rubric.",
-      "prior_score": 65,
+      "sources": [
+        {
+          "label": "D’Ambrosio et al., The Value of Not Knowing: How Fresh Eyes through Naive LLMs Fuel Creativity",
+          "url": "https://arxiv.org/abs/2611.11725",
+          "checked_at": "2026-12-01",
+          "checked_level": "Experimental setup, results and limitations",
+          "supports": "Filtering one topic from 1B pretraining, or inducing forgetting in a 7B model, sometimes produced ideas an LLM judge rated more novel. This gives a comparison for the intuition that forgetting can loosen fixation.",
+          "does_not_establish": "Does masking a failed attempt at inference help a model find a correct solution sooner at the same compute budget? The study changed training and scored invention proposals."
+        }
+      ],
+      "change_reason": "The paper supplies a comparison for selective forgetting. Testing recovery after a verified wrong turn still requires an equal-budget continuation experiment.",
+      "prior_score": 65.0,
       "demand": 7,
       "product": 7,
       "edge": 5,
@@ -15463,21 +15541,30 @@
       "idea_id": "B206",
       "title": "Helping researchers move between fields, and bringing problems to new solvers",
       "assessment_version": "2026-11-30-v2",
-      "assessment_date": "2026-11-30",
-      "evaluator": "AI rubric review, with a separate consistency check; no independent human validation",
+      "assessment_date": "2026-12-01",
+      "evaluator": "AI rubric reassessment",
       "source_fingerprint": "586903ad9f26fcb3099d34f8e7938ed5cb243946ee104d7bc6513f66ec954235",
       "source_excerpt": "What will mathematicians do if AI displaces some of the work they trained for? I imagine people in materials science, hardware design, or computational biology helping build a path into their field for a particular mathematician. What carries over? Perhaps the willingness, sometimes even the enjoyment, of following a d",
       "source_location": "Section 10; B206",
       "source_url": "https://github.com/sunayjoshi/sunayjoshi.github.io/blob/eef13ac74b7d11f70289a099b08df8b98b6bd39e/ideas/ideas.json",
-      "evidence_status": "source_and_assessor_judgment",
+      "evidence_status": "targeted_external_check",
       "component_reasons": {
         "demand": "The buyer is plausible, but repeated purchasing and the value of each transition are uncertain.",
         "product": "A bounded brief-and-task pilot is possible; expert validation and useful transfer remain central dependencies.",
         "edge": "Problem-specific scaffolding is more tailored than generic courses or challenge boards, but labor-intensive and imitable."
       },
       "missing_evidence": "Validated briefs, demonstrated transfer, delivery cost, and repeat buyer demand are missing.",
-      "sources": [],
-      "change_reason": "Unchanged components; reviewed against the fixed rubric.",
+      "sources": [
+        {
+          "label": "D’Ambrosio et al., The Value of Not Knowing: How Fresh Eyes through Naive LLMs Fuel Creativity",
+          "url": "https://arxiv.org/abs/2611.11725",
+          "checked_at": "2026-12-01",
+          "checked_level": "Experimental setup, results and limitations",
+          "supports": "A model with limited knowledge of the target field proposed an idea, then a stronger mentor developed it. In three of four 7B domains, an LLM judge rated the resulting proposals more novel than refinements of baseline ideas.",
+          "does_not_establish": "Would a human newcomer with the right introduction solve an unfamiliar problem? The experiment evaluated written proposals from models, without testing inventions or recruiting human solvers."
+        }
+      ],
+      "change_reason": "Expert review and evidence of learning on the destination task remain the limiting steps for an institute pilot.",
       "prior_score": 43.5,
       "demand": 4,
       "product": 5,
@@ -15836,7 +15923,7 @@
       "rank": 145,
       "weight_sensitivity": {
         "min_rank": 116,
-        "max_rank": 163,
+        "max_rank": 164,
         "scenarios": 19
       }
     },
@@ -15870,7 +15957,7 @@
       "rank": 145,
       "weight_sensitivity": {
         "min_rank": 121,
-        "max_rank": 161,
+        "max_rank": 162,
         "scenarios": 19
       }
     },
@@ -15904,7 +15991,7 @@
       "rank": 147,
       "weight_sensitivity": {
         "min_rank": 131,
-        "max_rank": 158,
+        "max_rank": 159,
         "scenarios": 19
       }
     },
@@ -15938,7 +16025,7 @@
       "rank": 147,
       "weight_sensitivity": {
         "min_rank": 131,
-        "max_rank": 158,
+        "max_rank": 159,
         "scenarios": 19
       }
     },
@@ -15972,7 +16059,7 @@
       "rank": 149,
       "weight_sensitivity": {
         "min_rank": 143,
-        "max_rank": 159,
+        "max_rank": 160,
         "scenarios": 19
       }
     },
@@ -16006,7 +16093,7 @@
       "rank": 149,
       "weight_sensitivity": {
         "min_rank": 143,
-        "max_rank": 159,
+        "max_rank": 160,
         "scenarios": 19
       }
     },
@@ -16040,7 +16127,7 @@
       "rank": 151,
       "weight_sensitivity": {
         "min_rank": 131,
-        "max_rank": 168,
+        "max_rank": 169,
         "scenarios": 19
       }
     },
@@ -16351,6 +16438,56 @@
       }
     },
     {
+      "id": "N12",
+      "idea_id": "N12",
+      "title": "Automated theory-building through toy models",
+      "assessment_version": "2026-11-30-v2",
+      "assessment_date": "2026-12-01",
+      "evaluator": "AI rubric reassessment",
+      "source_fingerprint": "76bb70a688816b506f47fa73e3b7ff1a2e8efb8291e1d5b0ea4815b2d7aa2dce",
+      "source_excerpt": "If we are willing to relax the usual notion of rigor in applied mathematics, can we automate a useful form of theory-building? Given a hypothesis about the world, construct several distinct toy models in which it has a precise meaning. Ask a powerful AI system to analyze whether it holds in each model, using mathematic",
+      "source_location": "Personal notes · November 29, 2026",
+      "source_url": "https://github.com/sunayjoshi/sunayjoshi.github.io/blob/eef13ac74b7d11f70289a099b08df8b98b6bd39e/ideas/ideas.json",
+      "evidence_status": "targeted_external_check",
+      "component_reasons": {
+        "demand": "An identifiable research audience exists, but a recurring costly workflow is not established.",
+        "product": "A pilot can start by repeating one task-diversity comparison in IntWorld and PermWorld. Turning agreement or disagreement into a new, testable higher-order claim remains unresolved.",
+        "edge": "The recursive comparison workflow offers some distinction from hypothesis generators, with durability unknown."
+      },
+      "missing_evidence": "Analysis reliability, model diversity, useful discoveries and demand are unknown.",
+      "sources": [
+        {
+          "label": "Google Labs · Co-Scientist Workbench",
+          "url": "https://labs.google/science/",
+          "checked_level": "Carried forward from the previous ranking; not rechecked in this review",
+          "supports": "Retained comparison link; this review does not independently verify its claims.",
+          "does_not_establish": "Empirical validation of the component scores or exhaustive literature/market coverage."
+        },
+        {
+          "label": "Meng et al., Studying the Effects of Task Diversity Using Small Mathematical Worlds",
+          "url": "https://arxiv.org/abs/2610.13750",
+          "checked_at": "2026-12-01",
+          "checked_level": "Experimental setup, probing results and successor ablations",
+          "supports": "The authors tested the same hypothesis in two toy worlds: does training on more tasks make other properties easier to recover? Probes generally improved in both worlds, while performance on new tasks depended on which tasks the model had seen.",
+          "does_not_establish": "How to choose new worlds or combine their results into a general theory."
+        }
+      ],
+      "change_reason": "Pilot readiness rose from 3 to 4. One can test the first comparison on specified integer and permutation tasks. Generating a useful second hypothesis and interpreting divergent results remain open.",
+      "prior_score": 36.5,
+      "demand": 4,
+      "product": 4,
+      "edge": 4,
+      "total": 40.0,
+      "evaluated_scope": "Hypothesis: research teams use a cross-model theory-building workbench.",
+      "why": "Hypothesis: research teams use a cross-model theory-building workbench. A pilot can start by repeating one task-diversity comparison in IntWorld and PermWorld. Turning agreement or disagreement into a new, testable higher-order claim remains unresolved. The recursive comparison workflow offers some distinction from hypothesis generators, with durability unknown.",
+      "rank": 152,
+      "weight_sensitivity": {
+        "min_rank": 145,
+        "max_rank": 155,
+        "scenarios": 19
+      }
+    },
+    {
       "id": "R12",
       "idea_id": "R12",
       "title": "Quantitative AI-powered social science",
@@ -16411,10 +16548,10 @@
       "total": 38.5,
       "evaluated_scope": "Hypothesis: a science communicator could commission an affordable animated or musical explanation.",
       "why": "Hypothesis: a science communicator could commission an affordable animated or musical explanation. A bounded creative pilot is possible, while the actual production workflow is unspecified. The idea gives little distinction from existing animation tools and creative agencies.",
-      "rank": 162,
+      "rank": 163,
       "weight_sensitivity": {
         "min_rank": 149,
-        "max_rank": 183,
+        "max_rank": 184,
         "scenarios": 19
       }
     },
@@ -16445,10 +16582,10 @@
       "total": 38.5,
       "evaluated_scope": "Hypothesis: university departments adopt an integrated AI course comparing statistical, computational and neuroscientific accounts.",
       "why": "Hypothesis: university departments adopt an integrated AI course comparing statistical, computational and neuroscientific accounts. A course pilot is bounded, while the curriculum, suitable instructors and learning assessment are unresolved. Existing integrated courses and texts provide close alternatives, with no distinctive teaching method specified.",
-      "rank": 162,
+      "rank": 163,
       "weight_sensitivity": {
         "min_rank": 149,
-        "max_rank": 183,
+        "max_rank": 184,
         "scenarios": 19
       }
     },
@@ -16479,10 +16616,10 @@
       "total": 38.0,
       "evaluated_scope": "Hypothesis: a public agency commissions an interpretable model and explanation process for one decision.",
       "why": "Hypothesis: a public agency commissions an interpretable model and explanation process for one decision. Local data, institutional requirements, and an actual modeling problem must be selected first. Interpretable modeling and policy consulting are standard alternatives without a distinct method stated.",
-      "rank": 164,
+      "rank": 165,
       "weight_sensitivity": {
         "min_rank": 149,
-        "max_rank": 188,
+        "max_rank": 189,
         "scenarios": 19
       }
     },
@@ -16513,10 +16650,10 @@
       "total": 38.0,
       "evaluated_scope": "Hypothesis: a grid-software team tests calibrated source selection in a fixed simulator.",
       "why": "Hypothesis: a grid-software team tests calibrated source selection in a fixed simulator. Physical dispatch versus procurement must be specified and a feasible baseline reproduced first. Established dispatch and optimal-power-flow methods are close alternatives.",
-      "rank": 164,
+      "rank": 165,
       "weight_sensitivity": {
         "min_rank": 149,
-        "max_rank": 188,
+        "max_rank": 189,
         "scenarios": 19
       }
     },
@@ -16547,10 +16684,10 @@
       "total": 38.0,
       "evaluated_scope": "Hypothesis: consumers use a personal caffeine scheduler.",
       "why": "Hypothesis: consumers use a personal caffeine scheduler. Diaries and a small scheduling model allow a pilot; causal personalization remains unresolved. Scheduling tools and caffeine advice offer easy-to-copy alternatives.",
-      "rank": 164,
+      "rank": 165,
       "weight_sensitivity": {
         "min_rank": 146,
-        "max_rank": 189,
+        "max_rank": 190,
         "scenarios": 19
       }
     },
@@ -16581,9 +16718,9 @@
       "total": 37.5,
       "evaluated_scope": "Hypothesis: an econometrics team could test false-discovery tools in a selection workflow.",
       "why": "Hypothesis: an econometrics team could test false-discovery tools in a selection workflow. Existing tools permit exploration; the actual task and decision criterion remain unresolved. Standard multiple-testing implementation provides limited distinction from existing packages.",
-      "rank": 167,
+      "rank": 168,
       "weight_sensitivity": {
-        "min_rank": 164,
+        "min_rank": 165,
         "max_rank": 173,
         "scenarios": 19
       }
@@ -16615,9 +16752,9 @@
       "total": 37.5,
       "evaluated_scope": "Hypothesis: taxonomy teams use embeddings preserving labels and hierarchy.",
       "why": "Hypothesis: taxonomy teams use embeddings preserving labels and hierarchy. A bounded experiment is possible after defining the metric. Combining hierarchy and attributes is familiar and readily copied.",
-      "rank": 167,
+      "rank": 168,
       "weight_sensitivity": {
-        "min_rank": 164,
+        "min_rank": 165,
         "max_rank": 173,
         "scenarios": 19
       }
@@ -16649,9 +16786,9 @@
       "total": 37.5,
       "evaluated_scope": "Hypothetical product: applied ML teams benchmark specialists against general models for one accessible task.",
       "why": "Hypothetical product: applied ML teams benchmark specialists against general models for one accessible task. A pilot needs a bounded task and comparable resources before its results are useful. Generic specialist benchmarks face plentiful close alternatives and are easy to reproduce.",
-      "rank": 167,
+      "rank": 168,
       "weight_sensitivity": {
-        "min_rank": 164,
+        "min_rank": 165,
         "max_rank": 173,
         "scenarios": 19
       }
@@ -16683,9 +16820,9 @@
       "total": 37.5,
       "evaluated_scope": "Hypothetical product: research directors compare human-AI assignments under fixed compute and time budgets.",
       "why": "Hypothetical product: research directors compare human-AI assignments under fixed compute and time budgets. A pilot needs measurable stages and an allocation rule before its advice is evaluable. Task decomposition and resource-allocation tools provide close, readily adapted alternatives.",
-      "rank": 167,
+      "rank": 168,
       "weight_sensitivity": {
-        "min_rank": 164,
+        "min_rank": 165,
         "max_rank": 173,
         "scenarios": 19
       }
@@ -16717,9 +16854,9 @@
       "total": 37.5,
       "evaluated_scope": "Hypothesis: parents buy a photo-based home-hazard assessment.",
       "why": "Hypothesis: parents buy a photo-based home-hazard assessment. A simulated benchmark is possible; unseen hazards and perception error obstruct trustworthy utility. Hazard detection and checklists are familiar alternatives without a specified durable advantage.",
-      "rank": 167,
+      "rank": 168,
       "weight_sensitivity": {
-        "min_rank": 164,
+        "min_rank": 165,
         "max_rank": 173,
         "scenarios": 19
       }
@@ -16751,9 +16888,9 @@
       "total": 37.5,
       "evaluated_scope": "Hypothesis: human-factors teams use a controlled diagnostic for recurring mistakes in a chosen work task.",
       "why": "Hypothesis: human-factors teams use a controlled diagnostic for recurring mistakes in a chosen work task. A controlled experiment is conceivable, while task choice and identifying interventions remain unresolved. Established human-factors diagnostics are close alternatives and no distinctive validated instrument is specified.",
-      "rank": 167,
+      "rank": 168,
       "weight_sensitivity": {
-        "min_rank": 164,
+        "min_rank": 165,
         "max_rank": 173,
         "scenarios": 19
       }
@@ -16785,9 +16922,9 @@
       "total": 37.5,
       "evaluated_scope": "Hypothesis: a model-training team pilots alternative safety curricula under a fixed mixture and further-training budget.",
       "why": "Hypothesis: a model-training team pilots alternative safety curricula under a fixed mixture and further-training budget. A controlled small-model experiment is possible, with curriculum design and transfer validation unresolved. Curriculum changes are easy to copy and no special data asset is documented.",
-      "rank": 167,
+      "rank": 168,
       "weight_sensitivity": {
-        "min_rank": 164,
+        "min_rank": 165,
         "max_rank": 173,
         "scenarios": 19
       }
@@ -16819,9 +16956,9 @@
       "total": 37.5,
       "evaluated_scope": "Hypothesis: an agent-evaluation team pilots an incentive-response diagnostic for misreporting.",
       "why": "Hypothesis: an agent-evaluation team pilots an incentive-response diagnostic for misreporting. Controlled payoff experiments are possible; lottery comprehension and deployment transfer remain unresolved. Standard behavioral experiments and model evaluations are close alternatives.",
-      "rank": 167,
+      "rank": 168,
       "weight_sensitivity": {
-        "min_rank": 164,
+        "min_rank": 165,
         "max_rank": 173,
         "scenarios": 19
       }
@@ -16861,9 +16998,9 @@
       "total": 37.5,
       "evaluated_scope": "Hypothetical product: agent-deployment teams expose conflicting reasonable interpretations before running a task.",
       "why": "Hypothetical product: agent-deployment teams expose conflicting reasonable interpretations before running a task. A bounded example can be studied; a usable procedure for representing and resolving alternatives remains to be developed. Existing requirements review and policy-validation workflows provide adjacent, easily extended alternatives.",
-      "rank": 167,
+      "rank": 168,
       "weight_sensitivity": {
-        "min_rank": 164,
+        "min_rank": 165,
         "max_rank": 173,
         "scenarios": 19
       }
@@ -16895,10 +17032,10 @@
       "total": 37.0,
       "evaluated_scope": "Hypothetical product: small-model trainers try a proof-ordering curriculum before testing fresh proof generation.",
       "why": "Hypothetical product: small-model trainers try a proof-ordering curriculum before testing fresh proof generation. A bounded pilot is possible with generated or existing proofs; meaningful transfer remains unresolved. Compared with ordinary synthetic curricula, the training task is straightforward to reproduce.",
-      "rank": 176,
+      "rank": 177,
       "weight_sensitivity": {
-        "min_rank": 162,
-        "max_rank": 185,
+        "min_rank": 163,
+        "max_rank": 186,
         "scenarios": 19
       }
     },
@@ -16929,10 +17066,10 @@
       "total": 37.0,
       "evaluated_scope": "Hypothetical product: agent engineers check whether a recommended communication topology survives model drift.",
       "why": "Hypothetical product: agent engineers check whether a recommended communication topology survives model drift. A bounded perturbation pilot is feasible once a meaningful uncertainty set is chosen. Compared with generic sensitivity analysis, the proposed check is a readily copied feature.",
-      "rank": 176,
+      "rank": 177,
       "weight_sensitivity": {
-        "min_rank": 162,
-        "max_rank": 185,
+        "min_rank": 163,
+        "max_rank": 186,
         "scenarios": 19
       }
     },
@@ -16963,10 +17100,10 @@
       "total": 37.0,
       "evaluated_scope": "Hypothesis: a writer or editor pilots a taste predictor calibrated to a reader's poem ratings.",
       "why": "Hypothesis: a writer or editor pilots a taste predictor calibrated to a reader's poem ratings. A bounded ratings pilot is feasible, with taste stability and useful accuracy unresolved. Personalized prompting and ordinary recommender methods are readily available alternatives.",
-      "rank": 176,
+      "rank": 177,
       "weight_sensitivity": {
-        "min_rank": 162,
-        "max_rank": 185,
+        "min_rank": 163,
+        "max_rank": 186,
         "scenarios": 19
       }
     },
@@ -16997,10 +17134,10 @@
       "total": 37.0,
       "evaluated_scope": "Hypothesis: a research community could pilot a repository of credited executable problem formulations.",
       "why": "Hypothesis: a research community could pilot a repository of credited executable problem formulations. A bounded repository pilot is feasible, but participation and useful assessment remain unresolved. The artifact is an easy-to-copy extension of open-problem and benchmark repositories.",
-      "rank": 176,
+      "rank": 177,
       "weight_sensitivity": {
-        "min_rank": 162,
-        "max_rank": 185,
+        "min_rank": 163,
+        "max_rank": 186,
         "scenarios": 19
       }
     },
@@ -17031,10 +17168,10 @@
       "total": 36.5,
       "evaluated_scope": "Hypothesis: scientific-computing teams eventually use a certified learned proximal update.",
       "why": "Hypothesis: scientific-computing teams eventually use a certified learned proximal update. The approximation and stability result require method discovery before a useful pilot. Control relative to the original update could distinguish it from learning a new regularizer, but practical superiority is unknown.",
-      "rank": 180,
+      "rank": 181,
       "weight_sensitivity": {
-        "min_rank": 162,
-        "max_rank": 181,
+        "min_rank": 163,
+        "max_rank": 183,
         "scenarios": 19
       }
     },
@@ -17065,10 +17202,10 @@
       "total": 36.5,
       "evaluated_scope": "Hypothesis: investment researchers use an audit of published backtest scalability.",
       "why": "Hypothesis: investment researchers use an audit of published backtest scalability. The selection model and evidence about omitted strategies are central prerequisites. Selection-aware bounds could differentiate analysis, with durability unproven.",
-      "rank": 180,
+      "rank": 181,
       "weight_sensitivity": {
-        "min_rank": 162,
-        "max_rank": 181,
+        "min_rank": 163,
+        "max_rank": 183,
         "scenarios": 19
       }
     },
@@ -17099,10 +17236,10 @@
       "total": 36.5,
       "evaluated_scope": "Hypothesis: a marketplace operator could study harmful coordination in an agent trading testbed.",
       "why": "Hypothesis: a marketplace operator could study harmful coordination in an agent trading testbed. A credible game, welfare measure, and transfer argument need development before useful evaluation. Mechanism-aware tests may differ from simple correlation alarms, with unproven durability.",
-      "rank": 180,
+      "rank": 181,
       "weight_sensitivity": {
-        "min_rank": 162,
-        "max_rank": 181,
+        "min_rank": 163,
+        "max_rank": 183,
         "scenarios": 19
       }
     },
@@ -17133,10 +17270,10 @@
       "total": 36.5,
       "evaluated_scope": "Hypothesis: a biological-modeling team could compare digital twins using perturbation trajectories.",
       "why": "Hypothesis: a biological-modeling team could compare digital twins using perturbation trajectories. System selection and accessible trajectory validation are substantial prerequisites. Mechanistic stress tests could differ from endpoint benchmarks, with no demonstrated exclusive asset.",
-      "rank": 180,
+      "rank": 181,
       "weight_sensitivity": {
-        "min_rank": 162,
-        "max_rank": 181,
+        "min_rank": 163,
+        "max_rank": 183,
         "scenarios": 19
       }
     },
@@ -17167,10 +17304,10 @@
       "total": 36.5,
       "evaluated_scope": "Hypothesis: a marketplace operator could test coordination and trust rules in a repeated game.",
       "why": "Hypothesis: a marketplace operator could test coordination and trust rules in a repeated game. Useful welfare and counterpart models must be developed before the simulation provides credible utility evidence. Mechanism-aware trust testing may differ from simple coordination detection, with unproven durability.",
-      "rank": 180,
+      "rank": 181,
       "weight_sensitivity": {
-        "min_rank": 162,
-        "max_rank": 181,
+        "min_rank": 163,
+        "max_rank": 183,
         "scenarios": 19
       }
     },
@@ -17201,52 +17338,10 @@
       "total": 36.5,
       "evaluated_scope": "Hypothesis: AI-assurance teams commission a solver-auditor incentive analysis for a specified monitoring workflow.",
       "why": "Hypothesis: AI-assurance teams commission a solver-auditor incentive analysis for a specified monitoring workflow. Observable deviations, enforceable responses and a useful coalition model must be developed first. Explicit coalition and enforcement analysis could differ from simplified audit models, without demonstrated durable advantage.",
-      "rank": 180,
+      "rank": 181,
       "weight_sensitivity": {
-        "min_rank": 162,
-        "max_rank": 181,
-        "scenarios": 19
-      }
-    },
-    {
-      "id": "N12",
-      "idea_id": "N12",
-      "title": "Automated theory-building through toy models",
-      "assessment_version": "2026-11-30-v2",
-      "assessment_date": "2026-11-30",
-      "evaluator": "AI rubric review, with a separate consistency check; no independent human validation",
-      "source_fingerprint": "76bb70a688816b506f47fa73e3b7ff1a2e8efb8291e1d5b0ea4815b2d7aa2dce",
-      "source_excerpt": "If we are willing to relax the usual notion of rigor in applied mathematics, can we automate a useful form of theory-building? Given a hypothesis about the world, construct several distinct toy models in which it has a precise meaning. Ask a powerful AI system to analyze whether it holds in each model, using mathematic",
-      "source_location": "Personal notes · November 29, 2026",
-      "source_url": "https://github.com/sunayjoshi/sunayjoshi.github.io/blob/eef13ac74b7d11f70289a099b08df8b98b6bd39e/ideas/ideas.json",
-      "evidence_status": "source_and_assessor_judgment",
-      "component_reasons": {
-        "demand": "An identifiable research audience exists, but a recurring costly workflow is not established.",
-        "product": "Trustworthy within-model analyses and an interpretation of disagreement are central prerequisites.",
-        "edge": "The recursive comparison workflow offers some distinction from hypothesis generators, with durability unknown."
-      },
-      "missing_evidence": "Analysis reliability, model diversity, useful discoveries and demand are unknown.",
-      "sources": [
-        {
-          "label": "Google Labs · Co-Scientist Workbench",
-          "url": "https://labs.google/science/",
-          "checked_level": "Carried forward from the previous ranking; not rechecked in this review",
-          "supports": "Retained comparison link; this review does not independently verify its claims.",
-          "does_not_establish": "Empirical validation of the component scores or exhaustive literature/market coverage."
-        }
-      ],
-      "change_reason": "Unchanged components; reviewed against the fixed rubric.",
-      "prior_score": 36.5,
-      "demand": 4,
-      "product": 3,
-      "edge": 4,
-      "total": 36.5,
-      "evaluated_scope": "Hypothesis: research teams use a cross-model theory-building workbench.",
-      "why": "Hypothesis: research teams use a cross-model theory-building workbench. Trustworthy within-model analyses and an interpretation of disagreement are central prerequisites. The recursive comparison workflow offers some distinction from hypothesis generators, with durability unknown.",
-      "rank": 180,
-      "weight_sensitivity": {
-        "min_rank": 162,
-        "max_rank": 181,
+        "min_rank": 163,
+        "max_rank": 183,
         "scenarios": 19
       }
     },
@@ -17277,10 +17372,10 @@
       "total": 36.5,
       "evaluated_scope": "Hypothesis: a model-audit team pilots a geometric attribution score for one behavior.",
       "why": "Hypothesis: a model-audit team pilots a geometric attribution score for one behavior. An affordable statistic must be specified before meaningful product evaluation. Geometry-based attribution could differ from standard influence methods, with no demonstrated advantage yet.",
-      "rank": 180,
+      "rank": 181,
       "weight_sensitivity": {
-        "min_rank": 162,
-        "max_rank": 181,
+        "min_rank": 163,
+        "max_rank": 183,
         "scenarios": 19
       }
     },
@@ -17313,7 +17408,58 @@
       "why": "Hypothetical product: observatory analysis teams compare an unfamiliar-burst detector with template and anomaly baselines. A simulation pilot is conceivable; realistic detector noise and convincing astrophysical utility remain unresolved. A targeted multichannel detector could differ from generic anomaly scoring, but no unique method is demonstrated.",
       "rank": 188,
       "weight_sensitivity": {
-        "min_rank": 162,
+        "min_rank": 163,
+        "max_rank": 188,
+        "scenarios": 19
+      }
+    },
+    {
+      "id": "N14",
+      "idea_id": "N14",
+      "title": "Discovering mathematical concepts through interventions",
+      "assessment_version": "2026-11-30-v2",
+      "assessment_date": "2026-12-01",
+      "evaluator": "AI rubric reassessment",
+      "source_fingerprint": "58a788d75f735e87d7a3e5822eb3373d63d28ef5fba417c90dadb20bb3bcbdca",
+      "source_excerpt": "Can we view mathematics as a dynamic graph of theorems and proof dependencies, and inspect that graph to identify a useful new concept or definition? I am interested in when recurring structure can be isolated into a concept like “group,” and how introducing it changes the mathematics that develops afterward.\n\nOne expe",
+      "source_location": "Personal notes · November 29, 2026",
+      "source_url": "https://github.com/sunayjoshi/sunayjoshi.github.io/blob/eef13ac74b7d11f70289a099b08df8b98b6bd39e/ideas/ideas.json",
+      "evidence_status": "targeted_external_check",
+      "component_reasons": {
+        "demand": "The research audience is identifiable, but a recurring costly buyer problem is unclear.",
+        "product": "A pilot can contrast allowed versus withheld proof steps for a known concept, with a separate training-task ablation as a control. Reliably tracing concept use and evaluating the changed proof graphs remain open.",
+        "edge": "Graph-guided definition evaluation offers some distinction from ordinary proof search, without a demonstrated advantage."
+      },
+      "missing_evidence": "Intervention validity, leakage controls, useful discovered definitions, compute benefit, and buyer demand are unknown.",
+      "sources": [
+        {
+          "label": "D’Ambrosio et al., The Value of Not Knowing: How Fresh Eyes through Naive LLMs Fuel Creativity",
+          "url": "https://arxiv.org/abs/2611.11725",
+          "checked_at": "2026-12-01",
+          "checked_level": "Experimental setup, results and limitations",
+          "supports": "The authors compared withholding a topic during training or inducing forgetting with simply prompting a trained model to act unfamiliar. A mentor then refined the seed ideas. The comparison suggests a control for N14: a model told to avoid groups may still draw on its training in group theory.",
+          "does_not_establish": "Whether withholding a mathematical concept changes a proof graph or helps a model discover a reusable definition. The paper measured LLM-rated invention proposals."
+        },
+        {
+          "label": "Meng et al., Studying the Effects of Task Diversity Using Small Mathematical Worlds",
+          "url": "https://arxiv.org/abs/2610.13750",
+          "checked_at": "2026-12-01",
+          "checked_level": "Experimental setup, probing results and successor ablations",
+          "supports": "Removing successor from the training mix made predecessor harder to learn from a few examples. One could similarly hold a target theorem fixed and vary which elementary facts a model encounters before it attempts the proof.",
+          "does_not_establish": "What changes when a model may explicitly invoke a definition during a proof. The paper varied training tasks and evaluated answers."
+        }
+      ],
+      "change_reason": "Pilot readiness rose from 3 to 4. Removing a known training task supplies a control for a first experiment on one concept. Controlling the permitted proof steps and scoring the resulting proof graphs remain unresolved.",
+      "prior_score": 32.5,
+      "demand": 3,
+      "product": 4,
+      "edge": 4,
+      "total": 36.0,
+      "evaluated_scope": "Hypothesis: a mathematical reasoning team pilots concept-use interventions on a controlled problem collection.",
+      "why": "Hypothesis: a mathematical reasoning team pilots concept-use interventions on a controlled problem collection. A pilot can contrast allowed versus withheld proof steps for a known concept, with a separate training-task ablation as a control. Reliably tracing concept use and evaluating the changed proof graphs remain open. Graph-guided definition evaluation offers some distinction from ordinary proof search, without a demonstrated advantage.",
+      "rank": 188,
+      "weight_sensitivity": {
+        "min_rank": 163,
         "max_rank": 188,
         "scenarios": 19
       }
@@ -17323,32 +17469,41 @@
       "idea_id": "B266",
       "title": "Finding new definitions across a family of proofs",
       "assessment_version": "2026-11-30-v2",
-      "assessment_date": "2026-11-30",
-      "evaluator": "AI rubric review, with a separate consistency check; no independent human validation",
+      "assessment_date": "2026-12-01",
+      "evaluator": "AI rubric reassessment",
       "source_fingerprint": "8cb2d52f585bc328c901547581c1971da57101bde87f4d9f36c3f7d02920c041",
       "source_excerpt": "Behrad asked whether AI had invented anything like a group, a communication channel or a rigid body. Suppose a model has already solved a large collection of problems. Could it recognize that several of its proofs keep rebuilding the same object, then compress those proofs by giving the object a definition? I’d be espe",
       "source_location": "Section 5; B266",
       "source_url": "https://github.com/sunayjoshi/sunayjoshi.github.io/blob/eef13ac74b7d11f70289a099b08df8b98b6bd39e/ideas/ideas.json",
-      "evidence_status": "source_and_assessor_judgment",
+      "evidence_status": "targeted_external_check",
       "component_reasons": {
         "demand": "The research audience is clear, but a recurring purchasing problem is not established.",
         "product": "The abstraction mechanism and credible cross-family evaluation need discovery before a useful product.",
         "edge": "Cross-family definition discovery could be distinctive compared with local lemma mining, with durability unproven."
       },
       "missing_evidence": "A working extractor, held-out proof gains and commercial demand are unknown.",
-      "sources": [],
-      "change_reason": "Unchanged components; reviewed against the fixed rubric.",
-      "prior_score": 35,
+      "sources": [
+        {
+          "label": "Meng et al., Studying the Effects of Task Diversity Using Small Mathematical Worlds",
+          "url": "https://arxiv.org/abs/2610.13750",
+          "checked_at": "2026-12-01",
+          "checked_level": "Experimental setup, probing results and successor ablations",
+          "supports": "A model that had learned successor needed few examples to learn predecessor. Removing successor from pretraining reduced that advantage. This suggests a test for a proposed definition: does it help on a new family of proofs?",
+          "does_not_establish": "Whether a model can discover and name a useful abstraction from proof texts. The training tasks here were specified in advance."
+        }
+      ],
+      "change_reason": "The transfer result gives a baseline for evaluation. A usable definition-discovery method is still a prerequisite for a pilot.",
+      "prior_score": 35.0,
       "demand": 3,
       "product": 3,
       "edge": 5,
       "total": 35.0,
       "evaluated_scope": "Hypothesis: formal-mathematics teams use a definition-discovery tool evaluated on future proof search.",
       "why": "Hypothesis: formal-mathematics teams use a definition-discovery tool evaluated on future proof search. The abstraction mechanism and credible cross-family evaluation need discovery before a useful product. Cross-family definition discovery could be distinctive compared with local lemma mining, with durability unproven.",
-      "rank": 189,
+      "rank": 190,
       "weight_sensitivity": {
-        "min_rank": 162,
-        "max_rank": 208,
+        "min_rank": 163,
+        "max_rank": 209,
         "scenarios": 19
       }
     },
@@ -17379,7 +17534,7 @@
       "total": 34.0,
       "evaluated_scope": "Hypothesis: continual-learning teams eventually use an optimizer diagnostic separating adaptation and retention.",
       "why": "Hypothesis: continual-learning teams eventually use an optimizer diagnostic separating adaptation and retention. A useful intervention or diagnostic must be discovered before a product can be evaluated. Existing continual-learning methods address the same tradeoff, and no distinctive mechanism is supplied.",
-      "rank": 190,
+      "rank": 191,
       "weight_sensitivity": {
         "min_rank": 183,
         "max_rank": 210,
@@ -17413,7 +17568,7 @@
       "total": 34.0,
       "evaluated_scope": "Hypothesis: an agent-deployment team commissions a side-effect and failure-cause review of one workflow.",
       "why": "Hypothesis: an agent-deployment team commissions a side-effect and failure-cause review of one workflow. The source must first provide an observable discriminator that changes an intervention, rather than only categories. General risk review and failure taxonomies are standard alternatives.",
-      "rank": 190,
+      "rank": 191,
       "weight_sensitivity": {
         "min_rank": 183,
         "max_rank": 210,
@@ -17447,7 +17602,7 @@
       "total": 34.0,
       "evaluated_scope": "Hypothesis: post-training teams use a goal-to-reward specification tool.",
       "why": "Hypothesis: post-training teams use a goal-to-reward specification tool. A repeatable derivation method and reward evaluation must be developed first. Branching logical and learned rewards is familiar and easy to implement.",
-      "rank": 190,
+      "rank": 191,
       "weight_sensitivity": {
         "min_rank": 183,
         "max_rank": 210,
@@ -17481,9 +17636,9 @@
       "total": 33.5,
       "evaluated_scope": "Hypothesis: a research office could pilot paper triage using author behavior.",
       "why": "Hypothesis: a research office could pilot paper triage using author behavior. Public behavior permits a pilot; reliable target labels and cross-lab validity remain unresolved. Behavioral features are plausibly useful but readily copied beside citation and expert-ranking tools.",
-      "rank": 193,
+      "rank": 194,
       "weight_sensitivity": {
-        "min_rank": 189,
+        "min_rank": 190,
         "max_rank": 198,
         "scenarios": 19
       }
@@ -17515,9 +17670,9 @@
       "total": 33.5,
       "evaluated_scope": "Hypothesis: reliability researchers or agent designers use a small architecture-comparison calculator.",
       "why": "Hypothesis: reliability researchers or agent designers use a small architecture-comparison calculator. The fixed pair permits a bounded calculation, but a useful real-workflow mapping is unresolved. A threshold calculator is reproducible with standard reliability tools and has limited protection.",
-      "rank": 193,
+      "rank": 194,
       "weight_sensitivity": {
-        "min_rank": 189,
+        "min_rank": 190,
         "max_rank": 198,
         "scenarios": 19
       }
@@ -17549,9 +17704,9 @@
       "total": 33.5,
       "evaluated_scope": "Hypothesis: a solver team tries a depth-width planning simulator based on chain failures.",
       "why": "Hypothesis: a solver team tries a depth-width planning simulator based on chain failures. The stated analytic model enables an experiment, while mapping its payoff and failure assumptions to tasks remains unresolved. The allocation rule is readily reproduced and competes with direct empirical sweeps.",
-      "rank": 193,
+      "rank": 194,
       "weight_sensitivity": {
-        "min_rank": 189,
+        "min_rank": 190,
         "max_rank": 198,
         "scenarios": 19
       }
@@ -17583,9 +17738,9 @@
       "total": 33.5,
       "evaluated_scope": "Hypothetical product: model researchers use an augmentation-risk comparison to choose sampled transformations.",
       "why": "Hypothetical product: model researchers use an augmentation-risk comparison to choose sampled transformations. An empirical pilot is conceivable, while the central statistical comparison remains to be formulated. Against existing augmentation diagnostics, the current theoretical distinction is readily reproduced.",
-      "rank": 193,
+      "rank": 194,
       "weight_sensitivity": {
-        "min_rank": 189,
+        "min_rank": 190,
         "max_rank": 198,
         "scenarios": 19
       }
@@ -17617,9 +17772,9 @@
       "total": 33.5,
       "evaluated_scope": "Hypothesis: a model team tests a channel-dependent attention layer on a controlled workload.",
       "why": "Hypothesis: a model team tests a channel-dependent attention layer on a controlled workload. An experiment is feasible, while retraining cost and practical benefit remain unresolved. Feature-wise attention and standard attention variants are close, readily implemented alternatives.",
-      "rank": 193,
+      "rank": 194,
       "weight_sensitivity": {
-        "min_rank": 189,
+        "min_rank": 190,
         "max_rank": 198,
         "scenarios": 19
       }
@@ -17651,9 +17806,9 @@
       "total": 33.5,
       "evaluated_scope": "Hypothesis: a research group pilots a private explanation assistant conditioned on mathematical recordings.",
       "why": "Hypothesis: a research group pilots a private explanation assistant conditioned on mathematical recordings. Recording and retrieval are feasible; usable corpus capture and independent learning validation remain unresolved. Personal knowledge assistants and prompt-based personalization are easy-to-access alternatives.",
-      "rank": 193,
+      "rank": 194,
       "weight_sensitivity": {
-        "min_rank": 189,
+        "min_rank": 190,
         "max_rank": 198,
         "scenarios": 19
       }
@@ -17685,9 +17840,9 @@
       "total": 33.5,
       "evaluated_scope": "Hypothesis: safety-research teams use a small benchmark linking a principle change to behavior.",
       "why": "Hypothesis: safety-research teams use a small benchmark linking a principle change to behavior. A toy environment is feasible, but a useful target phenomenon and deployment-relevant criterion are unresolved. Small controlled benchmarks are common and no distinctive mechanism is supplied.",
-      "rank": 193,
+      "rank": 194,
       "weight_sensitivity": {
-        "min_rank": 189,
+        "min_rank": 190,
         "max_rank": 198,
         "scenarios": 19
       }
@@ -17719,9 +17874,9 @@
       "total": 33.5,
       "evaluated_scope": "Hypothetical product: research consortia pilot a contribution-credit policy for one AI-assisted project.",
       "why": "Hypothetical product: research consortia pilot a contribution-credit policy for one AI-assisted project. A bounded pilot needs institutional agreement and a useful behavioral outcome. Against established contributor-credit practices, the policy is readily copied.",
-      "rank": 193,
+      "rank": 194,
       "weight_sensitivity": {
-        "min_rank": 189,
+        "min_rank": 190,
         "max_rank": 198,
         "scenarios": 19
       }
@@ -17753,9 +17908,9 @@
       "total": 33.5,
       "evaluated_scope": "Hypothetical product: model developers audit unusual reasoning terms through controlled paraphrase experiments.",
       "why": "Hypothetical product: model developers audit unusual reasoning terms through controlled paraphrase experiments. Trace interventions are possible, while valid paraphrases and concept-level outcomes remain unresolved. Existing reasoning-faithfulness tests can incorporate this feature with little difficulty.",
-      "rank": 193,
+      "rank": 194,
       "weight_sensitivity": {
-        "min_rank": 189,
+        "min_rank": 190,
         "max_rank": 198,
         "scenarios": 19
       }
@@ -17787,9 +17942,9 @@
       "total": 33.5,
       "evaluated_scope": "Hypothesis: a mathematics publisher could pilot labels and correction tracking for provisional dependencies.",
       "why": "Hypothesis: a mathematics publisher could pilot labels and correction tracking for provisional dependencies. A bounded tracking prototype is feasible; useful labels and cross-author participation remain unresolved. Dependency labels are readily copied beside existing citation and proof-library infrastructure.",
-      "rank": 193,
+      "rank": 194,
       "weight_sensitivity": {
-        "min_rank": 189,
+        "min_rank": 190,
         "max_rank": 198,
         "scenarios": 19
       }
@@ -17821,9 +17976,9 @@
       "total": 33.5,
       "evaluated_scope": "Hypothetical product: policy institutes commission household purchasing-power scenarios after an automation shock.",
       "why": "Hypothetical product: policy institutes commission household purchasing-power scenarios after an automation shock. A bounded scenario is possible once compatible household and task-model inputs are selected. Existing incidence models and policy simulations are close alternatives.",
-      "rank": 193,
+      "rank": 194,
       "weight_sensitivity": {
-        "min_rank": 189,
+        "min_rank": 190,
         "max_rank": 198,
         "scenarios": 19
       }
@@ -17855,9 +18010,9 @@
       "total": 33.5,
       "evaluated_scope": "Hypothesis: an agent lab could pilot an incentive-sensitivity diagnostic for checking behavior.",
       "why": "Hypothesis: an agent lab could pilot an incentive-sensitivity diagnostic for checking behavior. Accessible controlled prompts permit exploration; validity under consequential interaction remains unresolved. The fitted model is easy to reproduce beside standard behavior evaluations.",
-      "rank": 193,
+      "rank": 194,
       "weight_sensitivity": {
-        "min_rank": 189,
+        "min_rank": 190,
         "max_rank": 198,
         "scenarios": 19
       }
@@ -17889,9 +18044,9 @@
       "total": 33.5,
       "evaluated_scope": "Hypothetical product: model developers test whether implicit concept exposure predicts retention after fine-tuning.",
       "why": "Hypothetical product: model developers test whether implicit concept exposure predicts retention after fine-tuning. A pilot needs comparable tasks and controlled training mixes before any retention difference is interpretable. Existing data-mixture and retention studies can adopt the proposed comparison readily.",
-      "rank": 193,
+      "rank": 194,
       "weight_sensitivity": {
-        "min_rank": 189,
+        "min_rank": 190,
         "max_rank": 198,
         "scenarios": 19
       }
@@ -17923,9 +18078,9 @@
       "total": 33.5,
       "evaluated_scope": "Hypothetical product: accelerators commission a study tracking newcomers who do and do not become founders.",
       "why": "Hypothetical product: accelerators commission a study tracking newcomers who do and do not become founders. A cohort study is conceivable, while representative entrants and reliable opportunity histories remain dependencies. Existing accelerator surveys and network studies offer close substitutes.",
-      "rank": 193,
+      "rank": 194,
       "weight_sensitivity": {
-        "min_rank": 189,
+        "min_rank": 190,
         "max_rank": 198,
         "scenarios": 19
       }
@@ -17957,9 +18112,9 @@
       "total": 33.5,
       "evaluated_scope": "Hypothetical product: university partnership offices commission a study of student-project origins around faculty industry appointments.",
       "why": "Hypothetical product: university partnership offices commission a study of student-project origins around faculty industry appointments. A study is conceivable; dated project histories and a credible comparison group are major dependencies. Existing affiliation and research-agenda studies offer close methodological substitutes.",
-      "rank": 193,
+      "rank": 194,
       "weight_sensitivity": {
-        "min_rank": 189,
+        "min_rank": 190,
         "max_rank": 198,
         "scenarios": 19
       }
@@ -17991,10 +18146,10 @@
       "total": 32.5,
       "evaluated_scope": "Hypothetical product: learning researchers diagnose interpolation risk for a specified synthetic-data design.",
       "why": "Hypothetical product: learning researchers diagnose interpolation risk for a specified synthetic-data design. Method discovery is needed before a diagnostic can be tested. A dependence-aware analysis could distinguish the offer from homogeneous design diagnostics, but no result or durable asset exists yet.",
-      "rank": 208,
+      "rank": 209,
       "weight_sensitivity": {
-        "min_rank": 190,
-        "max_rank": 210,
+        "min_rank": 191,
+        "max_rank": 211,
         "scenarios": 19
       }
     },
@@ -18025,10 +18180,10 @@
       "total": 32.5,
       "evaluated_scope": "Hypothesis: a sensor-analysis team tests inferred graph operators for one signal task.",
       "why": "Hypothesis: a sensor-analysis team tests inferred graph operators for one signal task. A useful method and an identifiable data-generating model must be developed first. Accounting for inferred geometry offers some methodological distinction over fixed-graph analysis.",
-      "rank": 208,
+      "rank": 209,
       "weight_sensitivity": {
-        "min_rank": 190,
-        "max_rank": 210,
+        "min_rank": 191,
+        "max_rank": 211,
         "scenarios": 19
       }
     },
@@ -18059,10 +18214,10 @@
       "total": 32.5,
       "evaluated_scope": "Hypothesis: an econometric software team could investigate instrument-selection guidance.",
       "why": "Hypothesis: an econometric software team could investigate instrument-selection guidance. An estimable criterion and useful method must be discovered first. A successful unified criterion could differ from existing selection tools, but remains conjectural.",
-      "rank": 208,
+      "rank": 209,
       "weight_sensitivity": {
-        "min_rank": 190,
-        "max_rank": 210,
+        "min_rank": 191,
+        "max_rank": 211,
         "scenarios": 19
       }
     },
@@ -18093,44 +18248,10 @@
       "total": 32.5,
       "evaluated_scope": "Hypothesis: an economics team tests an AI-generated structural model for one intervention.",
       "why": "Hypothesis: an economics team tests an AI-generated structural model for one intervention. Choosing a credible mechanism and independently validating its interventions precede a useful pilot. Automated model construction may offer some distinction, but no validated method or asset is supplied.",
-      "rank": 208,
+      "rank": 209,
       "weight_sensitivity": {
-        "min_rank": 190,
-        "max_rank": 210,
-        "scenarios": 19
-      }
-    },
-    {
-      "id": "N14",
-      "idea_id": "N14",
-      "title": "Discovering mathematical concepts through interventions",
-      "assessment_version": "2026-11-30-v2",
-      "assessment_date": "2026-11-30",
-      "evaluator": "AI rubric review, with a separate consistency check; no independent human validation",
-      "source_fingerprint": "58a788d75f735e87d7a3e5822eb3373d63d28ef5fba417c90dadb20bb3bcbdca",
-      "source_excerpt": "Can we view mathematics as a dynamic graph of theorems and proof dependencies, and inspect that graph to identify a useful new concept or definition? I am interested in when recurring structure can be isolated into a concept like “group,” and how introducing it changes the mathematics that develops afterward.\n\nOne expe",
-      "source_location": "Personal notes · November 29, 2026",
-      "source_url": "https://github.com/sunayjoshi/sunayjoshi.github.io/blob/eef13ac74b7d11f70289a099b08df8b98b6bd39e/ideas/ideas.json",
-      "evidence_status": "source_and_assessor_judgment",
-      "component_reasons": {
-        "demand": "The research audience is identifiable, but a recurring costly buyer problem is unclear.",
-        "product": "The intervention and reliable concept-discovery procedure require methodological development first.",
-        "edge": "Graph-guided definition evaluation offers some distinction from ordinary proof search, without a demonstrated advantage."
-      },
-      "missing_evidence": "Intervention validity, leakage controls, useful discovered definitions, compute benefit, and buyer demand are unknown.",
-      "sources": [],
-      "change_reason": "Unchanged components; reviewed against the fixed rubric.",
-      "prior_score": 32.5,
-      "demand": 3,
-      "product": 3,
-      "edge": 4,
-      "total": 32.5,
-      "evaluated_scope": "Hypothesis: a mathematical reasoning team pilots concept-use interventions on a controlled problem collection.",
-      "why": "Hypothesis: a mathematical reasoning team pilots concept-use interventions on a controlled problem collection. The intervention and reliable concept-discovery procedure require methodological development first. Graph-guided definition evaluation offers some distinction from ordinary proof search, without a demonstrated advantage.",
-      "rank": 208,
-      "weight_sensitivity": {
-        "min_rank": 190,
-        "max_rank": 210,
+        "min_rank": 191,
+        "max_rank": 211,
         "scenarios": 19
       }
     },
@@ -18163,8 +18284,8 @@
       "why": "Hypothesis: a multi-agent system team could investigate training agents jointly. Task and method discovery are required before a useful evaluation. Joint training has little stated distinction from existing multi-agent learning methods.",
       "rank": 213,
       "weight_sensitivity": {
-        "min_rank": 192,
-        "max_rank": 232,
+        "min_rank": 193,
+        "max_rank": 233,
         "scenarios": 19
       }
     },
@@ -18197,8 +18318,8 @@
       "why": "Hypothetical product: instructors use a short course module connecting learning objectives and statistical interpretations. A bounded lesson can be built, although learner benefit and the exact curriculum remain untested. Textbooks and freely available courses provide strong substitutes for these foundational explanations.",
       "rank": 214,
       "weight_sensitivity": {
-        "min_rank": 205,
-        "max_rank": 234,
+        "min_rank": 206,
+        "max_rank": 235,
         "scenarios": 19
       }
     },
@@ -18331,6 +18452,49 @@
       "total": 30.0,
       "evaluated_scope": "Hypothesis: a constrained-generation team could study transport-based output correction.",
       "why": "Hypothesis: a constrained-generation team could study transport-based output correction. A target constraint and useful method must be developed before an evaluable first product. Transport-based projection is a standard approach with limited stated distinction.",
+      "rank": 215,
+      "weight_sensitivity": {
+        "min_rank": 213,
+        "max_rank": 216,
+        "scenarios": 19
+      }
+    },
+    {
+      "id": "B133",
+      "idea_id": "B133",
+      "title": "Interpreting new mathematical intuitions",
+      "assessment_version": "2026-11-30-v2",
+      "assessment_date": "2026-12-01",
+      "evaluator": "AI rubric reassessment",
+      "source_fingerprint": "e34c7ab52cc9eaf0df300c7b4bbc83c6846cc658c85238970634d8dc7d468e59",
+      "source_excerpt": "If a model develops a kind of mathematical intuition that humans don’t have, could mechanistic interpretability help us recognize it? I wonder whether some intuitions might be as hard to translate as trying to show someone what four dimensions look like.\n\nRelated work. Davies et al. used learned patterns to help mathem",
+      "source_location": "Section 5; B133",
+      "source_url": "https://github.com/sunayjoshi/sunayjoshi.github.io/blob/eef13ac74b7d11f70289a099b08df8b98b6bd39e/ideas/ideas.json",
+      "evidence_status": "targeted_external_check",
+      "component_reasons": {
+        "demand": "The broad research audience has no clearly purchasable workflow.",
+        "product": "IntWorld and PermWorld supply a specific starting point for a pilot: choose a held-out property that a probe can recover and inspect how the model computes it. A human-usable conjecture still requires a new method.",
+        "edge": "Interpretability and conjecture tools are familiar alternatives; no unique asset is identified."
+      },
+      "missing_evidence": "A usable mechanism, new mathematical output and demand are unknown.",
+      "sources": [
+        {
+          "label": "Meng et al., Studying the Effects of Task Diversity Using Small Mathematical Worlds",
+          "url": "https://arxiv.org/abs/2610.13750",
+          "checked_at": "2026-12-01",
+          "checked_level": "Experimental setup, probing results and successor ablations",
+          "supports": "A linear probe recovered some permutation properties that the Transformer had never been trained to predict. One could take a property with a strong probe and ask what mathematical relation the model uses to encode it.",
+          "does_not_establish": "Whether the mechanism can be explained to a mathematician or suggests a new conjecture."
+        }
+      ],
+      "change_reason": "Pilot readiness rose from 2 to 3. A probe in PermWorld provides a specific model and property to investigate. Extracting a mechanism and translating it into a conjecture remain open.",
+      "prior_score": 26.5,
+      "demand": 3,
+      "product": 3,
+      "edge": 3,
+      "total": 30.0,
+      "evaluated_scope": "Hypothesis: researchers use a model-discovered-intuition tool.",
+      "why": "Hypothesis: researchers use a model-discovered-intuition tool. IntWorld and PermWorld supply a specific starting point for a pilot: choose a held-out property that a probe can recover and inspect how the model computes it. A human-usable conjecture still requires a new method. Interpretability and conjecture tools are familiar alternatives; no unique asset is identified.",
       "rank": 215,
       "weight_sensitivity": {
         "min_rank": 213,
@@ -18807,10 +18971,10 @@
       "total": 29.5,
       "evaluated_scope": "Hypothesis: a mathematics curriculum team tests alternative notations in one lesson.",
       "why": "Hypothesis: a mathematics curriculum team tests alternative notations in one lesson. A controlled experiment is possible, but task construction and a reliable discovery outcome remain unresolved. Lesson-level notation testing is easy to imitate and has no stated scarce asset.",
-      "rank": 232,
+      "rank": 233,
       "weight_sensitivity": {
         "min_rank": 213,
-        "max_rank": 234,
+        "max_rank": 235,
         "scenarios": 19
       }
     },
@@ -18841,7 +19005,7 @@
       "total": 28.0,
       "evaluated_scope": "Hypothesis: signal-analysis teams eventually use an identifiable decomposition method for a particular source family.",
       "why": "Hypothesis: signal-analysis teams eventually use an identifiable decomposition method for a particular source family. The needed identification principle has not been chosen, so a useful first method is not yet defined. Standard source-separation methods are close alternatives and no distinctive workable mechanism is supplied.",
-      "rank": 233,
+      "rank": 234,
       "weight_sensitivity": {
         "min_rank": 214,
         "max_rank": 247,
@@ -18875,7 +19039,7 @@
       "total": 28.0,
       "evaluated_scope": "Hypothesis: robotics integrators use a learned-policy planning assessment.",
       "why": "Hypothesis: robotics integrators use a learned-policy planning assessment. The task, architecture and useful intervention must be selected first. No distinct mechanism beyond established control and learned policies is supplied.",
-      "rank": 233,
+      "rank": 234,
       "weight_sensitivity": {
         "min_rank": 214,
         "max_rank": 247,
@@ -18909,10 +19073,10 @@
       "total": 27.5,
       "evaluated_scope": "Hypothesis: a decision-support research team might explore a retrospective delegation study.",
       "why": "Hypothesis: a decision-support research team might explore a retrospective delegation study. Task formulation and access to suitable data are prerequisites to a useful pilot. The direction has little stated distinction from existing human-AI decision studies.",
-      "rank": 235,
+      "rank": 236,
       "weight_sensitivity": {
-        "min_rank": 233,
-        "max_rank": 243,
+        "min_rank": 234,
+        "max_rank": 244,
         "scenarios": 19
       }
     },
@@ -18968,10 +19132,10 @@
       "total": 27.5,
       "evaluated_scope": "Hypothesis: policy or social-science teams use a post-economic scenario explorer.",
       "why": "Hypothesis: policy or social-science teams use a post-economic scenario explorer. Running agents is accessible; validating the target emotional predictions is a major prerequisite. Synthetic-respondent tools already provide an adjacent approach, and no distinctive method or data asset is proposed.",
-      "rank": 235,
+      "rank": 236,
       "weight_sensitivity": {
-        "min_rank": 233,
-        "max_rank": 243,
+        "min_rank": 234,
+        "max_rank": 244,
         "scenarios": 19
       }
     },
@@ -18980,66 +19144,41 @@
       "idea_id": "B016",
       "title": "Does the reputation of a hard problem inhibit a model?",
       "assessment_version": "2026-11-30-v2",
-      "assessment_date": "2026-11-30",
-      "evaluator": "AI rubric review, with a separate consistency check; no independent human validation",
+      "assessment_date": "2026-12-01",
+      "evaluator": "AI rubric reassessment",
       "source_fingerprint": "6abc36a94119dee74ff454512d3a0edd2fa78f1d3677abcb619826759b45dd91",
       "source_excerpt": "Does knowing that a problem is famous and hard change how hard a model tries? The story of Dantzig mistaking unsolved problems for homework made me wonder whether telling a model less about a problem’s reputation might give it a similar advantage. Could we hide that information, or selectively unlearn it, without remov",
       "source_location": "Section 2; B016",
       "source_url": "https://github.com/sunayjoshi/sunayjoshi.github.io/blob/eef13ac74b7d11f70289a099b08df8b98b6bd39e/ideas/ideas.json",
-      "evidence_status": "source_and_assessor_judgment",
+      "evidence_status": "targeted_external_check",
       "component_reasons": {
         "demand": "The purchaser and downstream workflow value are unclear beyond research interest.",
         "product": "Randomized task framing is feasible, but a useful diagnostic needs contamination and behavioral controls.",
         "edge": "A framing benchmark is easily copied and has no stated scarce asset."
       },
       "missing_evidence": "It is unknown whether the effect is reproducible or predicts failures that a customer would pay to prevent.",
-      "sources": [],
-      "change_reason": "Unchanged components; reviewed against the fixed rubric.",
-      "prior_score": 27,
+      "sources": [
+        {
+          "label": "D’Ambrosio et al., The Value of Not Knowing: How Fresh Eyes through Naive LLMs Fuel Creativity",
+          "url": "https://arxiv.org/abs/2611.11725",
+          "checked_at": "2026-12-01",
+          "checked_level": "Experimental setup, results and limitations",
+          "supports": "In three of four 7B domains, inducing topic-specific forgetting produced seeds an LLM judge rated more novel than seeds from the same-size baseline, even when the baseline was prompted to act unfamiliar with the topic.",
+          "does_not_establish": "Would withholding only a math problem’s reputation change persistence or accuracy while preserving the model’s knowledge of the mathematics?"
+        }
+      ],
+      "change_reason": "The paper helps distinguish a prompt from a change in training. The same matched-prompt pilot, uncertain buyer and easily copied protocol still apply.",
+      "prior_score": 27.0,
       "demand": 2,
       "product": 4,
       "edge": 2,
       "total": 27.0,
       "evaluated_scope": "Hypothesis: a reasoning lab commissions a benchmark of difficulty-framing effects.",
       "why": "Hypothesis: a reasoning lab commissions a benchmark of difficulty-framing effects. Randomized task framing is feasible, but a useful diagnostic needs contamination and behavioral controls. A framing benchmark is easily copied and has no stated scarce asset.",
-      "rank": 237,
-      "weight_sensitivity": {
-        "min_rank": 233,
-        "max_rank": 248,
-        "scenarios": 19
-      }
-    },
-    {
-      "id": "B133",
-      "idea_id": "B133",
-      "title": "Interpreting new mathematical intuitions",
-      "assessment_version": "2026-11-30-v2",
-      "assessment_date": "2026-11-30",
-      "evaluator": "AI rubric review, with a separate consistency check; no independent human validation",
-      "source_fingerprint": "e34c7ab52cc9eaf0df300c7b4bbc83c6846cc658c85238970634d8dc7d468e59",
-      "source_excerpt": "If a model develops a kind of mathematical intuition that humans don’t have, could mechanistic interpretability help us recognize it? I wonder whether some intuitions might be as hard to translate as trying to show someone what four dimensions look like.\n\nRelated work. Davies et al. used learned patterns to help mathem",
-      "source_location": "Section 5; B133",
-      "source_url": "https://github.com/sunayjoshi/sunayjoshi.github.io/blob/eef13ac74b7d11f70289a099b08df8b98b6bd39e/ideas/ideas.json",
-      "evidence_status": "source_and_assessor_judgment",
-      "component_reasons": {
-        "demand": "The broad research audience has no clearly purchasable workflow.",
-        "product": "Extraction and translation methods must be discovered first.",
-        "edge": "Interpretability and conjecture tools are familiar alternatives; no unique asset is identified."
-      },
-      "missing_evidence": "A usable mechanism, new mathematical output and demand are unknown.",
-      "sources": [],
-      "change_reason": "Unchanged components; reviewed against the fixed rubric.",
-      "prior_score": 26.5,
-      "demand": 3,
-      "product": 2,
-      "edge": 3,
-      "total": 26.5,
-      "evaluated_scope": "Hypothesis: researchers use a model-discovered-intuition tool.",
-      "why": "Hypothesis: researchers use a model-discovered-intuition tool. Extraction and translation methods must be discovered first. Interpretability and conjecture tools are familiar alternatives; no unique asset is identified.",
       "rank": 238,
       "weight_sensitivity": {
-        "min_rank": 233,
-        "max_rank": 246,
+        "min_rank": 234,
+        "max_rank": 248,
         "scenarios": 19
       }
     },
@@ -19070,10 +19209,10 @@
       "total": 26.5,
       "evaluated_scope": "Hypothesis: economic forecasters use an off-support behavior framework.",
       "why": "Hypothesis: economic forecasters use an off-support behavior framework. A concrete model and useful theorem must be discovered before a product test. The invariance analogy uses familiar economic modeling ideas.",
-      "rank": 238,
+      "rank": 239,
       "weight_sensitivity": {
-        "min_rank": 233,
-        "max_rank": 246,
+        "min_rank": 234,
+        "max_rank": 247,
         "scenarios": 19
       }
     },
@@ -19106,7 +19245,7 @@
       "why": "Hypothesis: a research team might pilot a computation-allocation optimizer. A useful rounding and validation method must be developed before a useful pilot. The surrogate resembles standard convex relaxation methods and is readily reproduced.",
       "rank": 240,
       "weight_sensitivity": {
-        "min_rank": 233,
+        "min_rank": 234,
         "max_rank": 240,
         "scenarios": 19
       }
@@ -19140,7 +19279,7 @@
       "why": "Hypothesis: a statistical-methods group could use an estimator-discovery research tool. Method discovery and analytic certification precede a useful tool beyond demonstrations. Search plus certification is readily copied relative to symbolic search and existing risk analysis.",
       "rank": 240,
       "weight_sensitivity": {
-        "min_rank": 233,
+        "min_rank": 234,
         "max_rank": 240,
         "scenarios": 19
       }
@@ -19174,7 +19313,7 @@
       "why": "Hypothesis: a generative-model research team might compare alternative flow guidance. A useful estimator and path comparison require further method development. Flow guidance is a crowded methodological area without a stated durable advantage.",
       "rank": 240,
       "weight_sensitivity": {
-        "min_rank": 233,
+        "min_rank": 234,
         "max_rank": 240,
         "scenarios": 19
       }
@@ -19208,7 +19347,7 @@
       "why": "Hypothesis: a behavioral-model research group might use a controlled information-choice experiment. The experiment is sketched, but a useful measurement model remains to be developed. The connection is interesting but reproducible beside existing behavioral and representation experiments.",
       "rank": 240,
       "weight_sensitivity": {
-        "min_rank": 233,
+        "min_rank": 234,
         "max_rank": 240,
         "scenarios": 19
       }
@@ -19242,7 +19381,7 @@
       "why": "Hypothesis: a strategy group commissions a disclosure model for one competitive setting. A concrete game and observable payoff structure must be chosen before a useful pilot. Standard information-economics analysis is a close alternative with little stated differentiation.",
       "rank": 240,
       "weight_sensitivity": {
-        "min_rank": 233,
+        "min_rank": 234,
         "max_rank": 240,
         "scenarios": 19
       }
@@ -19276,7 +19415,7 @@
       "why": "Hypothesis: an economic-modeling group might audit the stability of model comparisons. A usable sensitivity analysis requires a defined alternative family and new calculations. Sensitivity reporting is readily copied alongside standard model-comparison diagnostics.",
       "rank": 240,
       "weight_sensitivity": {
-        "min_rank": 233,
+        "min_rank": 234,
         "max_rank": 240,
         "scenarios": 19
       }
@@ -19310,7 +19449,7 @@
       "why": "Hypothesis: a research-training group might assess how lessons change problem formulation. Useful formulation-quality labels and an experimental task require discovery. The outcome differs from ordinary problem-solving tests but is readily imitated.",
       "rank": 240,
       "weight_sensitivity": {
-        "min_rank": 233,
+        "min_rank": 234,
         "max_rank": 240,
         "scenarios": 19
       }
@@ -19344,7 +19483,7 @@
       "why": "Hypothetical product: imaging researchers translate one nonlocal reconstruction method into a useful flow analysis. A practically useful adaptive result must be discovered before a differentiated tool can be evaluated. Standard nonlocal reconstruction and PDE tools can reproduce the fixed-weight correspondence.",
       "rank": 240,
       "weight_sensitivity": {
-        "min_rank": 233,
+        "min_rank": 234,
         "max_rank": 240,
         "scenarios": 19
       }
@@ -19378,7 +19517,7 @@
       "why": "Hypothesis: numerical mathematics researchers commission a spectral-edge or gap solver for this operator class. A circulated mathematical characterization still needs a useful computation and application consequence. A simpler computable characterization could distinguish the solver from general spectral recipes, but the improvement is unverified.",
       "rank": 248,
       "weight_sensitivity": {
-        "min_rank": 233,
+        "min_rank": 234,
         "max_rank": 255,
         "scenarios": 19
       }
@@ -21584,6 +21723,6 @@
       "R07",
       "R09"
     ],
-    "research_scored": 253
+    "research_scored": 270
   }
 }
