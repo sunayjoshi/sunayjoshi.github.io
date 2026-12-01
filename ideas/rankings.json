@@ -21707,7 +21707,7 @@
     }
   },
   "coverage": {
-    "canonical_ideas": 322,
+    "canonical_ideas": 323,
     "assessments_per_pool": 312,
     "canonical_ideas_assessed": 311,
     "unscored_ids": [
@@ -21720,6 +21720,7 @@
       "B234",
       "B236",
       "H21",
+      "N19",
       "R07",
       "R09"
     ],

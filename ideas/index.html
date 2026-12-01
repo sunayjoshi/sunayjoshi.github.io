@@ -10,8 +10,7 @@
   <title>Idea navigator · Sunay Joshi</title>
   <link rel="icon" href="/images/favicon.ico?v=upenn">
   <link rel="stylesheet" href="styles.css?v=20261130methodv2">
-  <link rel="stylesheet" href="pareto.css?v=20261111e">
-  <script type="module" src="app.js?v=20261201ranks"></script>
+  <script type="module" src="app.js?v=20261201frontier"></script>
 </head>
 <body>
   <a class="skip-link" href="#explore">Skip to ideas</a>
@@ -35,7 +34,7 @@
         <div class="view-tabs" role="tablist" aria-label="Explore ideas">
           <button id="tab-bubbles" type="button" role="tab" data-view="bubbles" aria-controls="bubbles-panel" aria-selected="true">Topic bubbles</button>
           <button id="tab-list" type="button" role="tab" data-view="list" aria-controls="list-panel" aria-selected="false" tabindex="-1">List</button>
-          <button id="tab-pareto" type="button" role="tab" data-view="pareto" aria-controls="pareto-panel" aria-selected="false" tabindex="-1">Feasibility × impact</button>
+          <button id="tab-feasibility" type="button" role="tab" data-view="feasibility" aria-controls="feasibility-panel" aria-selected="false" tabindex="-1">Feasibility</button>
           <button id="tab-originality" type="button" role="tab" data-view="originality" aria-controls="originality-panel" aria-selected="false" tabindex="-1">Originality</button>
           <button id="tab-startup" type="button" role="tab" data-view="startup" aria-controls="startup-panel" aria-selected="false" tabindex="-1">Startup potential</button>
         </div>
@@ -43,7 +42,7 @@
       </div>
       <div class="navigation-line"><nav id="breadcrumbs" aria-label="Topic path"></nav><p id="count" class="sr-only" role="status" aria-live="polite">Loading ideas…</p></div>
       <section id="bubbles-panel" role="tabpanel" aria-labelledby="tab-bubbles"><div id="bubbles-chart"></div></section>
-      <section id="pareto-panel" role="tabpanel" aria-labelledby="tab-pareto" hidden><div id="pareto-chart"></div></section>
+      <section id="feasibility-panel" class="ranking-panel" role="tabpanel" aria-labelledby="tab-feasibility" hidden></section>
       <section id="list-panel" role="tabpanel" aria-labelledby="tab-list" hidden>
         <div class="list-toolbar"><label for="sort">Sort by</label><select id="sort"><option value="relevance">Relevance</option><option value="document">Document order</option><option value="feasibility">Feasibility: high to low</option><option value="impact">Impact: high to low</option><option value="product">Impact × feasibility: high to low</option></select></div>
         <div class="column-labels" aria-hidden="true"><span>IDEA</span><span>FEASIBILITY</span><span>IMPACT</span></div>

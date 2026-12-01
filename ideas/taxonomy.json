@@ -2126,9 +2126,15 @@
                 "ideaId": "N15",
                 "name": "Tracing research impact through technical dependencies",
                 "label": "Tracing research impact through technical dependencies"
+              },
+              {
+                "id": "idea-N19",
+                "ideaId": "N19",
+                "name": "Which math problems lie on the Pareto frontier for a human–AI pair?",
+                "label": "Which math problems lie on the Pareto frontier for a human–AI pair?"
               }
             ],
-            "count": 13
+            "count": 14
           },
           {
             "id": "research/curiosity",
@@ -2255,10 +2261,10 @@
             "count": 9
           }
         ],
-        "count": 31
+        "count": 32
       }
     ],
-    "count": 322
+    "count": 323
   },
   "byId": {
     "B001": {
@@ -8195,6 +8201,32 @@
         "Twitch",
         "spectator sport",
         "livestreaming"
+      ]
+    },
+    "N19": {
+      "domain": "research",
+      "topic": "research/practice",
+      "tags": [
+        "Research problem selection",
+        "Human–AI teams",
+        "Compute budgets"
+      ],
+      "concepts": [
+        "research",
+        "reasoning",
+        "proofs"
+      ],
+      "keywords": [
+        "Pareto frontier",
+        "human–AI pair",
+        "closed-ended math problems",
+        "problem choice",
+        "research priorities",
+        "available compute",
+        "comparative advantage",
+        "model capability",
+        "stronger models",
+        "mathematical problem solving"
       ]
     }
   },

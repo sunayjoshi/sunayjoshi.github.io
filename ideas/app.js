@@ -1,14 +1,14 @@
-import{sortIdeas}from'./sorting.js?v=20261111e';
+import{sortIdeas}from'./sorting.js?v=20261201frontier';
 import{createSearch,searchText}from'./search.js?v=20261130n16';
-import{paretoIds,mountPareto}from'./pareto.js?v=20261111e';
+import{paretoIds}from'./pareto.js?v=20261111e';
 import{indexHierarchy,mountBubbles}from'./bubbles.js?v=20261111e';
-import{isRankingView,canonicalSearch,canonicalIdeaID,renderRankings,rankingMethodHTML,rankingDialogScore,rankingDialogDetail}from'./rankings.js?v=20261130methodv2';
+import{buildFeasibilityRanking,isRankingView,canonicalSearch,canonicalIdeaID,renderRankings,rankingMethodHTML,rankingDialogScore,rankingDialogDetail}from'./rankings.js?v=20261201frontier';
 const $=id=>document.getElementById(id);
 const esc=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safeURL=value=>{try{const u=new URL(value);return ['https:','http:'].includes(u.protocol)?u.href:null;}catch{return null;}};
 const link=(url,label)=>safeURL(url)?`<a href="${esc(safeURL(url))}" target="_blank" rel="noopener noreferrer">${esc(label)}</a>`:esc(label);
-let rows=[],nodes=new Map(),frontier=new Set(),plot=null,bubbles=null,method=null,engine=null,tree=null,treeIndex=null,matches=new Map(),topicMetadata={},rankings=null;
-const views=['bubbles','list','pareto','originality','startup'];
+let rows=[],nodes=new Map(),frontier=new Set(),bubbles=null,method=null,engine=null,tree=null,treeIndex=null,matches=new Map(),topicMetadata={},rankings=null;
+const views=['bubbles','list','feasibility','originality','startup'];
 let state={view:'bubbles',topic:'all',sort:'relevance',q:'',pareto:false},dialogId=null;
 const componentNames={claim:'Claim and contribution',technical:'Technical tractability',resources:'Resources and access',validation:'Validation and completion',value:'Value of the result',reach:'Reach and transfer',distinctiveness:'Distinctiveness'};
 const fmt=n=>Number(n).toFixed(1);
@@ -36,7 +36,8 @@ function makeRow(row){
 }
 function readURL(){
  const p=new URLSearchParams(location.search);
- state={view:views.includes(p.get('view'))?p.get('view'):'bubbles',topic:p.get('topic')||'all',sort:['document','feasibility','impact','product','relevance'].includes(p.get('sort'))?p.get('sort'):'relevance',q:p.get('q')||'',pareto:p.get('pareto')==='1'};
+ const view=p.get('view')==='pareto'?'feasibility':p.get('view');
+ state={view:views.includes(view)?view:'bubbles',topic:p.get('topic')||'all',sort:['document','feasibility','impact','product','relevance'].includes(p.get('sort'))?p.get('sort'):'relevance',q:p.get('q')||'',pareto:p.get('pareto')==='1'};
  if(treeIndex&&!treeIndex.nodes.has(state.topic))state.topic=tree.id;
  $('search').value=state.q;$('sort').value=state.sort;$('pareto-only').checked=state.pareto;
 }
@@ -63,7 +64,7 @@ function render(){
  const rootLabel=tree.name||tree.label||'All ideas';const path=treeIndex.path(state.topic);$('breadcrumbs').replaceChildren();
  path.forEach((node,i)=>{if(i){const s=document.createElement('span');s.className='breadcrumb-separator';s.textContent='/';s.setAttribute('aria-hidden','true');$('breadcrumbs').append(s);}const button=document.createElement('button');button.type='button';button.textContent=i===0?'All ideas':node.name||node.label;button.setAttribute('aria-current',i===path.length-1?'page':'false');button.addEventListener('click',()=>navigateTopic(node.id));$('breadcrumbs').append(button);});
  $('topic').querySelector('[data-deep]')?.remove();const knownOptions=[...$('topic').options].map(o=>o.value);if(!knownOptions.includes(state.topic)){const opt=document.createElement('option');opt.value=state.topic;opt.textContent=treeIndex.nodes.get(state.topic)?.name||state.topic;opt.dataset.deep='true';$('topic').append(opt);}$('topic').value=state.topic;
- if(state.view==='bubbles')bubbles.update(selected,state.topic);if(state.view==='pareto')plot.update(selected);
+ if(state.view==='bubbles')bubbles.update(selected,state.topic);
 }
 function openIdea(id,updateHash=true,assessmentId=null){
  const canonical=canonicalIdeaID(id,rankings),urlAssessment=new URLSearchParams(location.search).get('assessment');
@@ -94,13 +95,14 @@ document.addEventListener('click',e=>{const a=e.target.closest('a[data-idea]');i
 document.addEventListener('keydown',e=>{if(e.key==='/'&&!$('idea-dialog').open&&!['INPUT','TEXTAREA','SELECT'].includes(document.activeElement.tagName)){e.preventDefault();$('search').focus();}if(e.key==='Escape'&&document.activeElement===$('search')){$('clear').click();}});
 window.addEventListener('popstate',()=>{readURL();render();const id=hashID();if(id)openIdea(id,false);else if($('idea-dialog').open){$('idea-dialog').close();dialogId=null;}});
 window.addEventListener('hashchange',()=>{const id=hashID();if(id)openIdea(id,false);else if($('idea-dialog').open)$('idea-dialog').close();});
-const fetchJSON=async(path,optional=false)=>{try{const r=await fetch(path+'?v=20261201ranks',{cache:'no-cache'});if(!r.ok)throw new Error(`${path}: ${r.status}`);return await r.json();}catch(e){if(optional)return null;throw e;}};
+const fetchJSON=async(path,optional=false)=>{try{const r=await fetch(path+'?v=20261201frontier',{cache:'no-cache'});if(!r.ok)throw new Error(`${path}: ${r.status}`);return await r.json();}catch(e){if(optional)return null;throw e;}};
 try{
- const [data,taxonomy,index,rankingData]=await Promise.all([fetchJSON('./ideas.json'),fetchJSON('./taxonomy.json'),fetchJSON('./semantic-index.json',true),fetchJSON('./rankings.json',true)]);rankings=rankingData;
+ const [data,taxonomy,index,rankingData]=await Promise.all([fetchJSON('./ideas.json'),fetchJSON('./taxonomy.json'),fetchJSON('./semantic-index.json',true),fetchJSON('./rankings.json',true)]);
  rows=data.ideas.map((r,order)=>({...r,order,aliases:r.aliases||[],search_text:searchText(r)}));
+ rankings={...rankingData, feasibility:buildFeasibilityRanking(rows), feasibilityUpdated:data.content_updated};
  topicMetadata=taxonomy.byId||{};tree=taxonomy.root||taxonomy;treeIndex=indexHierarchy(tree);method=data.method;frontier=paretoIds(rows);engine=createSearch(rows,index,taxonomy);
  for(const node of tree.children||[]){const option=document.createElement('option');option.value=node.id;option.textContent=node.name||node.label;$('topic').append(option);}
- for(const row of rows)nodes.set(row.id,makeRow(row));plot=mountPareto($('pareto-chart'),{rows,onOpen:openIdea});bubbles=mountBubbles($('bubbles-chart'),{hierarchy:tree,onNavigate:navigateTopic,onOpen:openIdea});
+ for(const row of rows)nodes.set(row.id,makeRow(row));bubbles=mountBubbles($('bubbles-chart'),{hierarchy:tree,onNavigate:navigateTopic,onOpen:openIdea});
  $('search-status').textContent=index?'Search by topic, meaning, keywords, or idea ID.':'Topic and keyword search is ready.';
  const m=data.method;$('rubric-body').innerHTML=`<p><strong>Feasibility</strong> — a credible paper in twelve weeks. <strong>Impact</strong> — the value of that result if it succeeds.</p><p>${esc(m.baseline)}</p><p>${esc(m.caveats)}</p><p>Each 1.0–5.0 index combines explicit subcriteria. Feasibility weights: claim 25%, technical tractability 30%, resources 25%, validation 20%; capped at the weakest component + 1.0. Impact weights: value 45%, reach 30%, distinctiveness 25%. Both are rounded to one decimal. Impact × feasibility sorting multiplies the displayed scores; unscored ideas appear last. This is an optional ordering heuristic. Exact ties retain document order. Pareto comparisons use the displayed tenths across all active, scored ideas, independent of the current filter.</p><table><thead><tr><th>Score</th><th>Feasibility</th><th>Impact</th></tr></thead><tbody>${m.anchors.map(([n,f,i])=>`<tr><td>${n}</td><td>${esc(f)}</td><td>${esc(i)}</td></tr>`).join('')}</tbody></table><p>${esc(m.evidence)}</p><p>${esc(m.date)}. New questions marked “Unrated” have not yet received feasibility and impact scores. Reflections and project notes are not paper proposals. This navigator is a reviewed snapshot; later Overleaf edits do not import automatically.</p>`;
  $('rubric-body').insertAdjacentHTML('afterbegin','<p><strong>AI-assessed scores.</strong> These are planning judgments. The views assess different questions; a score in one view does not imply assessment in another.</p>');

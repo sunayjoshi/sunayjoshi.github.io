@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot": "2026-12-01 updated; N18 product idea, two related papers, and 17 first research assessments",
+  "snapshot": "2026-12-01 updated; N18 and N19, two related papers, and 17 first research assessments",
   "source_url": "https://www.overleaf.com/project/679049496c769f29fefd3f44",
   "method": {
     "date": "Content updated December 1, 2026; 252 research scores reviewed November 10; N17 assessed November 30; 17 initial research assessments added December 1.",
@@ -10,7 +10,7 @@
     "impact": "Impact is conditional on success of the SAME rated version, within its relevant scientific or practical community. Venue fit affects feasibility; impact is not penalized a second time for lying outside ML. Broad topic importance does not automatically transfer to a small diagnostic.",
     "scope": "Research ideas selected for the website from the current Sunay Storage notebook. Separate companion agendas and manuscript revision notes are outside this collection.",
     "caveats": "Scores are judgmental planning indices on a 1–5 scale, shown to one decimal. Both assess the same stated scope. Component weights and the bottleneck cap are judgment calls. Small decimal gaps are weak evidence, not measured differences or acceptance probabilities. Genuine ties are retained.",
-    "coverage": "322 visible entries: 270 rated, 52 not applicable, and 0 research questions not yet assessed.",
+    "coverage": "323 visible entries: 270 rated, 52 outside the paper rubric, and 1 research question awaiting assessment.",
     "evidence": "Each entry assessed in the November 10 scoring pass and its first-pass assessment received a second review for source fidelity and score consistency. Targeted primary literature checks focused on close overlaps and consequential ratings, with full methods inspected for selected cases. Abstract-only and failed-access checks are distinguished in the review records. No entry has exhaustive novelty clearance. December 1 assessments used the full notes, scoped comparisons, and targeted source checks documented per entry. Participant access and prospective outcomes were not counted as observed evidence.",
     "existing": "Established manuscript components are not converted into invented follow-on papers. Genuine open continuations and finishing working papers are scored on their stated remaining work; B055, B068, and B263 remain manuscript-completion candidates. An unanswered broad question can still receive a low score; it need not already be a complete proposal.",
     "schedule": "Use weeks 1-2 to settle the claim, closest baseline, resources, and first discriminating result. Weeks 3-6 develop the core result; weeks 7-9 test robustness and comparisons; weeks 10-12 write and revise. Reassess if the initial gate fails.",
@@ -18720,6 +18720,43 @@
       "aliases": [],
       "original_html": "<p>Random entrepreneurial thought:<br>If we believe in mathematical AGI, then math will go the way of chess, i.e., it will become something of a sport, for our and others' entertainment. If so, who will build the math version of 'chess.com'? And what will that look like?</p>\n<p>Math is a bit richer than chess, so I think it should allow for<br>(1) competitive 1-v-1 matches, as on chess.com;<br>(2) competitive {human-AI team}-v-{human-AI team} matches;<br>(3) collaborative projects, where a group of people work together to solve some obscure problem (open or not, doesn't really matter) in a fixed time window--something like a 'math hackathon' of the kind that Caltech hosted a while back.</p>\n<p>The resulting manuscripts would be lean-verified and could be uploaded to an unvetted repository, like 'hexagon.com', which is growing in popularity among math academics, I hear.</p>\n<p>And, as Mahdi suggested, we could integrate this math-version of 'chess.com' with Twitch, for even more entertainment-value. We can make miracles like {GPT-7 + iShowSpeed} giving Terry Tao a run for his money live, with thousands of viewers donating dozens (!) of dollars.</p>",
       "original_note": "Original wording transcribed from the screenshot.",
+      "content_updated": "2026-12-01",
+      "audit_checks": {
+        "source_checked": true,
+        "literature_checked": false,
+        "novelty_cleared": false
+      },
+      "score_revision": null
+    },
+    {
+      "id": "N19",
+      "title": "Which math problems lie on the Pareto frontier for a human–AI pair?",
+      "scope": "Fix a researcher, an AI model, and a compute budget. How can they efficiently identify closed-ended math problems at the limit of what they can solve? For each candidate, distinguish whether a stronger model could solve it immediately, whether it is already working on it, and whether it would choose to spend compute elsewhere. An extension is to ask the same question when the pair must formulate the problem.",
+      "gate": "Give the pair and a stronger model the same menu of problems. Record which problems the stronger model chooses before assigning the others. Compare its choices with what it can solve on assignment and with the problems the pair solves within budget.",
+      "related_ids": [
+        "B248",
+        "B230",
+        "B205"
+      ],
+      "original_text": "For a given math problem, how can I tell:\n1. Whether it is at the frontier of what my model and I can solve, given our capabilities and available compute?\n2. Whether more intelligent models are already considering it or could solve it immediately?\n3. If those models could solve it, whether it is nevertheless beneath their level of interest or consideration?\n\nIt seems like a closed-ended math problem in its own right: efficiently identifying the Pareto frontier of a given human–AI pair with a given amount of compute.",
+      "original_title": "Pareto frontier?",
+      "F": null,
+      "I": null,
+      "status": "unassessed_proposal",
+      "rated_version": null,
+      "feasibility_reason": "This question has not yet received a feasibility assessment.",
+      "impact_reason": "This question has not yet received an impact assessment.",
+      "confidence": "unassessed",
+      "evidence": [],
+      "section_number": null,
+      "section": "Recent directions: December 1, 2026",
+      "group": "",
+      "source_location": "Research discussion · December 1, 2026",
+      "source_file": "",
+      "source_url": "",
+      "aliases": [],
+      "original_html": "<p>For a given math problem, how can I tell:</p>\n<ol><li>Whether it is at the frontier of what my model and I can solve, given our capabilities and available compute?</li><li>Whether more intelligent models are already considering it or could solve it immediately?</li><li>If those models could solve it, whether it is nevertheless beneath their level of interest or consideration?</li></ol>\n<p>It seems like a closed-ended math problem in its own right: efficiently identifying the Pareto frontier of a given human–AI pair with a given amount of compute.</p>",
+      "original_note": "Excerpts from the December 1 email.",
       "content_updated": "2026-12-01",
       "audit_checks": {
         "source_checked": true,
