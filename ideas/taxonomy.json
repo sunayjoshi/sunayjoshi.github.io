@@ -8209,7 +8209,8 @@
       "tags": [
         "Research problem selection",
         "Human–AI teams",
-        "Compute budgets"
+        "Compute budgets",
+        "Proof verification"
       ],
       "concepts": [
         "research",
@@ -8226,7 +8227,13 @@
         "comparative advantage",
         "model capability",
         "stronger models",
-        "mathematical problem solving"
+        "mathematical problem solving",
+        "edge of knowledge",
+        "invalid inference",
+        "proof reliability",
+        "abstention",
+        "Lean verification",
+        "human review"
       ]
     }
   },
