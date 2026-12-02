@@ -5426,7 +5426,8 @@
       "related_ids": [
         "B055",
         "B101",
-        "B104"
+        "B104",
+        "N19"
       ],
       "evidence": [],
       "section_number": 4,
@@ -18731,14 +18732,16 @@
     {
       "id": "N19",
       "title": "Which math problems lie on the Pareto frontier for a human–AI pair?",
-      "scope": "Fix a researcher, an AI model, and a compute budget. How can they efficiently identify closed-ended math problems at the limit of what they can solve? For each candidate, distinguish whether a stronger model could solve it immediately, whether it is already working on it, and whether it would choose to spend compute elsewhere. An extension is to ask the same question when the pair must formulate the problem.",
-      "gate": "Give the pair and a stronger model the same menu of problems. Record which problems the stronger model chooses before assigning the others. Compare its choices with what it can solve on assignment and with the problems the pair solves within budget.",
+      "scope": "Fix a researcher, an AI model, and a compute budget. How can they efficiently identify closed-ended math problems at the limit of what they can solve? For each candidate, distinguish whether a stronger model could solve it immediately, whether it is already working on it, and whether it would choose to spend compute elsewhere. An extension is to ask the same question when the pair must formulate the problem. At the model’s edge of knowledge, how often does it claim a proof is complete despite a logical error, and when is human review or Lean verification worth its cost?",
+      "gate": "Give the pair and a stronger model the same menu of problems. Record which problems the stronger model chooses before assigning the others. Compare its choices with what it can solve on assignment and with the problems the pair solves within budget. Use pilot runs to identify problem families with a solve rate near 50% at fixed compute. On fresh instances from those families and from easier ones, record both the fraction of attempts declared complete and the fraction of those proofs with an invalid step. Repeat with the needed lemmas supplied. Have independent reviewers adjudicate the proofs. Compare model-only attempts, timed human review, and Lean checking against the intended theorem.",
       "related_ids": [
         "B248",
         "B230",
-        "B205"
+        "B205",
+        "B211",
+        "B101"
       ],
-      "original_text": "For a given math problem, how can I tell:\n1. Whether it is at the frontier of what my model and I can solve, given our capabilities and available compute?\n2. Whether more intelligent models are already considering it or could solve it immediately?\n3. If those models could solve it, whether it is nevertheless beneath their level of interest or consideration?\n\nIt seems like a closed-ended math problem in its own right: efficiently identifying the Pareto frontier of a given human–AI pair with a given amount of compute.",
+      "original_text": "For a given math problem, how can I tell:\n1. Whether it is at the frontier of what my model and I can solve, given our capabilities and available compute?\n2. Whether more intelligent models are already considering it or could solve it immediately?\n3. If those models could solve it, whether it is nevertheless beneath their level of interest or consideration?\n\nIt seems like a closed-ended math problem in its own right: efficiently identifying the Pareto frontier of a given human–AI pair with a given amount of compute.\n\nCan a model tell when its mathematical argument breaks down?\nAt a fixed compute budget, how often does a model present a proof as complete even though it contains an invalid inference? Does that rate rise near the edge of what the model can solve, even when it has all the necessary lemmas? How does it change across model generations?\n\nFor the same problems and compute budget, how much does an hour of human review improve the chance of reaching a correct proof? When is it worth formalizing a lemma or the whole proof in Lean, including the time it takes to check that the formal statement says what the researcher intended?",
       "original_title": "Pareto frontier?",
       "F": null,
       "I": null,
@@ -18747,7 +18750,10 @@
       "feasibility_reason": "This question has not yet received a feasibility assessment.",
       "impact_reason": "This question has not yet received an impact assessment.",
       "confidence": "unassessed",
-      "evidence": [],
+      "evidence": [
+        "https://matharena.ai/brokenarxiv/",
+        "https://lean-lang.org/doc/reference/latest/ValidatingProofs/"
+      ],
       "section_number": null,
       "section": "Recent directions: December 1, 2026",
       "group": "",
@@ -18755,8 +18761,8 @@
       "source_file": "",
       "source_url": "",
       "aliases": [],
-      "original_html": "<p>For a given math problem, how can I tell:</p>\n<ol><li>Whether it is at the frontier of what my model and I can solve, given our capabilities and available compute?</li><li>Whether more intelligent models are already considering it or could solve it immediately?</li><li>If those models could solve it, whether it is nevertheless beneath their level of interest or consideration?</li></ol>\n<p>It seems like a closed-ended math problem in its own right: efficiently identifying the Pareto frontier of a given human–AI pair with a given amount of compute.</p>",
-      "original_note": "Excerpts from the December 1 email.",
+      "original_html": "<p>For a given math problem, how can I tell:</p>\n<ol><li>Whether it is at the frontier of what my model and I can solve, given our capabilities and available compute?</li><li>Whether more intelligent models are already considering it or could solve it immediately?</li><li>If those models could solve it, whether it is nevertheless beneath their level of interest or consideration?</li></ol>\n<p>It seems like a closed-ended math problem in its own right: efficiently identifying the Pareto frontier of a given human–AI pair with a given amount of compute.</p>\n<p><strong>Can a model tell when its mathematical argument breaks down?</strong></p>\n<p>At a fixed compute budget, how often does a model present a proof as complete even though it contains an invalid inference? Does that rate rise near the edge of what the model can solve, even when it has all the necessary lemmas? How does it change across model generations?</p>\n<p>For the same problems and compute budget, how much does an hour of human review improve the chance of reaching a correct proof? When is it worth formalizing a lemma or the whole proof in Lean, including the time it takes to check that the formal statement says what the researcher intended?</p>",
+      "original_note": "The opening questions are excerpts from the December 1 email. The proof-reliability questions summarize the follow-up discussion.",
       "content_updated": "2026-12-01",
       "audit_checks": {
         "source_checked": true,
