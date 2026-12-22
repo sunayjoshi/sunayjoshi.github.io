@@ -7,7 +7,7 @@
 <meta name="referrer" content="no-referrer">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#ffffff">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-WEOwR25Rf5CbzXcalVDusjNaob2jWQadRFnwtqJcggg='; style-src 'unsafe-inline'; img-src data:; connect-src https://radar-public-feed.sunay-joshi1.chatgpt.site https://thinkingmachines.ai https://alignment.anthropic.com https://www.redwoodresearch.org https://marin.community https://crfm.stanford.edu https://huggingface.co https://api.github.com; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-uCF75bUq+aY2EHMveX2e4RL7IEJqq5JaUyAkP2r3074='; style-src 'unsafe-inline'; img-src data:; connect-src https://radar-public-feed.sunay-joshi1.chatgpt.site https://thinkingmachines.ai https://alignment.anthropic.com https://www.redwoodresearch.org https://marin.community https://crfm.stanford.edu https://huggingface.co https://api.github.com; base-uri 'none'; form-action 'none'; object-src 'none'">
 <title>Frontier AI research radar · Sunay Joshi</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='18' fill='%23214269'/%3E%3Cg stroke='white' fill='none' stroke-width='1.5'%3E%3Ccircle cx='20' cy='20' r='12'/%3E%3Ccircle cx='20' cy='20' r='6'/%3E%3Cpath d='M20 20L31 9'/%3E%3C/g%3E%3Ccircle cx='11' cy='25' r='3' fill='%238ae1c4'/%3E%3C/svg%3E">
 <style>:root{
@@ -1196,7 +1196,7 @@ const narrowQuestions={
  worldgap:/abstention|agent (?:stopping|simulat\w+)|simulated (?:environment|world|task)|worldopd|when to (?:stop|abstain)|teacher[- ]simulated/i,
  handoff:/agent (?:handoff|delegation)|human (?:oversight|review)|human[- ]in[- ]the[- ]loop|agent workflows?|multi[- ]agent (?:review|audit)|review allocation/i
 };
-const offTopic=/\b(?:financial|trading|alpha mining|infrastructure management|robot manipulation|asset pricing|autonomous driving|video generation|video understanding|speech recognition|rgb-t|recommender systems?|music generation)\b/i;
+const offTopic=/\b(?:financial|trading|alpha mining|infrastructure management|materials discovery|autonomous driving|robot manipulation|text[- ]to[- ]image|text classification|audio[- ]language|image synthesis|image generation|speech recognition|time series|banking|cross[- ]game|market forecasting|chemical knowledge|vision[- ]language|image segmentation|asset pricing|autonomous driving|video generation|video understanding|speech recognition|rgb-t|recommender systems?|music generation)\b/i;
 function focusedPapers(c,refs,recent){
  const cue=Object.hasOwn(narrowQuestions,c.id)?narrowQuestions[c.id]:null;
  const available=recent.filter(r=>!offTopic.test(r.title));
@@ -1209,6 +1209,7 @@ function focusedPapers(c,refs,recent){
    if(linked.has(canonical(r.url)))continue;
    const hit=r.title.match(cue)?.[0];
    if(!hit||seen.has(norm(hit)))continue;
+   if(c.id==='screen'&&/rollout reuse/i.test(hit)&&!/evaluat|screen|select|benchmark/i.test(r.title))continue;
    if(c.id==='language'&&!/monitor|reasoning|looped|drift|audit|depth|trace|faithful|bias|chain.of.thought|cotwatch/i.test(r.title))continue;
    if(c.id==='masking'&&/evaluation/i.test(r.title))continue;
    if(c.id==='depthsignal'&&!/reasoning|chain.of.thought|faithful|trace|monitor|steps?|hint|loop cap|length penalt|depth tax|recurrence|depth.*across languages/i.test(r.title))continue;
@@ -1229,10 +1230,25 @@ const pairContexts={
  'Rank stability':[/leaderboard|benchmark.*(?:bias|compar|ranking|uncertain|underestimate)|task screening/i,/noisy labels?|preference data|judg(?:e|ing)|hidden positives/i],
  'Shared mistakes':[/human oversight|agent teams?|human review|research agents?/i,/handoff|multi.agent (?:review|error|auditing|allocation|oversight)|coordinat(?:ed|ion|ing)\b|agent trajectories|agent workflows/i],
  'Teacher drift':[/on.policy distill|teacher.simulated|WorldOPD/i,/simulated|world model|agent environment|virtual environment|task generation/i],
- 'Short explanations':[/monitorab|reasoning traces?|chain.of.thought|activation oracle/i,/length penalt(?:y|ies)|token savings?|token budget|shorter traces?|reasoning compression/i],
+ 'Short explanations':[/monitorab|reasoning traces?|chain.of.thought|activation oracle/i,/length penalt(?:y|ies)|token savings?|token budget|shorter traces?|reasoning compression|chain.of.thought compression|compress(?:ed|ing) (?:reasoning|chain.of.thought)/i],
  'Specialist value':[/specialist teachers?|multi.teacher|merged expert|teacher conflict/i,/expert weights|expert merg|teacher selection|teacher gating|merge (?:once|teachers?)/i]
 };
 const pairExtras=[
+ [/multi.teacher|teacher selection|teacher conflict/i,/domain.(?:mix|rout|weight)|task.mixture|teacher gating|teacher routing/i,'Post-training','Teacher routing',
+  'Does a teacher chosen on yesterday’s task mix still help the least common task?',
+  'A teacher selected by aggregate validation accuracy can concentrate improvements on the most common domain while neglecting a rare one.',
+  'Collect the same teacher responses on three small public tasks. Use two different task mixtures to choose weights, then freeze them. Compare a fixed mixture, equal weights and per-task routing on a held-out mix with one formerly rare domain. Match teacher calls and student updates.',
+  'Stop if routing does not improve the worst-domain score at equal cost or if results reverse across independent samples of prompts.'],
+ [/reward hacking|verifier.truth gap|grader.induced/i,/verifier audits?|verifier.error|reward (?:hacking|calibration)|policy optimiz|RLVR|GRPO/i,'Evaluation','Verifier audits',
+  'Which training examples should receive a second check when a verifier becomes unreliable?',
+  'If the verifier rewards the same wrong pattern repeatedly, a policy can improve its recorded score while losing real accuracy.',
+  'Replay a public set of model answers with known labels. Hold back the labels and inject a fixed grader error on one task family. At the same review budget, compare a random audit, a disagreement audit and an audit stratified by reward gain. Measure error in the estimated gain on held-out task families.',
+  'Stop if stratification fails to improve interval coverage or decision accuracy over uniform sampling at the same number of reviews.'],
+ [/rollout reuse|reus(?:e|ing).*rollouts?|reus(?:e|ing).*traces?|prefix replay|multi.turn replay/i,/on.policy (?:self.)?distill|policy optimization|policy lag|asynchronous rl|rollout allocation/i,'Post-training','Rollout reuse',
+  'When does reusing an old rollout cost more learning than it saves in generation?',
+  'An older response is cheap to replay. A changing student may already have learned it or may no longer visit the same states.',
+  'Take an open student at three checkpoints and a fixed set of prompts. Record its likelihood of fresh and replayed trajectories. Match update tokens and compare fresh-only, uniform replay and replay filtered by the change in likelihood. Report validation gain per generated token and per minute.',
+  'Stop if uniform replay matches the filtered policy on held-out prompts, or the additional likelihood checks use up the generation savings.'],
  [/inference routing|adaptive inference|test.time scaling|early exit|reasoning budget/i,/calibration|uncertainty estimation|answer confidence|selective prediction/i,'Evaluation','When to stop thinking',
   'Can uncertainty tell us which prompts deserve another reasoning step?',
   'Spending the same number of tokens on every query wastes calls on easy cases and may starve the hardest ones.',
@@ -1243,7 +1259,7 @@ const pairExtras=[
   'A higher reward on familiar prompts can conceal a loss on a task the trainer never sees.',
   'Use saved checkpoints, reserve two small transfer sets and preselect a reward threshold on the first. Compare stopping on reward alone with a capped transfer audit. Use the second set once to judge checkpoint quality.',
   'Stop if the transfer audit does not reduce held-out regret after charging both policies for extra evaluations.'],
- [/agent memory|context compression|long.horizon agents?\b|agentic memory/i,/computer.use|tool.use|screen histor|web agents?|agentic search/i,'Agents','Memory expiry',
+ [/agent memory|context compression|long.horizon agents?\b|agentic memory/i,/computer.use|tool.us(?:e|ing)|screen histor|web agents?|agentic search/i,'Agents','Memory expiry',
   'How long should a tool result stay in an agent’s memory after the state changes?',
   'A stale observation can be useful context on one task and the source of a wrong action on the next.',
   'Replay the same benign tool tasks with an unchanged value and with a later corrected value. Compare full memory, time-based expiry and selective rechecking at the same call budget. Score the final state blind to policy.',
@@ -1255,23 +1271,43 @@ const pairExtras=[
   'Stop if the random reserve cannot narrow uncertainty at the target coverage while keeping high-severity detection within the agreed margin.']
 ];
 const draftsCatalog=[...bridges.filter(v=>pairContexts[v[3]]).map(v=>[...pairContexts[v[3]],...v.slice(2)]),...pairExtras];
-const interesting=r=>/\b(?:llms?|agents?|agentic|language models?|reasoning|distillation|teacher|post.training|rollouts?|rlvr|grpo|reinforcement learning|reward model|leaderboard|monitorability|inkling|benchmark|pass@k|test.time|human oversight)\b/i.test(r.title);
+const interesting=r=>/\b(?:llms?|agents?|agentic|language models?|reasoning|distillation|teacher|post.training|rollouts?|rlvr|grpo|reinforcement learning|reward model|leaderboard|monitorability|inkling|benchmark|pass@k|test.time|human oversight|chain.of.thought|policy optimization|teacher gating|rollout reuse)\b/i.test(r.title);
+function appropriatePair(topic,side,text){
+ if(topic==='Reward transfer')return /reasoning|language model|\bllm|reinforcement learning|rlvr|grpo|post.train/i.test(text);
+ if(topic==='Depth by language'&&side===1)return /reasoning|monitor|recurren|depth|trace|chain.of.thought|looped|early exit/i.test(text);
+ if(topic==='When to stop thinking'&&side===1)return /confidence|uncertainty|answer|stopping|decision|selective prediction/i.test(text);
+ if(topic==='Teacher drift'&&side===0)return /agent|tool|worldopd|environment|simulat|action|multi.turn/i.test(text);
+ if(topic==='Teacher routing')return /teacher|distill/i.test(text);
+ if(topic==='Short explanations'&&!side)return /monitor|trace|faithful|activation oracle|auditing|oversight/i.test(text);
+ if(topic==='Rollout reuse')return !/model evaluation|agent evaluation|inference.time|pricing/i.test(text)&&(side===0||/streaming|rollout|replay|trajectory|lag|asynchronous|stale|off.policy|horizon/i.test(text));
+ if(topic==='Verifier audits'&&side===1)return /audit|calibrat|verifier|grader|reward hacking/i.test(text);
+ if(topic==='Shared mistakes'&&side===1)return /agent|handoff|workflow|trajectory/i.test(text);
+ if(topic==='Task coverage'&&side===1)return !/video|image|vision|speech|segmentation|text simplification/i.test(text);
+ return true;
+}
+function phrase(text,rule){
+ const m=text.match(rule),rest=text.slice(m.index+m[0].length);
+ return m[0]+(rest.match(/^[a-z]{1,16}/i)?.[0]||'');
+}
 function pairIdeas(recent,known){
  const active=recent.filter(r=>interesting(r)&&!offTopic.test(r.title));
  const out=[];
  for(const [left,right,track,title,question,bottleneck,experiment,stop] of draftsCatalog){
   if(known.has(norm(question)))continue;
-  const matching=p=>active.filter(x=>p.test(x.title)).sort((a,b)=>Number(b.track===track)-Number(a.track===track)||Number(!!b.reviewed)-Number(!!a.reviewed)||byRecency(a,b)).slice(0,12);
-  const A=matching(left),B=matching(right);
+  const matching=(p,side)=>active.filter(x=>p.test(x.title)&&appropriatePair(title,side,x.title)).sort((a,b)=>Number(b.track===track)-Number(a.track===track)||Number(!!b.reviewed)-Number(!!a.reviewed)||byRecency(a,b)).slice(0,12);
+  const A=matching(left,0),B=matching(right,1);
   let winner;
   for(const a of A)for(const b of B){
    if(a.id===b.id||canonical(a.url)===canonical(b.url)||norm(a.title)===norm(b.title))continue;
-   const terms=[a.title.match(left)[0],b.title.match(right)[0]];
+   const terms=[phrase(a.title,left),phrase(b.title,right)];
    if(title==='Teacher drift'&&(!/agent|task|tool|teacher/i.test(b.title)||!/simulat|world model|task generation.*distill/i.test(a.title+' '+b.title)))continue;
    if(title==='Shared mistakes'&&!/review|mistake|failure|error|audit|oversight|trajector/i.test(a.title+' '+b.title))continue;
-   if(title==='Task coverage'&&/video|image|vision|speech/i.test(b.title))continue;
+   if(title==='Verifier audits'&&!/audit|verifier|calibrat|grader|reward hacking/i.test(b.title))continue;
    if(norm(terms[0])===norm(terms[1]))continue;
-   const quality=(a.track===track?3:0)+(b.track===track?3:0)+(a.kind!==b.kind?2:0)+(a.reviewed?1:0)+(b.reviewed?1:0);
+   const closeness=title==='Rollout reuse'&&/rollout|replay|trajectory|trace/i.test(b.title)?3:
+       title==='Verifier audits'&&/audit|verifier|reward hacking|grader/i.test(b.title)?3:
+       title==='Short explanations'&&/faithful|monitorab/i.test(a.title)?2:0;
+   const quality=(a.track===track?3:0)+(b.track===track?3:0)+(a.kind!==b.kind?2:0)+(a.reviewed?1:0)+(b.reviewed?1:0)+closeness;
    if(quality<3||winner&&quality<=winner.quality)continue;
    winner={quality,a,b,terms};
   }
@@ -1282,7 +1318,7 @@ function pairIdeas(recent,known){
   const supporting=[],seen=new Set([norm(a.title),norm(b.title)]);
   for(const [side,rule,picked] of [[A,left,a],[B,right,b]]){
    const extra=side.find(s=>s.date!==picked.date&&s.track===track&&!seen.has(norm(s.title)));
-   if(extra){supporting.push({r:extra,terms:[extra.title.match(rule)[0]]});seen.add(norm(extra.title));}
+   if(extra){supporting.push({r:extra,terms:[phrase(extra.title,rule)]});seen.add(norm(extra.title));}
   }
   const c={id:'candidate-'+norm(title).replace(/ /g,'-'),title,question,track,stage:'Design',bottleneck,experiment,stop,
     origin:'Pairing',ratings:null,evidence:[a,b],prior_art:'Check the two sources and search for a direct comparison before committing to the experiment.'};
@@ -1791,7 +1827,7 @@ function sourceHelp(){
     ${textBlock('The daily collection','The first visit to the web radar each day requests all 38 feeds through a shared read-only service. Later readers reuse the results. A return to the tab on a new day also checks the collection. Days follow New York time. No scan runs if nobody requests it.')}
     ${textBlock('Coverage and retries','The five collections update independently. A later request at least three hours after a partial failure can retry the failed feeds, up to three attempts in the day. Successful responses and earlier records stay available. A dash in the history means no shared read for that day.')}
     ${textBlock('What goes online','The web page asks for the same five public collections for every reader. It omits credentials and referrer data. No searches, files, questions or bookmarks go to the service. The latest 63 days of public metadata support the weekly archive.')}
-    ${textBlock('Missed paper issues','When a day has no shared scan, the next visit can find older items in the regular feeds. For the previous and current week the service also checks dated arXiv and Hugging Face paper indexes. It searches up to 400 arXiv results across three categories and up to 70 daily papers per missing weekday. It keeps selected matches, marks their submission dates and leaves the scan history unchanged. This can miss publications. The service retains recent results for 63 days.')}
+    ${textBlock('Missed paper issues','When a day has no shared scan, the next visit can find older items in the regular feeds. For the previous and current week the service also checks dated arXiv and Hugging Face paper indexes. It searches up to 400 arXiv results across three categories and up to 70 daily papers per missing weekday. It keeps selected matches, marks their submission dates and leaves the scan history unchanged. The first edition also includes a one-time arXiv search for 26 October through 13 December 2026. Coverage is selective. The service keeps a 63-day rolling window.')}
     ${textBlock('Direct scan','Scan 23 directly asks compatible sources for data from your browser. They see the network requests. The other 15 feeds require the shared service or the local collector. A direct scan affects only this browser.')}
     ${textBlock('Full local collection','To run the same 38 checks locally, use Node 22 or newer in the source kit. Import the JSON in Sources or Workspace.')}
     <pre><code>node tools/collect.mjs --out signals.json</code></pre>
@@ -1838,7 +1874,7 @@ function suggestDialog(){
  ${!suggestions.length&&!selected.length?button('new','Write a question','plus','primary'):''}</div>`,true);
 }
 
-const publicCacheKey='frontier-research-radar:public:2';
+const publicCacheKey='frontier-research-radar:public:3';
 const hostedReader=location.protocol!=='file:'&&!DATA.personal;
 let updating=false,publicBatches={},networkReport=publicSummary({}),fetchIssues=[],lastViewDay='',receivedAt=0;
 let publicNew=[],newsDay='';
